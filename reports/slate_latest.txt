@@ -1,7 +1,7 @@
 ICE ENGINE SLATE REPORT  2026-11-28
-Lineups pulled: Nov 28, 5:18 PM ET
+Lineups pulled: Nov 28, 5:31 PM ET
 Prices pulled:  Nov 28, 4:26 PM ET
-Goalies pulled: Nov 28, 5:18 PM ET
+Goalies pulled: Nov 28, 5:31 PM ET
 Times are US Eastern. Read-only: built from the same models as the board.
 
 GAMES (start, projected goals, model game total; book game totals are not pulled)
@@ -34,7 +34,7 @@ GOALIES (shrunk two-season save %, raw save % and games)
 - PIT: Arturs Silovs CONFIRMED 0.888 (0.883 raw, 54 GP)
 - OTT: Samuel Ersson expected 0.880 (0.869 raw, 44 GP)  | also listed: Linus Ullmark 0.901 (0.900 raw, 64 GP)
 - CAR: Pyotr Kochetkov expected 0.906 (0.906 raw, 24 GP)  | also listed: Brandon Bussi 0.896 (0.893 raw, 49 GP)
-- WSH: Charlie Lindgren CONFIRMED 0.883 (0.872 raw, 29 GP)
+- WSH: Clay Stevenson CONFIRMED no stats (unmatched name)
 - STL: Jordan Binnington CONFIRMED 0.878 (0.869 raw, 48 GP)
 - NYI: Ilya Sorokin CONFIRMED 0.908 (0.909 raw, 72 GP)
 - PHI: Joseph Woll expected 0.897 (0.895 raw, 53 GP)  | also listed: Dan Vladar 0.900 (0.899 raw, 66 GP)
@@ -55,14 +55,14 @@ INJURED / OUT (scratches in brackets)
 - NSH: William Trudeau (upper body) [Daemon Hunt, Ilya Lyubushkin, Vitali Pinchuk]
 - DET: William Wallinder (upper body); Sam Montembeault (lower body) [Jacob Bryson, Carter Mazur]
 - WPG: Nick Bjugstad (undisclosed); Vladislav Namestnikov (lower body); Dylan DeMelo (lower body); Isak Rosén (upper body) [Haydn Fleury, Nino Niederreiter]
-- NJD: Anthony Mantha (throat); Johnathan Kovacevic (ankle); Seamus Casey (knee); Declan Chisholm (illness); Brenden Dillon (suspended) [David Rittich]
+- NJD: Anthony Mantha (throat); Johnathan Kovacevic (ankle); Seamus Casey (knee); Brenden Dillon (suspended) [David Rittich, Anton Silaev]
 - CGY: Kevin Bahl (lower body); Brennan Othmann (undisclosed) [Brayden Pachal, Ben Jones]
 - NYR: Igor Shesterkin (lower body); Joseph Veleno (lower body); Alberts Smits (upper body); Pavel Dorofeyev (lower body); Oliver Bjorkstrand (upper body); Gabe Perreault (lower body) [Matthew Robertson, Juuso Parssinen]
 - TOR: Chris Tanev (lower body); Max Domi (undisclosed); Marshall Rifai (lower body); Dakota Joshua (illness); Nick Blankenburg (upper body) [Cole McWard]
 - PIT: Ryan Graves (knee); Bryan Rust (lower body); Elmer Soderblom (upper body); Nick Robertson (lower body); Egor Chinakhov (undisclosed); Rickard Rakell (lower body) [Andrei Kuzmenko, Spencer Stastney]
 - OTT: Warren Foegele (lower body); William Eklund (ankle); Hayden Hodgson (groin) [Carter Yakemchuk, Tyler Boucher, Sammy Blais]
 - CAR: Nikolaj Ehlers (lower body) [Juuso Valimaki, Jesperi Kotkaniemi]
-- WSH: Rasmus Sandin (knee); Jordan Kyrou (upper body) [Ethen Frank, Jack St. Ivany, Clay Stevenson]
+- WSH: Rasmus Sandin (knee); Jordan Kyrou (upper body) [Ethen Frank, Jack St. Ivany, Charlie Lindgren]
 - STL: Jimmy Snuggerud (upper body); Brandon Carlo (lower body); Tyler Tucker (knee); Dillon Dube (neck) [Ross Johnston, Nathan Walker, Calle Rosen]
 - NYI: Ryan Pulock (shoulder); Kyle Palmieri (right ACL, right meniscus); Alexander Romanov (torn right ACL) [Mitchell Chaffee, Scott Mayfield]
 - PHI: Nikita Grebenkin (back); Owen Tippett (upper body) [Simon Benoit, David Jiricek]
@@ -208,14 +208,14 @@ VGK
 - Brayden McNabb (1.0, 20.4, no PP): G 6% +1800 DK +0.4, L10 0/10, L3 0/3 | P 22% no price, L10 1/10, L3 0/3 | A 16% no price, L10 1/10, L3 0/3
 - Jeremy Lauzon (0.8, 17.5, no PP): G 2% +2500 DK -1.5, L10 1/10, L3 0/3 | P 16% no price, L10 2/10, L3 0/3 | A 15% no price, L10 1/10, L3 0/3
 - Marc Gatcomb (0.7, 10.2, no PP): G 6% +1000 DK -3.0, L10 0/10, L3 0/3 | P 13% no price, L10 1/10, L3 1/3 | A 9% no price, L10 1/10, L3 1/3
-- Dylan Coghlan (1.8, 14.1, no PP): G 1% +2200 DK -2.9, L10 0/10, L3 0/3 | P 13% no price, L10 1/10, L3 0/3 | A 12% no price, L10 1/10, L3 0/3
+- Dylan Coghlan (1.8, 14.1, no PP): G 2% +2200 DK -2.8, L10 0/10, L3 0/3 | P 13% no price, L10 1/10, L3 0/3 | A 12% no price, L10 1/10, L3 0/3
 TBL
 - Nikita Kucherov (3.5, 21.0, PP1): G 41% +175 DK +4.3, L10 4/10, L3 1/3 | P 76% no price, L10 7/10, L3 2/3 | A 60% -125 FD +4.9, L10 5/10, L3 1/3
 - Jake Guentzel (2.5, 21.1, PP1): G 39% +155 FD -0.3, L10 4/10, L3 1/3 | P 69% -210 DK +1.2, L10 8/10, L3 3/3 | A 47% +116 FD +0.4, L10 6/10, L3 2/3
 - Brayden Point (2.3, 18.8, PP1): G 24% +235 DK -5.5, L10 1/10, L3 0/3 | P 59% -145 DK -0.3, L10 6/10, L3 0/3 | A 42% +130 DK -1.2, L10 5/10, L3 0/3
 - John Carlson (2.3, 19.7, PP1): G 18% +500 FD +1.0, L10 2/10, L3 0/3 | P 51% -110 DK -1.7, L10 6/10, L3 1/3 | A 40% +130 DK -3.7, L10 5/10, L3 1/3
 - Anthony Cirelli (1.6, 17.2, PP2): G 25% +330 DK +2.0, L10 3/10, L3 1/3 | P 46% +110 DK -1.9, L10 6/10, L3 1/3 | A 30% +205 DK -3.0, L10 3/10, L3 0/3
-- Charle-Edouard D'Astous (1.4, 17.8, PP2): G 10% +900 DK +0.1, L10 2/10, L3 0/3 | P 35% +160 DK -3.8, L10 4/10, L3 0/3 | A 28% +205 DK -5.2, L10 3/10, L3 0/3
+- Charle-Edouard D'Astous (1.4, 17.8, PP2): G 10% +900 DK +0.1, L10 2/10, L3 0/3 | P 35% +160 DK -3.7, L10 4/10, L3 0/3 | A 28% +205 DK -5.1, L10 3/10, L3 0/3
 - Ryan McDonagh (0.8, 17.3, no PP): G 10% +1600 DK +4.3, L10 0/10, L3 0/3 | P 31% no price, L10 1/10, L3 0/3 | A 24% no price, L10 1/10, L3 0/3
 - Gage Goncalves (0.8, 14.8, PP2): G 11% +650 DK -2.4, L10 1/10, L3 1/3 | P 30% +195 DK -3.4, L10 2/10, L3 1/3 | A 22% +300 DK -3.2, L10 1/10, L3 0/3
 - Yanni Gourde (1.1, 14.6, PP2): G 11% +725 FD -1.6, L10 1/10, L3 0/3 | P 30% no price, L10 2/10, L3 1/3 | A 21% no price, L10 1/10, L3 1/3
@@ -405,7 +405,7 @@ CAR
 - Sebastian Aho (2.2, 19.7, PP1): G 33% +140 FD -8.2, L10 4/10, L3 1/3 | P 67% no price, L10 8/10, L3 3/3 | A 50% -122 FD -4.8, L10 7/10, L3 3/3
 - Jackson Blake (2.5, 17.7, PP1): G 25% +210 FD -7.1, L10 5/10, L3 2/3 | P 56% -180 DK -7.8, L10 9/10, L3 3/3 | A 37% +112 FD -10.2, L10 4/10, L3 1/3
 - Andrei Svechnikov (2.8, 17.4, PP1): G 33% +150 FD -7.3, L10 4/10, L3 1/3 | P 54% -200 DK -12.7, L10 6/10, L3 1/3 | A 36% +125 DK -8.5, L10 3/10, L3 0/3
-- Shayne Gostisbehere (1.7, 17.6, PP1): G 17% +500 DK +0.5, L10 1/10, L3 0/3 | P 52% -145 DK -6.9, L10 6/10, L3 2/3 | A 42% -106 FD -9.5, L10 6/10, L3 2/3
+- Shayne Gostisbehere (1.7, 17.6, PP1): G 17% +500 DK +0.5, L10 1/10, L3 0/3 | P 52% -145 DK -6.8, L10 6/10, L3 2/3 | A 42% -106 FD -9.5, L10 6/10, L3 2/3
 - Logan Stankoven (2.4, 16.7, PP2): G 25% +240 FD -4.2, L10 2/10, L3 0/3 | P 46% -125 DK -9.4, L10 8/10, L3 2/3 | A 29% +175 DK -7.1, L10 7/10, L3 2/3
 - Taylor Hall (2.1, 13.2, PP2): G 20% +340 FD -2.4, L10 1/10, L3 1/3 | P 43% +108 FD -5.4, L10 4/10, L3 2/3 | A 32% +200 DK -1.2, L10 4/10, L3 2/3
 - Jordan Staal (1.0, 15.3, no PP): G 20% +525 FD +4.4, L10 0/10, L3 0/3 | P 40% +145 DK -0.9, L10 3/10, L3 3/3 | A 21% +265 DK -6.5, L10 3/10, L3 3/3
@@ -534,7 +534,7 @@ SJS
 - Tyler Toffoli (1.8, 13.0, PP2): G 21% +410 FD +1.4, L10 3/10, L3 1/3 | P 44% +130 DK +0.4, L10 5/10, L3 2/3 | A 32% +240 DK +2.3, L10 4/10, L3 1/3
 - Michael Misa (2.2, 15.1, PP2): G 20% +430 FD +1.1, L10 3/10, L3 1/3 | P 44% +145 DK +2.9, L10 6/10, L3 2/3 | A 27% +245 DK -2.4, L10 3/10, L3 1/3
 - Collin Graf (0.7, 15.6, no PP): G 22% +600 FD +7.3, L10 1/10, L3 0/3 | P 40% no price, L10 3/10, L3 1/3 | A 23% no price, L10 2/10, L3 1/3
-- Dmitry Orlov (1.3, 17.5, PP1): G 5% +900 DK -4.6, L10 1/10, L3 0/3 | P 39% +150 DK -0.8, L10 4/10, L3 1/3 | A 36% +195 DK +1.7, L10 4/10, L3 1/3
+- Dmitry Orlov (1.3, 17.5, PP1): G 5% +900 DK -4.6, L10 1/10, L3 0/3 | P 39% +150 DK -0.7, L10 4/10, L3 1/3 | A 36% +195 DK +1.7, L10 4/10, L3 1/3
 - Adam Gaudette (0.9, 11.0, PP2): G 24% +460 FD +5.9, L10 3/10, L3 1/3 | P 32% no price, L10 3/10, L3 1/3 | A 12% no price, L10 1/10, L3 1/3
 - Darnell Nurse (1.6, 21.7, no PP): G 6% +1600 DK +0.2, L10 0/10, L3 0/3 | P 24% no price, L10 1/10, L3 0/3 | A 18% no price, L10 1/10, L3 0/3
 - Ty Dellandrea (0.8, 13.0, no PP): G 5% +1100 DK -3.7, L10 0/10, L3 0/3 | P 20% no price, L10 1/10, L3 0/3 | A 17% no price, L10 1/10, L3 0/3
@@ -644,6 +644,7 @@ Priced players missing from the projected lineups:
 - Albert Johansson DET (not on any lineup)
 - David Jiricek PHI (listed scratched)
 - Florian Xhekaj MTL (listed scratched)
+- Anton Silaev NJD (listed scratched)
 Unconfirmed goalies:
 - MTL: Jakub Dobes (expected, not confirmed)
 - VGK: Adin Hill (expected, not confirmed)
