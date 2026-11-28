@@ -1,7 +1,7 @@
 ICE ENGINE SLATE REPORT  2026-11-28
-Lineups pulled: Nov 28, 6:10 PM ET
+Lineups pulled: Nov 28, 6:47 PM ET
 Prices pulled:  Nov 28, 4:26 PM ET
-Goalies pulled: Nov 28, 6:10 PM ET
+Goalies pulled: Nov 28, 6:47 PM ET
 Times are US Eastern. Read-only: built from the same models as the board.
 
 GAMES (start, projected goals, model game total; book game totals are not pulled)
@@ -34,7 +34,7 @@ GOALIES (shrunk two-season save %, raw save % and games)
 - PIT: Arturs Silovs CONFIRMED 0.888 (0.883 raw, 54 GP)
 - OTT: Samuel Ersson expected 0.880 (0.869 raw, 44 GP)  | also listed: Linus Ullmark 0.901 (0.900 raw, 64 GP)
 - CAR: Pyotr Kochetkov expected 0.906 (0.906 raw, 24 GP)  | also listed: Brandon Bussi 0.896 (0.893 raw, 49 GP)
-- WSH: Clay Stevenson CONFIRMED no stats (unmatched name)
+- WSH: Clay Stevenson CONFIRMED 0.901 (0.893 raw, 9 GP)
 - STL: Jordan Binnington CONFIRMED 0.878 (0.869 raw, 48 GP)
 - NYI: Ilya Sorokin CONFIRMED 0.908 (0.909 raw, 72 GP)
 - PHI: Joseph Woll expected 0.897 (0.895 raw, 53 GP)  | also listed: Dan Vladar 0.900 (0.899 raw, 66 GP)
