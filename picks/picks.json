@@ -1682,14 +1682,14 @@
           "id": 105,
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "hit",
           "legs": [
             {
               "player": "Kevin Fiala",
               "team": "LAK",
               "market": "1+ pt",
               "price": "-105",
-              "result": "pending"
+              "result": "hit"
             }
           ]
         },
@@ -1697,14 +1697,14 @@
           "id": 106,
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "miss",
           "legs": [
             {
               "player": "Mikko Rantanen",
               "team": "DAL",
               "market": "1+ ast",
               "price": "-115",
-              "result": "pending"
+              "result": "miss"
             }
           ]
         }
