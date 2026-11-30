@@ -1,144 +1,97 @@
-ICE ENGINE SLATE REPORT  2026-11-29
-Lineups pulled: Nov 29, 11:53 PM ET
-Prices pulled:  Nov 29, 4:09 PM ET
-Goalies pulled: Nov 29, 11:53 PM ET
+ICE ENGINE SLATE REPORT  2026-11-30
+Lineups pulled: none yet
+Prices pulled:  none yet
+Goalies pulled: none yet
 Times are US Eastern. Read-only: built from the same models as the board.
 
 GAMES (start, projected goals, model game total; book game totals are not pulled)
-- 2:00 PM ET  MIN 3.22 @ CHI 2.59  (total 5.81)
-- 5:00 PM ET  VAN 2.74 @ BOS 3.57  (total 6.31)  green light: BOS
+- 1:00 PM ET  OTT 2.96 @ NSH 2.96  (total 5.92)
+- 7:00 PM ET  CAR 3.14 @ NYR 2.74  (total 5.88)
+- 7:00 PM ET  CBJ 2.84 @ PIT 3.22  (total 6.06)
+- 7:30 PM ET  PHI 2.79 @ TOR 3.25  (total 6.05)
+- 7:30 PM ET  CHI 2.56 @ WPG 3.04  (total 5.60)
+- 9:30 PM ET  MTL 3.19 @ UTA 3.27  (total 6.45)
 
 GOALIES (shrunk two-season save %, raw save % and games)
-- MIN: Jesper Wallstedt expected 0.914 (0.916 raw, 59 GP)  | also listed: Filip Gustavsson 0.903 (0.903 raw, 52 GP)
-- CHI: Drew Commesso expected 0.904 (0.880 raw, 1 GP)  | also listed: Spencer Knight 0.901 (0.900 raw, 77 GP)
-- VAN: Leevi Merilainen expected 0.882 (0.874 raw, 41 GP)  | also listed: Kevin Lankinen 0.874 (0.865 raw, 57 GP)
-- BOS: Michael DiPietro expected 0.909 (0.917 raw, 9 GP)  | also listed: Jeremy Swayman 0.905 (0.905 raw, 74 GP)
+- OTT: no goalie listed
+- NSH: no goalie listed
+- CAR: no goalie listed
+- NYR: no goalie listed
+- CBJ: no goalie listed
+- PIT: no goalie listed
+- PHI: no goalie listed
+- TOR: no goalie listed
+- CHI: no goalie listed
+- WPG: no goalie listed
+- MTL: no goalie listed
+- UTA: no goalie listed
 
 INJURED / OUT (scratches in brackets)
-- MIN: Quinn Hughes (undisclosed); Danila Yurov (upper body); Olli Maatta (upper body) [Viking Gustafsson Nyberg]
-- CHI: Tyler Bertuzzi (injured); Connor Bedard (shoulder surgery); Bowen Byram (upper body); Patrick Kane (lower body); Jordan Greenway (upper body) [Kevin Korchinski]
-- VAN: Brendan Gallagher (lower body); Thatcher Demko (hip); Guillaume Brisebois (undisclosed); Elias Pettersson (upper body) [Cameron Crotty, Arshdeep Bains, Chase Wouters]
-- BOS: David Pastrnak (lower body) [Frederic Brunet, Connor Clifton]
+- OTT: none listed
+- NSH: none listed
+- CAR: none listed
+- NYR: none listed
+- CBJ: none listed
+- PIT: none listed
+- PHI: none listed
+- TOR: none listed
+- CHI: none listed
+- WPG: none listed
+- MTL: none listed
+- UTA: none listed
 Questionable: no projected skater carries a questionable or day-to-day note.
 
 TEAM FORM, last 10 regular-season games (per game: GF / GA | shots for / against | PP | PK)
-- MIN: 4.1 / 2.7 | 25.9 / 27.7 | PP 20.6% (7/34) | PK 75.0%
-- CHI: 3.3 / 3.5 | 23.5 / 31.1 | PP 56.5% (13/23) | PK 81.8%
-- VAN: 2.4 / 4.1 | 24.2 / 30.5 | PP 18.8% (6/32) | PK 51.6%
-- BOS: 3.1 / 3.2 | 28.8 / 25.6 | PP 20.6% (7/34) | PK 87.1%
+- OTT: 3.4 / 2.7 | 27.4 / 24.8 | PP 9.1% (3/33) | PK 81.2%
+- NSH: 3.3 / 2.8 | 27.5 / 30.7 | PP 8.3% (2/24) | PK 88.2%
+- CAR: 4.3 / 2.2 | 34.0 / 21.7 | PP 24.1% (7/29) | PK 80.8%
+- NYR: 2.4 / 2.3 | 28.3 / 26.7 | PP 21.2% (7/33) | PK 83.3%
+- CBJ: 2.0 / 3.4 | 28.6 / 28.3 | PP 20.0% (4/20) | PK 75.0%
+- PIT: 2.8 / 3.4 | 29.6 / 27.6 | PP 23.1% (6/26) | PK 75.0%
+- PHI: 3.4 / 3.4 | 25.1 / 24.4 | PP 22.2% (8/36) | PK 73.1%
+- TOR: 2.3 / 3.6 | 25.5 / 28.5 | PP 20.0% (4/20) | PK 70.8%
+- CHI: 3.5 / 3.3 | 23.0 / 29.9 | PP 56.0% (14/25) | PK 84.8%
+- WPG: 3.8 / 2.6 | 26.0 / 27.6 | PP 26.1% (6/23) | PK 79.2%
+- MTL: 1.9 / 3.2 | 26.7 / 26.4 | PP 8.0% (2/25) | PK 72.4%
+- UTA: 3.3 / 3.7 | 28.6 / 24.6 | PP 17.9% (5/28) | PK 74.3%
 
 TOP 15 GOALS BY ROLE-ADJUSTED CHANCE
-1. Morgan Geekie BOS 34%; best +160 DK; edge -4.7; DK +160; FD +155; L10 4/10; L3 2/3; 2.4 shots; 16.8 min; PP1
-2. James Hagens BOS 28%; best +215 DK; edge -3.4; DK +215; FD +200; L10 5/10; L3 2/3; 2.3 shots; 13.3 min; no PP
-3. Pavel Zacha BOS 28%; best +170 FD; edge -9.4; DK +135; FD +170; L10 3/10; L3 1/3; 1.9 shots; 19.3 min; PP1
-4. JJ Peterka BOS 28%; best +160 DK; edge -10.9; DK +160; FD +155; L10 3/10; L3 1/3; 2.7 shots; 17.9 min; PP1
-5. Jake DeBrusk VAN 27%; best +200 FD; edge -6.6; DK +190; FD +200; L10 4/10; L3 1/3; 2.5 shots; 17.1 min; PP1
-6. Brock Boeser VAN 26%; best +240 DK; edge -3.7; DK +240; FD +240; L10 1/10; L3 0/3; 1.7 shots; 20.1 min; PP1
-7. Elias Lindholm BOS 24%; best +180 FD; edge -11.4; DK +145; FD +180; L10 3/10; L3 0/3; 2.6 shots; 17.0 min; PP1
-8. Casey Mittelstadt BOS 23%; best +260 FD; edge -4.9; DK +230; FD +260; L10 3/10; L3 1/3; 1.2 shots; 14.8 min; PP2
-9. Marco Rossi VAN 21%; best +350 FD; edge -0.9; DK +320; FD +350; L10 2/10; L3 1/3; 1.8 shots; 15.9 min; PP1
-10. Fraser Minten BOS 21%; best +250 FD; edge -7.8; DK +225; FD +250; L10 4/10; L3 1/3; 1.8 shots; 16.4 min; PP2
-11. Jonathan Lekkerimaki VAN 20%; best +330 DK; edge -3.0; DK +330; FD +310; L10 1/10; L3 0/3; 1.3 shots; 16.1 min; PP1
-12. Matthew Poitras BOS 18%; best +425 DK; edge -1.0; DK +425; FD +340; L10 0/10; L3 0/3; 1.3 shots; 10.1 min; PP2
-13. Drew O'Connor VAN 17%; best +500 DK; edge +0.3; DK +500; FD +490; L10 1/10; L3 0/3; 1.1 shots; 15.1 min; no PP
-14. Linus Karlsson VAN 17%; best +420 FD; edge -2.7; DK +390; FD +420; L10 1/10; L3 0/3; 1.9 shots; 14.6 min; PP2
-15. Liam Ohgren VAN 15%; best +500 FD; edge -1.2; DK +450; FD +500; L10 1/10; L3 1/3; 2.4 shots; 13.8 min; PP2
 
 TOP 15 POINTS BY ROLE-ADJUSTED CHANCE
-1. Pavel Zacha BOS 61%; best -235 FD; edge -9.3; DK -; FD -235; L10 6/10; L3 2/3; 1.9 shots; 19.3 min; PP1
-2. Charlie McAvoy BOS 57%; best -186 FD; edge -8.1; DK -200; FD -186; L10 3/10; L3 1/3; 1.3 shots; 24.5 min; PP1
-3. Morgan Geekie BOS 56%; best -205 DK; edge -11.2; DK -205; FD -215; L10 7/10; L3 2/3; 2.4 shots; 16.8 min; PP1
-4. Brock Boeser VAN 53%; best -138 FD; edge -4.7; DK -160; FD -138; L10 8/10; L3 1/3; 1.7 shots; 20.1 min; PP1
-5. James Hagens BOS 50%; best -130 DK; edge -6.1; DK -130; FD -150; L10 6/10; L3 2/3; 2.3 shots; 13.3 min; no PP
-6. Elias Lindholm BOS 50%; best -186 FD; edge -15.1; DK -215; FD -186; L10 4/10; L3 0/3; 2.6 shots; 17.0 min; PP1
-7. Filip Hronek VAN 47%; best -104 FD; edge -3.6; DK -110; FD -104; L10 6/10; L3 2/3; 2.2 shots; 27.3 min; PP1
-8. JJ Peterka BOS 47%; best -220 DK; edge -21.7; DK -220; FD -265; L10 5/10; L3 2/3; 2.7 shots; 17.9 min; PP1
-9. Casey Mittelstadt BOS 46%; best -132 FD; edge -11.0; DK -140; FD -132; L10 4/10; L3 1/3; 1.2 shots; 14.8 min; PP2
-10. Jake DeBrusk VAN 44%; best -120 DK; edge -10.1; DK -120; FD -125; L10 5/10; L3 2/3; 2.5 shots; 17.1 min; PP1
-11. Jonathan Lekkerimaki VAN 43%; best +112 FD; edge -3.9; DK +110; FD +112; L10 4/10; L3 1/3; 1.3 shots; 16.1 min; PP1
-12. Marco Rossi VAN 41%; best +106 FD; edge -7.8; DK -105; FD +106; L10 2/10; L3 1/3; 1.8 shots; 15.9 min; PP1
-13. Fraser Minten BOS 34%; best +105 DK; edge -14.5; DK +105; FD -111; L10 5/10; L3 1/3; 1.8 shots; 16.4 min; PP2
-14. Zeev Buium VAN 31%; best +185 DK; edge -4.3; DK +185; FD -; L10 5/10; L3 2/3; 0.9 shots; 22.2 min; PP2
-15. Matthew Poitras BOS 28%; best +132 FD; edge -15.0; DK -; FD +132; L10 0/10; L3 0/3; 1.3 shots; 10.1 min; PP2
 
 TOP 15 ASSISTS BY ROLE-ADJUSTED CHANCE
-1. Charlie McAvoy BOS 49%; best -136 FD; edge -8.9; DK -150; FD -136; L10 3/10; L3 1/3; 1.3 shots; 24.5 min; PP1
-2. Filip Hronek VAN 42%; best +122 FD; edge -3.5; DK +110; FD +122; L10 5/10; L3 1/3; 2.2 shots; 27.3 min; PP1
-3. Pavel Zacha BOS 41%; best -108 FD; edge -11.4; DK -125; FD -108; L10 5/10; L3 2/3; 1.9 shots; 19.3 min; PP1
-4. Brock Boeser VAN 37%; best +150 FD; edge -3.3; DK +115; FD +150; L10 8/10; L3 1/3; 1.7 shots; 20.1 min; PP1
-5. Elias Lindholm BOS 35%; best +126 FD; edge -9.4; DK +105; FD +126; L10 2/10; L3 0/3; 2.6 shots; 17.0 min; PP1
-6. Morgan Geekie BOS 30%; best +124 FD; edge -14.2; DK +105; FD +124; L10 5/10; L3 1/3; 2.4 shots; 16.8 min; PP1
-7. Marco Rossi VAN 29%; best +190 FD; edge -5.1; DK +170; FD +190; L10 1/10; L3 1/3; 1.8 shots; 15.9 min; PP1
-8. Jonathan Lekkerimaki VAN 28%; best +220 FD; edge -3.2; DK +200; FD +220; L10 3/10; L3 1/3; 1.3 shots; 16.1 min; PP1
-9. Casey Mittelstadt BOS 27%; best +148 FD; edge -13.3; DK +145; FD +148; L10 2/10; L3 0/3; 1.2 shots; 14.8 min; PP2
-10. James Hagens BOS 26%; best +170 DK; edge -10.8; DK +170; FD +158; L10 2/10; L3 0/3; 2.3 shots; 13.3 min; no PP
-11. Zeev Buium VAN 25%; best +235 DK; edge -5.3; DK +235; FD -; L10 3/10; L3 2/3; 0.9 shots; 22.2 min; PP2
-12. JJ Peterka BOS 23%; best +100 DK; edge -26.6; DK +100; FD -111; L10 3/10; L3 2/3; 2.7 shots; 17.9 min; PP1
-13. Jake DeBrusk VAN 21%; best +215 DK; edge -10.9; DK +215; FD +210; L10 2/10; L3 1/3; 2.5 shots; 17.1 min; PP1
-14. Fraser Minten BOS 19%; best +265 DK; edge -8.3; DK +265; FD +200; L10 1/10; L3 0/3; 1.8 shots; 16.4 min; PP2
-15. Matthew Poitras BOS 13%; best +260 FD; edge -14.4; DK -; FD +260; L10 0/10; L3 0/3; 1.3 shots; 10.1 min; PP2
 
 TOP 15 BY EDGE (all three markets)
-1. Jamie Oleksiak VAN Goals 7%; best +2100 FD; edge +2.0; DK +1500; FD +2100; L10 0/10; L3 0/3; 0.5 shots; 16.6 min; no PP
-2. Zeev Buium VAN Goals 9%; best +1100 DK; edge +0.8; DK +1100; FD +1100; L10 3/10; L3 1/3; 0.9 shots; 22.2 min; PP2
-3. Elias Pettersson VAN Goals 6%; best +1700 FD; edge +0.4; DK +1500; FD +1700; L10 0/10; L3 0/3; 1.3 shots; 18.4 min; no PP
-4. Tom Willander VAN Goals 5%; best +1900 FD; edge +0.3; DK +1500; FD +1900; L10 0/10; L3 0/3; 1.0 shots; 20.0 min; no PP
-5. Drew O'Connor VAN Goals 17%; best +500 DK; edge +0.3; DK +500; FD +490; L10 1/10; L3 0/3; 1.1 shots; 15.1 min; no PP
-6. Will Borgen BOS Goals 7%; best +1400 FD; edge +0.1; DK +1100; FD +1400; L10 0/10; L3 0/3; 1.1 shots; 19.2 min; no PP
-7. Mark Kastelic BOS Goals 12%; best +750 FD; edge +0.1; DK +600; FD +750; L10 1/10; L3 0/3; 1.0 shots; 10.8 min; no PP
-8. Hampus Lindholm BOS Goals 6%; best +1400 DK; edge -0.3; DK +1400; FD +1400; L10 0/10; L3 0/3; 1.2 shots; 20.6 min; PP2
-9. Luke Schenn VAN Goals 2%; best +4000 DK; edge -0.5; DK +4000; FD -; L10 0/10; L3 0/3; 0.5 shots; 11.9 min; no PP
-10. Mason Lohrei BOS Goals 9%; best +950 DK; edge -0.7; DK +950; FD +800; L10 0/10; L3 0/3; 1.4 shots; 17.3 min; PP2
-11. Marco Rossi VAN Goals 21%; best +350 FD; edge -0.9; DK +320; FD +350; L10 2/10; L3 1/3; 1.8 shots; 15.9 min; PP1
-12. Matthew Poitras BOS Goals 18%; best +425 DK; edge -1.0; DK +425; FD +340; L10 0/10; L3 0/3; 1.3 shots; 10.1 min; PP2
-13. Liam Ohgren VAN Goals 15%; best +500 FD; edge -1.2; DK +450; FD +500; L10 1/10; L3 1/3; 2.4 shots; 13.8 min; PP2
-14. Filip Hronek VAN Goals 9%; best +800 FD; edge -1.6; DK +700; FD +800; L10 1/10; L3 1/3; 2.2 shots; 27.3 min; PP1
-15. Jonathan Aspirot BOS Goals 4%; best +1400 DK; edge -2.2; DK +1400; FD +1200; L10 0/10; L3 0/3; 1.4 shots; 15.9 min; no PP
-7 of 62 priced legs show a positive edge at the best book.
+0 of 0 priced legs show a positive edge at the best book.
 
-ALL PRICED SKATERS (shots/game last 10, minutes, PP unit | G | P | A: chance, best price, edge, last 10)
-MIN
+ALL PRICED SKATERS (shots/game last 10, minutes, PP unit | G | P | A: chance, best price, edge, last 10)  [NO PRICES PULLED: every projected skater, model chance only]
+OTT
+NSH
+CAR
+NYR
+CBJ
+PIT
+PHI
+TOR
 CHI
-VAN
-- Brock Boeser (1.7, 20.1, PP1): G 26% +240 DK -3.7, L10 1/10, L3 0/3 | P 53% -138 FD -4.7, L10 8/10, L3 1/3 | A 37% +150 FD -3.3, L10 8/10, L3 1/3
-- Filip Hronek (2.2, 27.3, PP1): G 9% +800 FD -1.6, L10 1/10, L3 1/3 | P 47% -104 FD -3.6, L10 6/10, L3 2/3 | A 42% +122 FD -3.5, L10 5/10, L3 1/3
-- Jake DeBrusk (2.5, 17.1, PP1): G 27% +200 FD -6.6, L10 4/10, L3 1/3 | P 44% -120 DK -10.1, L10 5/10, L3 2/3 | A 21% +215 DK -10.9, L10 2/10, L3 1/3
-- Jonathan Lekkerimaki (1.3, 16.1, PP1): G 20% +330 DK -3.0, L10 1/10, L3 0/3 | P 43% +112 FD -3.9, L10 4/10, L3 1/3 | A 28% +220 FD -3.2, L10 3/10, L3 1/3
-- Marco Rossi (1.8, 15.9, PP1): G 21% +350 FD -0.9, L10 2/10, L3 1/3 | P 41% +106 FD -7.8, L10 2/10, L3 1/3 | A 29% +190 FD -5.1, L10 1/10, L3 1/3
-- Linus Karlsson (1.9, 14.6, PP2): G 17% +420 FD -2.7, L10 1/10, L3 0/3 | P 37% no price, L10 1/10, L3 0/3 | A 23% no price, L10 0/10, L3 0/3
-- Zeev Buium (0.9, 22.2, PP2): G 9% +1100 DK +0.8, L10 3/10, L3 1/3 | P 31% +185 DK -4.3, L10 5/10, L3 2/3 | A 25% +235 DK -5.3, L10 3/10, L3 2/3
-- Liam Ohgren (2.4, 13.8, PP2): G 15% +500 FD -1.2, L10 1/10, L3 1/3 | P 29% no price, L10 3/10, L3 2/3 | A 16% no price, L10 2/10, L3 1/3
-- Drew O'Connor (1.1, 15.1, no PP): G 17% +500 DK +0.3, L10 1/10, L3 0/3 | P 27% no price, L10 1/10, L3 0/3 | A 12% no price, L10 0/10, L3 0/3
-- Tom Willander (1.0, 20.0, no PP): G 5% +1900 FD +0.3, L10 0/10, L3 0/3 | P 23% no price, L10 1/10, L3 0/3 | A 19% no price, L10 1/10, L3 0/3
-- Paul Cotter (0.8, 14.1, PP2): G 12% +575 FD -3.3, L10 1/10, L3 1/3 | P 20% no price, L10 2/10, L3 1/3 | A 11% no price, L10 1/10, L3 0/3
-- Jamie Oleksiak (0.5, 16.6, no PP): G 7% +2100 FD +2.0, L10 0/10, L3 0/3 | P 19% no price, L10 1/10, L3 0/3 | A 14% no price, L10 1/10, L3 0/3
-- Luke Schenn (0.5, 11.9, no PP): G 2% +4000 DK -0.5, L10 0/10, L3 0/3 | P 15% no price, L10 2/10, L3 2/3 | A 13% no price, L10 2/10, L3 2/3
-- Elias Pettersson (1.3, 18.4, no PP): G 6% +1700 FD +0.4, L10 0/10, L3 0/3 | P 14% no price, L10 0/10, L3 0/3 | A 9% no price, L10 0/10, L3 0/3
-BOS
-- Pavel Zacha (1.9, 19.3, PP1): G 28% +170 FD -9.4, L10 3/10, L3 1/3 | P 61% -235 FD -9.3, L10 6/10, L3 2/3 | A 41% -108 FD -11.4, L10 5/10, L3 2/3
-- Charlie McAvoy (1.3, 24.5, PP1): G 13% +500 DK -4.1, L10 0/10, L3 0/3 | P 57% -186 FD -8.1, L10 3/10, L3 1/3 | A 49% -136 FD -8.9, L10 3/10, L3 1/3
-- Morgan Geekie (2.4, 16.8, PP1): G 34% +160 DK -4.7, L10 4/10, L3 2/3 | P 56% -205 DK -11.2, L10 7/10, L3 2/3 | A 30% +124 FD -14.2, L10 5/10, L3 1/3
-- James Hagens (2.3, 13.3, no PP): G 28% +215 DK -3.4, L10 5/10, L3 2/3 | P 50% -130 DK -6.1, L10 6/10, L3 2/3 | A 26% +170 DK -10.8, L10 2/10, L3 0/3
-- Elias Lindholm (2.6, 17.0, PP1): G 24% +180 FD -11.4, L10 3/10, L3 0/3 | P 50% -186 FD -15.1, L10 4/10, L3 0/3 | A 35% +126 FD -9.4, L10 2/10, L3 0/3
-- JJ Peterka (2.7, 17.9, PP1): G 28% +160 DK -10.9, L10 3/10, L3 1/3 | P 47% -220 DK -21.7, L10 5/10, L3 2/3 | A 23% +100 DK -26.6, L10 3/10, L3 2/3
-- Casey Mittelstadt (1.2, 14.8, PP2): G 23% +260 FD -4.9, L10 3/10, L3 1/3 | P 46% -132 FD -11.0, L10 4/10, L3 1/3 | A 27% +148 FD -13.3, L10 2/10, L3 0/3
-- Fraser Minten (1.8, 16.4, PP2): G 21% +250 FD -7.8, L10 4/10, L3 1/3 | P 34% +105 DK -14.5, L10 5/10, L3 1/3 | A 19% +265 DK -8.3, L10 1/10, L3 0/3
-- Marat Khusnutdinov (1.3, 14.1, no PP): G 15% +425 DK -4.4, L10 0/10, L3 0/3 | P 34% no price, L10 1/10, L3 0/3 | A 21% no price, L10 1/10, L3 0/3
-- Mason Lohrei (1.4, 17.3, PP2): G 9% +950 DK -0.7, L10 0/10, L3 0/3 | P 30% no price, L10 4/10, L3 3/3 | A 22% no price, L10 4/10, L3 3/3
-- Matthew Poitras (1.3, 10.1, PP2): G 18% +425 DK -1.0, L10 0/10, L3 0/3 | P 28% +132 FD -15.0, L10 0/10, L3 0/3 | A 13% +260 FD -14.4, L10 0/10, L3 0/3
-- Tanner Jeannot (1.4, 10.9, no PP): G 8% +750 FD -3.8, L10 1/10, L3 0/3 | P 27% no price, L10 3/10, L3 1/3 | A 19% no price, L10 2/10, L3 1/3
-- Hampus Lindholm (1.2, 20.6, PP2): G 6% +1400 DK -0.3, L10 0/10, L3 0/3 | P 27% no price, L10 2/10, L3 1/3 | A 22% no price, L10 2/10, L3 1/3
-- Nikita Zadorov (1.1, 19.7, no PP): G 2% +1700 DK -3.4, L10 0/10, L3 0/3 | P 25% no price, L10 3/10, L3 1/3 | A 23% no price, L10 3/10, L3 1/3
-- Mark Kastelic (1.0, 10.8, no PP): G 12% +750 FD +0.1, L10 1/10, L3 0/3 | P 23% no price, L10 1/10, L3 0/3 | A 13% no price, L10 0/10, L3 0/3
-- Will Borgen (1.1, 19.2, no PP): G 7% +1400 FD +0.1, L10 0/10, L3 0/3 | P 19% no price, L10 1/10, L3 0/3 | A 14% no price, L10 1/10, L3 0/3
-- Sean Kuraly (1.2, 11.7, no PP): G 7% +750 DK -5.1, L10 0/10, L3 0/3 | P 19% no price, L10 1/10, L3 0/3 | A 14% no price, L10 1/10, L3 0/3
-- Jonathan Aspirot (1.4, 15.9, no PP): G 4% +1400 DK -2.2, L10 0/10, L3 0/3 | P 16% no price, L10 0/10, L3 0/3 | A 12% no price, L10 0/10, L3 0/3
+WPG
+MTL
+UTA
 
 DATA CHECKS
-Games with no prices: MIN @ CHI
+Games with no prices: OTT @ NSH, CAR @ NYR, CBJ @ PIT, PHI @ TOR, CHI @ WPG, MTL @ UTA
+Teams with no lineup: OTT, NSH, CAR, NYR, CBJ, PIT, PHI, TOR, CHI, WPG, MTL, UTA
 Priced players missing from the projected lineups: none
 Unconfirmed goalies:
-- MIN: Jesper Wallstedt (expected, not confirmed)
-- CHI: Drew Commesso (expected, not confirmed)
-- VAN: Leevi Merilainen (expected, not confirmed)
-- BOS: Michael DiPietro (expected, not confirmed)
+- OTT: no goalie listed
+- NSH: no goalie listed
+- CAR: no goalie listed
+- NYR: no goalie listed
+- CBJ: no goalie listed
+- PIT: no goalie listed
+- PHI: no goalie listed
+- TOR: no goalie listed
+- CHI: no goalie listed
+- WPG: no goalie listed
+- MTL: no goalie listed
+- UTA: no goalie listed
