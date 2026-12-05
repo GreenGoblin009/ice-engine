@@ -1,7 +1,7 @@
 ICE ENGINE SLATE REPORT  2026-12-05
-Lineups pulled: Dec 5, 5:55 PM ET
+Lineups pulled: Dec 5, 6:20 PM ET
 Prices pulled:  Dec 5, 11:13 AM ET
-Goalies pulled: Dec 5, 5:55 PM ET
+Goalies pulled: Dec 5, 6:20 PM ET
 Times are US Eastern. Read-only: built from the same models as the board.
 
 GAMES (start, projected goals, model game total; book game totals are not pulled)
@@ -37,7 +37,7 @@ GOALIES (shrunk two-season save %, raw save % and games)
 - CAR: Brandon Bussi expected 0.898 (0.896 raw, 50 GP)  | also listed: Pyotr Kochetkov 0.906 (0.906 raw, 26 GP)
 - WPG: Nico Daws expected 0.903 (0.901 raw, 14 GP)  | also listed: Stuart Skinner 0.891 (0.888 raw, 71 GP)
 - VGK: Carter Hart expected 0.894 (0.889 raw, 34 GP)  | also listed: Adin Hill 0.890 (0.883 raw, 42 GP)
-- PHI: Joseph Woll expected 0.897 (0.895 raw, 55 GP)  | also listed: Dan Vladar 0.900 (0.899 raw, 67 GP)
+- PHI: Joseph Woll expected 0.897 (0.895 raw, 55 GP)  | also listed: Alexey Kolosov 0.905 (0 GP)
 - MIN: Filip Gustavsson expected 0.903 (0.903 raw, 52 GP)  | also listed: Jesper Wallstedt 0.913 (0.915 raw, 61 GP)
 - UTA: Karel Vejmelka expected 0.893 (0.891 raw, 84 GP)  | also listed: Sebastian Cossa 0.889 (0.869 raw, 13 GP)
 - LAK: Anton Forsberg expected 0.906 (0.907 raw, 46 GP)  | also listed: Darcy Kuemper 0.893 (0.891 raw, 67 GP)
@@ -63,7 +63,7 @@ INJURED / OUT (scratches in brackets)
 - CAR: Nikolaj Ehlers (lower body); Andrei Svechnikov (undisclosed) [Juuso Valimaki]
 - WPG: Nick Bjugstad (undisclosed); Vladislav Namestnikov (lower body); Dylan DeMelo (lower body); Isak Rosen (upper body) [Haydn Fleury, Ilya Lyubushkin]
 - VGK: Noah Hanifin (undisclosed); Mark Stone (undisclosed) [Alexander Holtz]
-- PHI: Nikita Grebenkin (back); Noel Acciari (undisclosed) [Simon Benoit, David Jiricek]
+- PHI: Nikita Grebenkin (back); Noel Acciari (undisclosed); Dan Vladar (lower body) [Simon Benoit, David Jiricek]
 - MIN: Danila Yurov (upper body); Olli Maatta (upper body) [Tyler Pitlick, David Spacek]
 - UTA: Kailer Yamamoto (illness); Mikhail Sergachev (lower body); Nick Schmaltz (lower body); Nate Schmidt (upper body); John Marino (upper body); Michael Carcone (upper body); Maveric Lamoureux (shoulder) [Tomas Lavoie]
 - LAK: Erik Gustafsson (broken hand) [Samuel Helenius, Corey Perry]
