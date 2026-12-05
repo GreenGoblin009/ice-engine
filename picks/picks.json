@@ -1882,6 +1882,21 @@
        "result": "pending"
       }
      ]
+    },
+    {
+     "id": 117,
+     "type": "Points & Assists",
+     "book": "",
+     "status": "pending",
+     "legs": [
+      {
+       "player": "Tristan Luneau",
+       "team": "ANA",
+       "market": "1+ pt",
+       "price": "+161",
+       "result": "pending"
+      }
+     ]
     }
    ]
   }
