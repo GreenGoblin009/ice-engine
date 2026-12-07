@@ -1,7 +1,7 @@
 ICE ENGINE SLATE REPORT  2026-12-07
-Lineups pulled: Dec 7, 9:30 AM ET
+Lineups pulled: Dec 7, 11:44 AM ET
 Prices pulled:  Dec 7, 9:30 AM ET
-Goalies pulled: Dec 7, 9:30 AM ET
+Goalies pulled: Dec 7, 11:44 AM ET
 Times are US Eastern. Read-only: built from the same models as the board.
 
 GAMES (start, projected goals, model game total; book game totals are not pulled)
@@ -11,7 +11,7 @@ GAMES (start, projected goals, model game total; book game totals are not pulled
 - 9:00 PM ET  WSH 3.44 @ VAN 3.01  (total 6.46)  green light: WSH
 
 GOALIES (shrunk two-season save %, raw save % and games)
-- COL: Scott Wedgewood expected 0.914 (0.916 raw, 55 GP)  | also listed: Ilya Nabokov 0.905 (0 GP)
+- COL: Ilya Nabokov CONFIRMED 0.905 (0 GP)
 - NYI: Ilya Sorokin expected 0.908 (0.908 raw, 75 GP)  | also listed: Semyon Varlamov 0.901 (0.895 raw, 10 GP)
 - CBJ: no goalie listed
 - TBL: no goalie listed
@@ -21,7 +21,7 @@ GOALIES (shrunk two-season save %, raw save % and games)
 - VAN: no goalie listed
 
 INJURED / OUT (scratches in brackets)
-- COL: Mackenzie Blackwood (lower body); Fedor Svechkov (lower body); Gavin Brindley (upper body); Nathan MacKinnon (lower body); Zachary L'Heureux (upper body); Josh Manson (lower body) [Mike Reilly]
+- COL: Mackenzie Blackwood (lower body); Fedor Svechkov (lower body); Gavin Brindley (upper body); Nathan MacKinnon (lower body); Zachary L'Heureux (upper body); Josh Manson (lower body) [Noah Juulsen]
 - NYI: Ryan Pulock (shoulder); Anthony Duclair (lower body); Kyle Palmieri (right ACL, right meniscus); Alexander Romanov (torn right ACL) [Mitchell Chaffee, Matt Kessel]
 - CBJ: none listed
 - TBL: none listed
@@ -34,7 +34,7 @@ Questionable: no projected skater carries a questionable or day-to-day note.
 TEAM FORM, last 10 regular-season games (per game: GF / GA | shots for / against | PP | PK)
 - COL: 4.2 / 2.1 | 31.6 / 26.2 | PP 27.3% (9/33) | PK 89.3%
 - NYI: 2.7 / 2.8 | 27.0 / 28.4 | PP 15.8% (3/19) | PK 73.7%
-- CBJ: 2.6 / 2.8 | 27.6 / 27.8 | PP 13.6% (3/22) | PK 76.7%
+- CBJ: 2.6 / 2.8 | 27.6 / 27.9 | PP 13.6% (3/22) | PK 76.7%
 - TBL: 2.0 / 2.7 | 25.7 / 23.5 | PP 13.6% (3/22) | PK 90.9%
 - NJD: 4.5 / 3.1 | 31.4 / 28.4 | PP 26.7% (8/30) | PK 80.8%
 - NYR: 2.9 / 2.7 | 27.4 / 29.3 | PP 30.0% (9/30) | PK 76.7%
@@ -43,11 +43,11 @@ TEAM FORM, last 10 regular-season games (per game: GF / GA | shots for / against
 
 TOP 15 GOALS BY ROLE-ADJUSTED CHANCE
 1. Martin Necas COL 38%; best +210 DK; edge +5.5; DK +210; FD +180; L10 3/10; L3 1/3; 2.8 shots; 19.8 min; no PP
-2. Artturi Lehkonen COL 33%; best +180 FD; edge -3.0; DK +170; FD +180; L10 7/10; L3 2/3; 2.6 shots; 19.0 min; PP2
+2. Artturi Lehkonen COL 33%; best +180 FD; edge -2.9; DK +170; FD +180; L10 7/10; L3 2/3; 2.6 shots; 19.0 min; PP2
 3. Bo Horvat NYI 32%; best +175 DK; edge -3.9; DK +175; FD +160; L10 0/10; L3 0/3; 2.1 shots; 21.1 min; PP1
 4. Brock Nelson COL 31%; best +220 FD; edge -0.7; DK +205; FD +220; L10 3/10; L3 0/3; 2.6 shots; 18.6 min; PP2
 5. Victor Eklund NYI 24%; best +360 DK; edge +2.5; DK +360; FD +360; L10 1/10; L3 0/3; 0.9 shots; 14.9 min; PP2
-6. Gabriel Landeskog COL 24%; best +265 DK; edge -3.5; DK +265; FD +260; L10 3/10; L3 1/3; 1.7 shots; 15.7 min; PP1
+6. Gabriel Landeskog COL 24%; best +265 DK; edge -3.4; DK +265; FD +260; L10 3/10; L3 1/3; 1.7 shots; 15.7 min; PP1
 7. Simon Holmstrom NYI 23%; best +330 FD; edge -0.6; DK +280; FD +330; L10 2/10; L3 1/3; 1.2 shots; 18.2 min; PP2
 8. Matthew Schaefer NYI 22%; best +300 DK; edge -2.9; DK +300; FD +290; L10 1/10; L3 0/3; 3.2 shots; 27.1 min; PP1
 9. Parker Kelly COL 22%; best +600 DK; edge +7.8; DK +600; FD +550; L10 3/10; L3 0/3; 1.6 shots; 13.1 min; no PP
@@ -66,7 +66,7 @@ TOP 15 POINTS BY ROLE-ADJUSTED CHANCE
 5. Matthew Schaefer NYI 55%; best -150 DK; edge -4.7; DK -150; FD -172; L10 2/10; L3 0/3; 3.2 shots; 27.1 min; PP1
 6. Artturi Lehkonen COL 55%; best -130 DK; edge -1.6; DK -130; FD -154; L10 7/10; L3 2/3; 2.6 shots; 19.0 min; PP2
 7. Gabriel Landeskog COL 50%; best -105 DK; edge -0.8; DK -105; FD -138; L10 6/10; L3 2/3; 1.7 shots; 15.7 min; PP1
-8. Nazem Kadri COL 50%; best -125 DK; edge -5.7; DK -125; FD -156; L10 7/10; L3 3/3; 2.6 shots; 18.3 min; PP1
+8. Nazem Kadri COL 50%; best -125 DK; edge -5.6; DK -125; FD -156; L10 7/10; L3 3/3; 2.6 shots; 18.3 min; PP1
 9. T.J. Hughes COL 47%; best -120 DK; edge -7.4; DK -120; FD -; L10 8/10; L3 2/3; 2.0 shots; 15.3 min; PP2
 10. Matias Maccelli NYI 45%; best +105 DK; edge -3.8; DK +105; FD -104; L10 5/10; L3 2/3; 1.6 shots; 15.0 min; PP1
 11. Simon Holmstrom NYI 42%; best +122 FD; edge -2.8; DK +100; FD +122; L10 6/10; L3 2/3; 1.2 shots; 18.2 min; PP2
@@ -77,7 +77,7 @@ TOP 15 POINTS BY ROLE-ADJUSTED CHANCE
 
 TOP 15 ASSISTS BY ROLE-ADJUSTED CHANCE
 1. Cale Makar COL 54%; best -145 DK; edge -4.9; DK -145; FD -; L10 4/10; L3 0/3; 2.6 shots; 23.2 min; PP1
-2. Martin Necas COL 46%; best +105 DK; edge -3.1; DK +105; FD +100; L10 5/10; L3 3/3; 2.8 shots; 19.8 min; no PP
+2. Martin Necas COL 46%; best +105 DK; edge -3.0; DK +105; FD +100; L10 5/10; L3 3/3; 2.8 shots; 19.8 min; no PP
 3. Matthew Schaefer NYI 39%; best +110 DK; edge -9.0; DK +110; FD +100; L10 1/10; L3 0/3; 3.2 shots; 27.1 min; PP1
 4. Nazem Kadri COL 37%; best +160 DK; edge -1.7; DK +160; FD +126; L10 5/10; L3 1/3; 2.6 shots; 18.3 min; PP1
 5. T.J. Hughes COL 36%; best +130 DK; edge -7.4; DK +130; FD -; L10 7/10; L3 1/3; 2.0 shots; 15.3 min; PP2
@@ -108,16 +108,16 @@ TOP 15 BY EDGE (all three markets)
 13. Artturi Lehkonen COL Assists 33%; best +205 DK; edge -0.1; DK +205; FD +168; L10 5/10; L3 1/3; 2.6 shots; 19.0 min; PP2
 14. Jaden Schwartz COL Assists 26%; best +280 DK; edge -0.4; DK +280; FD -; L10 1/10; L3 0/3; 2.0 shots; 14.2 min; PP2
 15. Sam Malinski COL Goals 7%; best +1200 DK; edge -0.4; DK +1200; FD +1100; L10 0/10; L3 0/3; 2.2 shots; 19.2 min; no PP
-12 of 63 priced legs show a positive edge at the best book.
+12 of 62 priced legs show a positive edge at the best book.
 
 ALL PRICED SKATERS (shots/game last 10, minutes, PP unit | G | P | A: chance, best price, edge, last 10)
 COL
-- Martin Necas (2.8, 19.8, no PP): G 38% +210 DK +5.5, L10 3/10, L3 1/3 | P 66% -175 DK +2.6, L10 6/10, L3 3/3 | A 46% +105 DK -3.1, L10 5/10, L3 3/3
+- Martin Necas (2.8, 19.8, no PP): G 38% +210 DK +5.5, L10 3/10, L3 1/3 | P 66% -175 DK +2.6, L10 6/10, L3 3/3 | A 46% +105 DK -3.0, L10 5/10, L3 3/3
 - Cale Makar (2.6, 23.2, PP1): G 22% +310 FD -2.8, L10 2/10, L3 1/3 | P 64% -220 DK -4.3, L10 5/10, L3 1/3 | A 54% -145 DK -4.9, L10 4/10, L3 0/3
 - Brock Nelson (2.6, 18.6, PP2): G 31% +220 FD -0.7, L10 3/10, L3 0/3 | P 57% -140 DK -0.9, L10 8/10, L3 2/3 | A 36% +150 DK -4.4, L10 7/10, L3 2/3
-- Artturi Lehkonen (2.6, 19.0, PP2): G 33% +180 FD -3.0, L10 7/10, L3 2/3 | P 55% -130 DK -1.6, L10 7/10, L3 2/3 | A 33% +205 DK -0.1, L10 5/10, L3 1/3
-- Gabriel Landeskog (1.7, 15.7, PP1): G 24% +265 DK -3.5, L10 3/10, L3 1/3 | P 50% -105 DK -0.8, L10 6/10, L3 2/3 | A 30% +195 DK -3.9, L10 4/10, L3 2/3
-- Nazem Kadri (2.6, 18.3, PP1): G 20% +240 FD -9.8, L10 3/10, L3 3/3 | P 50% -125 DK -5.7, L10 7/10, L3 3/3 | A 37% +160 DK -1.7, L10 5/10, L3 1/3
+- Artturi Lehkonen (2.6, 19.0, PP2): G 33% +180 FD -2.9, L10 7/10, L3 2/3 | P 55% -130 DK -1.6, L10 7/10, L3 2/3 | A 33% +205 DK -0.1, L10 5/10, L3 1/3
+- Gabriel Landeskog (1.7, 15.7, PP1): G 24% +265 DK -3.4, L10 3/10, L3 1/3 | P 50% -105 DK -0.8, L10 6/10, L3 2/3 | A 30% +195 DK -3.9, L10 4/10, L3 2/3
+- Nazem Kadri (2.6, 18.3, PP1): G 20% +240 FD -9.8, L10 3/10, L3 3/3 | P 50% -125 DK -5.6, L10 7/10, L3 3/3 | A 37% +160 DK -1.7, L10 5/10, L3 1/3
 - T.J. Hughes (2.0, 15.3, PP2): G 17% +350 DK -5.1, L10 3/10, L3 2/3 | P 47% -120 DK -7.4, L10 8/10, L3 2/3 | A 36% +130 DK -7.4, L10 7/10, L3 1/3
 - Jaden Schwartz (2.0, 14.2, PP2): G 20% +390 FD -0.5, L10 2/10, L3 1/3 | P 41% +135 DK -1.7, L10 3/10, L3 1/3 | A 26% +280 DK -0.4, L10 1/10, L3 0/3
 - Sam Malinski (2.2, 19.2, no PP): G 7% +1200 DK -0.4, L10 0/10, L3 0/3 | P 41% no price, L10 5/10, L3 2/3 | A 37% no price, L10 5/10, L3 2/3
@@ -126,7 +126,6 @@ COL
 - Parker Kelly (1.6, 13.1, no PP): G 22% +600 DK +7.8, L10 3/10, L3 0/3 | P 33% no price, L10 4/10, L3 1/3 | A 17% no price, L10 2/10, L3 1/3
 - Nicholas Roy (1.8, 13.5, PP1): G 13% +500 DK -3.9, L10 2/10, L3 0/3 | P 30% no price, L10 4/10, L3 2/3 | A 22% no price, L10 2/10, L3 2/3
 - Logan O’Connor (0.9, 13.1, no PP): G 9% +800 DK -2.1, L10 2/10, L3 1/3 | P 28% no price, L10 4/10, L3 1/3 | A 20% no price, L10 2/10, L3 0/3
-- Noah Juulsen (0.5, 12.4, no PP): G 3% +2200 DK -1.1, L10 0/10, L3 0/3 | P 20% no price, L10 2/10, L3 1/3 | A 18% no price, L10 2/10, L3 1/3
 - Brett Kulak (1.3, 19.1, no PP): G 2% +2000 FD -2.5, L10 0/10, L3 0/3 | P 16% no price, L10 2/10, L3 1/3 | A 14% no price, L10 2/10, L3 1/3
 NYI
 - Bo Horvat (2.1, 21.1, PP1): G 32% +175 DK -3.9, L10 0/10, L3 0/3 | P 59% -155 DK -2.0, L10 4/10, L3 2/3 | A 33% +145 DK -7.5, L10 4/10, L3 2/3
@@ -187,6 +186,7 @@ Priced players missing from the projected lineups:
 - Dylan Strome WSH (not on any lineup)
 - Brock Boeser VAN (not on any lineup)
 - Glenn Gawdin NYR (not on any lineup)
+- Noah Juulsen COL (listed scratched)
 - Zach Werenski CBJ (not on any lineup)
 - Anthony Beauvillier WSH (not on any lineup)
 - Ivan Provorov CBJ (not on any lineup)
@@ -262,7 +262,6 @@ Priced players missing from the projected lineups:
 - Jack Williams CBJ (not on any lineup)
 - Elias Pettersson (WSH @ VAN): price not matched to a player
 Unconfirmed goalies:
-- COL: Scott Wedgewood (expected, not confirmed)
 - NYI: Ilya Sorokin (expected, not confirmed)
 - CBJ: no goalie listed
 - TBL: no goalie listed
