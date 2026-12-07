@@ -1,7 +1,7 @@
 ICE ENGINE SLATE REPORT  2026-12-07
-Lineups pulled: none yet
+Lineups pulled: Dec 7, 9:30 AM ET
 Prices pulled:  none yet
-Goalies pulled: none yet
+Goalies pulled: Dec 7, 9:30 AM ET
 Times are US Eastern. Read-only: built from the same models as the board.
 
 GAMES (start, projected goals, model game total; book game totals are not pulled)
@@ -11,8 +11,8 @@ GAMES (start, projected goals, model game total; book game totals are not pulled
 - 9:00 PM ET  WSH 3.44 @ VAN 3.01  (total 6.46)  green light: WSH
 
 GOALIES (shrunk two-season save %, raw save % and games)
-- COL: no goalie listed
-- NYI: no goalie listed
+- COL: Scott Wedgewood expected 0.914 (0.916 raw, 55 GP)  | also listed: Ilya Nabokov 0.905 (0 GP)
+- NYI: Ilya Sorokin expected 0.908 (0.908 raw, 75 GP)  | also listed: Semyon Varlamov 0.901 (0.895 raw, 10 GP)
 - CBJ: no goalie listed
 - TBL: no goalie listed
 - NJD: no goalie listed
@@ -21,8 +21,8 @@ GOALIES (shrunk two-season save %, raw save % and games)
 - VAN: no goalie listed
 
 INJURED / OUT (scratches in brackets)
-- COL: none listed
-- NYI: none listed
+- COL: Mackenzie Blackwood (lower body); Fedor Svechkov (lower body); Gavin Brindley (upper body); Nathan MacKinnon (lower body); Zachary L'Heureux (upper body); Josh Manson (lower body) [Mike Reilly]
+- NYI: Ryan Pulock (shoulder); Anthony Duclair (lower body); Kyle Palmieri (right ACL, right meniscus); Alexander Romanov (torn right ACL) [Mitchell Chaffee, Matt Kessel]
 - CBJ: none listed
 - TBL: none listed
 - NJD: none listed
@@ -52,7 +52,38 @@ TOP 15 BY EDGE (all three markets)
 
 ALL PRICED SKATERS (shots/game last 10, minutes, PP unit | G | P | A: chance, best price, edge, last 10)  [NO PRICES PULLED: every projected skater, model chance only]
 COL
+- Martin Necas (2.8, 19.8, no PP): G 38% no price, L10 3/10, L3 1/3 | P 66% no price, L10 6/10, L3 3/3 | A 46% no price, L10 5/10, L3 3/3
+- Cale Makar (2.6, 23.2, PP1): G 22% no price, L10 2/10, L3 1/3 | P 64% no price, L10 5/10, L3 1/3 | A 54% no price, L10 4/10, L3 0/3
+- Brock Nelson (2.6, 18.6, PP2): G 31% no price, L10 3/10, L3 0/3 | P 57% no price, L10 8/10, L3 2/3 | A 36% no price, L10 7/10, L3 2/3
+- Artturi Lehkonen (2.6, 19.0, PP2): G 33% no price, L10 7/10, L3 2/3 | P 55% no price, L10 7/10, L3 2/3 | A 33% no price, L10 5/10, L3 1/3
+- Gabriel Landeskog (1.7, 15.7, PP1): G 24% no price, L10 3/10, L3 1/3 | P 50% no price, L10 6/10, L3 2/3 | A 30% no price, L10 4/10, L3 2/3
+- Nazem Kadri (2.6, 18.3, PP1): G 20% no price, L10 3/10, L3 3/3 | P 50% no price, L10 7/10, L3 3/3 | A 37% no price, L10 5/10, L3 1/3
+- T.J. Hughes (2.0, 15.3, PP2): G 17% no price, L10 3/10, L3 2/3 | P 47% no price, L10 8/10, L3 2/3 | A 36% no price, L10 7/10, L3 1/3
+- Jaden Schwartz (2.0, 14.2, PP2): G 20% no price, L10 2/10, L3 1/3 | P 41% no price, L10 3/10, L3 1/3 | A 26% no price, L10 1/10, L3 0/3
+- Sam Malinski (2.2, 19.2, no PP): G 7% no price, L10 0/10, L3 0/3 | P 41% no price, L10 5/10, L3 2/3 | A 37% no price, L10 5/10, L3 2/3
+- Devon Toews (2.1, 22.9, PP1): G 12% no price, L10 3/10, L3 0/3 | P 37% no price, L10 4/10, L3 0/3 | A 30% no price, L10 2/10, L3 0/3
+- Brent Burns (1.1, 16.1, no PP): G 11% no price, L10 1/10, L3 1/3 | P 36% no price, L10 3/10, L3 2/3 | A 28% no price, L10 3/10, L3 2/3
+- Parker Kelly (1.6, 13.1, no PP): G 22% no price, L10 3/10, L3 0/3 | P 33% no price, L10 4/10, L3 1/3 | A 17% no price, L10 2/10, L3 1/3
+- Nicholas Roy (1.8, 13.5, PP1): G 13% no price, L10 2/10, L3 0/3 | P 30% no price, L10 4/10, L3 2/3 | A 22% no price, L10 2/10, L3 2/3
+- Logan O’Connor (0.9, 13.1, no PP): G 9% no price, L10 2/10, L3 1/3 | P 28% no price, L10 4/10, L3 1/3 | A 20% no price, L10 2/10, L3 0/3
+- Noah Juulsen (0.5, 12.4, no PP): G 3% no price, L10 0/10, L3 0/3 | P 20% no price, L10 2/10, L3 1/3 | A 18% no price, L10 2/10, L3 1/3
+- Brett Kulak (1.3, 19.1, no PP): G 2% no price, L10 0/10, L3 0/3 | P 16% no price, L10 2/10, L3 1/3 | A 14% no price, L10 2/10, L3 1/3
 NYI
+- Bo Horvat (2.1, 21.1, PP1): G 32% no price, L10 0/10, L3 0/3 | P 59% no price, L10 4/10, L3 2/3 | A 33% no price, L10 4/10, L3 2/3
+- Matthew Schaefer (3.2, 27.1, PP1): G 22% no price, L10 1/10, L3 0/3 | P 55% no price, L10 2/10, L3 0/3 | A 39% no price, L10 1/10, L3 0/3
+- Matias Maccelli (1.6, 15.0, PP1): G 18% no price, L10 1/10, L3 0/3 | P 45% no price, L10 5/10, L3 2/3 | A 32% no price, L10 4/10, L3 2/3
+- Simon Holmstrom (1.2, 18.2, PP2): G 23% no price, L10 2/10, L3 1/3 | P 42% no price, L10 6/10, L3 2/3 | A 27% no price, L10 4/10, L3 1/3
+- Brayden Schenn (1.1, 16.5, PP1): G 21% no price, L10 1/10, L3 0/3 | P 40% no price, L10 4/10, L3 0/3 | A 26% no price, L10 3/10, L3 0/3
+- Jean-Gabriel Pageau (1.3, 15.6, no PP): G 18% no price, L10 1/10, L3 0/3 | P 39% no price, L10 2/10, L3 1/3 | A 24% no price, L10 1/10, L3 1/3
+- Victor Eklund (0.9, 14.9, PP2): G 24% no price, L10 1/10, L3 0/3 | P 39% no price, L10 2/10, L3 1/3 | A 20% no price, L10 1/10, L3 1/3
+- Cal Ritchie (1.1, 12.6, PP2): G 19% no price, L10 1/10, L3 1/3 | P 36% no price, L10 2/10, L3 1/3 | A 23% no price, L10 1/10, L3 0/3
+- Emil Heineman (0.8, 15.1, no PP): G 21% no price, L10 2/10, L3 1/3 | P 35% no price, L10 4/10, L3 2/3 | A 16% no price, L10 2/10, L3 1/3
+- Tony DeAngelo (2.1, 18.5, PP2): G 8% no price, L10 2/10, L3 1/3 | P 33% no price, L10 3/10, L3 1/3 | A 29% no price, L10 2/10, L3 0/3
+- Logan Stanley (1.4, 20.9, no PP): G 10% no price, L10 1/10, L3 0/3 | P 26% no price, L10 2/10, L3 1/3 | A 17% no price, L10 1/10, L3 1/3
+- Casey Cizikas (0.8, 12.1, no PP): G 11% no price, L10 1/10, L3 1/3 | P 20% no price, L10 3/10, L3 1/3 | A 11% no price, L10 2/10, L3 0/3
+- Adam Pelech (1.8, 20.2, no PP): G 6% no price, L10 1/10, L3 1/3 | P 20% no price, L10 1/10, L3 1/3 | A 14% no price, L10 0/10, L3 0/3
+- Scott Mayfield (0.8, 12.2, no PP): G 4% no price, L10 0/10, L3 0/3 | P 18% no price, L10 1/10, L3 0/3 | A 16% no price, L10 1/10, L3 0/3
+- Ondrej Palat (1.5, 13.6, PP2): G 7% no price, L10 1/10, L3 0/3 | P 17% no price, L10 1/10, L3 0/3 | A 11% no price, L10 0/10, L3 0/3
 CBJ
 TBL
 NJD
@@ -62,11 +93,11 @@ VAN
 
 DATA CHECKS
 Games with no prices: COL @ NYI, CBJ @ TBL, NJD @ NYR, WSH @ VAN
-Teams with no lineup: COL, NYI, CBJ, TBL, NJD, NYR, WSH, VAN
+Teams with no lineup: CBJ, TBL, NJD, NYR, WSH, VAN
 Priced players missing from the projected lineups: none
 Unconfirmed goalies:
-- COL: no goalie listed
-- NYI: no goalie listed
+- COL: Scott Wedgewood (expected, not confirmed)
+- NYI: Ilya Sorokin (expected, not confirmed)
 - CBJ: no goalie listed
 - TBL: no goalie listed
 - NJD: no goalie listed
