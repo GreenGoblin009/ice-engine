@@ -1,6 +1,6 @@
 ICE ENGINE SLATE REPORT  2026-12-07
 Lineups pulled: Dec 7, 9:30 AM ET
-Prices pulled:  none yet
+Prices pulled:  Dec 7, 9:30 AM ET
 Goalies pulled: Dec 7, 9:30 AM ET
 Times are US Eastern. Read-only: built from the same models as the board.
 
@@ -42,48 +42,108 @@ TEAM FORM, last 10 regular-season games (per game: GF / GA | shots for / against
 - VAN: 2.3 / 4.4 | 22.9 / 30.1 | PP 22.2% (8/36) | PK 51.7%
 
 TOP 15 GOALS BY ROLE-ADJUSTED CHANCE
+1. Martin Necas COL 38%; best +210 DK; edge +5.5; DK +210; FD +180; L10 3/10; L3 1/3; 2.8 shots; 19.8 min; no PP
+2. Artturi Lehkonen COL 33%; best +180 FD; edge -3.0; DK +170; FD +180; L10 7/10; L3 2/3; 2.6 shots; 19.0 min; PP2
+3. Bo Horvat NYI 32%; best +175 DK; edge -3.9; DK +175; FD +160; L10 0/10; L3 0/3; 2.1 shots; 21.1 min; PP1
+4. Brock Nelson COL 31%; best +220 FD; edge -0.7; DK +205; FD +220; L10 3/10; L3 0/3; 2.6 shots; 18.6 min; PP2
+5. Victor Eklund NYI 24%; best +360 DK; edge +2.5; DK +360; FD +360; L10 1/10; L3 0/3; 0.9 shots; 14.9 min; PP2
+6. Gabriel Landeskog COL 24%; best +265 DK; edge -3.5; DK +265; FD +260; L10 3/10; L3 1/3; 1.7 shots; 15.7 min; PP1
+7. Simon Holmstrom NYI 23%; best +330 FD; edge -0.6; DK +280; FD +330; L10 2/10; L3 1/3; 1.2 shots; 18.2 min; PP2
+8. Matthew Schaefer NYI 22%; best +300 DK; edge -2.9; DK +300; FD +290; L10 1/10; L3 0/3; 3.2 shots; 27.1 min; PP1
+9. Parker Kelly COL 22%; best +600 DK; edge +7.8; DK +600; FD +550; L10 3/10; L3 0/3; 1.6 shots; 13.1 min; no PP
+10. Cale Makar COL 22%; best +310 FD; edge -2.8; DK +300; FD +310; L10 2/10; L3 1/3; 2.6 shots; 23.2 min; PP1
+11. Emil Heineman NYI 21%; best +500 DK; edge +4.6; DK +500; FD +470; L10 2/10; L3 1/3; 0.8 shots; 15.1 min; no PP
+12. Brayden Schenn NYI 21%; best +390 DK; edge +0.4; DK +390; FD +390; L10 1/10; L3 0/3; 1.1 shots; 16.5 min; PP1
+13. Jaden Schwartz COL 20%; best +390 FD; edge -0.5; DK +350; FD +390; L10 2/10; L3 1/3; 2.0 shots; 14.2 min; PP2
+14. Nazem Kadri COL 20%; best +240 FD; edge -9.8; DK +235; FD +240; L10 3/10; L3 3/3; 2.6 shots; 18.3 min; PP1
+15. Cal Ritchie NYI 19%; best +400 DK; edge -1.2; DK +400; FD +390; L10 1/10; L3 1/3; 1.1 shots; 12.6 min; PP2
 
 TOP 15 POINTS BY ROLE-ADJUSTED CHANCE
+1. Martin Necas COL 66%; best -175 DK; edge +2.6; DK -175; FD -225; L10 6/10; L3 3/3; 2.8 shots; 19.8 min; no PP
+2. Cale Makar COL 64%; best -220 DK; edge -4.3; DK -220; FD -230; L10 5/10; L3 1/3; 2.6 shots; 23.2 min; PP1
+3. Bo Horvat NYI 59%; best -155 DK; edge -2.0; DK -155; FD -215; L10 4/10; L3 2/3; 2.1 shots; 21.1 min; PP1
+4. Brock Nelson COL 57%; best -140 DK; edge -0.9; DK -140; FD -162; L10 8/10; L3 2/3; 2.6 shots; 18.6 min; PP2
+5. Matthew Schaefer NYI 55%; best -150 DK; edge -4.7; DK -150; FD -172; L10 2/10; L3 0/3; 3.2 shots; 27.1 min; PP1
+6. Artturi Lehkonen COL 55%; best -130 DK; edge -1.6; DK -130; FD -154; L10 7/10; L3 2/3; 2.6 shots; 19.0 min; PP2
+7. Gabriel Landeskog COL 50%; best -105 DK; edge -0.8; DK -105; FD -138; L10 6/10; L3 2/3; 1.7 shots; 15.7 min; PP1
+8. Nazem Kadri COL 50%; best -125 DK; edge -5.7; DK -125; FD -156; L10 7/10; L3 3/3; 2.6 shots; 18.3 min; PP1
+9. T.J. Hughes COL 47%; best -120 DK; edge -7.4; DK -120; FD -; L10 8/10; L3 2/3; 2.0 shots; 15.3 min; PP2
+10. Matias Maccelli NYI 45%; best +105 DK; edge -3.8; DK +105; FD -104; L10 5/10; L3 2/3; 1.6 shots; 15.0 min; PP1
+11. Simon Holmstrom NYI 42%; best +122 FD; edge -2.8; DK +100; FD +122; L10 6/10; L3 2/3; 1.2 shots; 18.2 min; PP2
+12. Jaden Schwartz COL 41%; best +135 DK; edge -1.7; DK +135; FD -; L10 3/10; L3 1/3; 2.0 shots; 14.2 min; PP2
+13. Brayden Schenn NYI 40%; best +145 DK; edge -0.6; DK +145; FD -; L10 4/10; L3 0/3; 1.1 shots; 16.5 min; PP1
+14. Victor Eklund NYI 39%; best +125 DK; edge -5.9; DK +125; FD -; L10 2/10; L3 1/3; 0.9 shots; 14.9 min; PP2
+15. Devon Toews COL 37%; best +100 DK; edge -12.7; DK +100; FD -; L10 4/10; L3 0/3; 2.1 shots; 22.9 min; PP1
 
 TOP 15 ASSISTS BY ROLE-ADJUSTED CHANCE
+1. Cale Makar COL 54%; best -145 DK; edge -4.9; DK -145; FD -; L10 4/10; L3 0/3; 2.6 shots; 23.2 min; PP1
+2. Martin Necas COL 46%; best +105 DK; edge -3.1; DK +105; FD +100; L10 5/10; L3 3/3; 2.8 shots; 19.8 min; no PP
+3. Matthew Schaefer NYI 39%; best +110 DK; edge -9.0; DK +110; FD +100; L10 1/10; L3 0/3; 3.2 shots; 27.1 min; PP1
+4. Nazem Kadri COL 37%; best +160 DK; edge -1.7; DK +160; FD +126; L10 5/10; L3 1/3; 2.6 shots; 18.3 min; PP1
+5. T.J. Hughes COL 36%; best +130 DK; edge -7.4; DK +130; FD -; L10 7/10; L3 1/3; 2.0 shots; 15.3 min; PP2
+6. Brock Nelson COL 36%; best +150 DK; edge -4.4; DK +150; FD +128; L10 7/10; L3 2/3; 2.6 shots; 18.6 min; PP2
+7. Bo Horvat NYI 33%; best +145 DK; edge -7.5; DK +145; FD +116; L10 4/10; L3 2/3; 2.1 shots; 21.1 min; PP1
+8. Artturi Lehkonen COL 33%; best +205 DK; edge -0.1; DK +205; FD +168; L10 5/10; L3 1/3; 2.6 shots; 19.0 min; PP2
+9. Matias Maccelli NYI 32%; best +172 FD; edge -5.0; DK +170; FD +172; L10 4/10; L3 2/3; 1.6 shots; 15.0 min; PP1
+10. Gabriel Landeskog COL 30%; best +195 DK; edge -3.9; DK +195; FD +142; L10 4/10; L3 2/3; 1.7 shots; 15.7 min; PP1
+11. Devon Toews COL 30%; best +145 DK; edge -11.2; DK +145; FD -; L10 2/10; L3 0/3; 2.1 shots; 22.9 min; PP1
+12. Tony DeAngelo NYI 29%; best +220 DK; edge -2.0; DK +220; FD -; L10 2/10; L3 0/3; 2.1 shots; 18.5 min; PP2
+13. Simon Holmstrom NYI 27%; best +235 FD; edge -3.0; DK +200; FD +235; L10 4/10; L3 1/3; 1.2 shots; 18.2 min; PP2
+14. Jaden Schwartz COL 26%; best +280 DK; edge -0.4; DK +280; FD -; L10 1/10; L3 0/3; 2.0 shots; 14.2 min; PP2
+15. Brayden Schenn NYI 26%; best +265 DK; edge -1.6; DK +265; FD -; L10 3/10; L3 0/3; 1.1 shots; 16.5 min; PP1
 
 TOP 15 BY EDGE (all three markets)
-0 of 0 priced legs show a positive edge at the best book.
+1. Parker Kelly COL Goals 22%; best +600 DK; edge +7.8; DK +600; FD +550; L10 3/10; L3 0/3; 1.6 shots; 13.1 min; no PP
+2. Martin Necas COL Goals 38%; best +210 DK; edge +5.5; DK +210; FD +180; L10 3/10; L3 1/3; 2.8 shots; 19.8 min; no PP
+3. Emil Heineman NYI Goals 21%; best +500 DK; edge +4.6; DK +500; FD +470; L10 2/10; L3 1/3; 0.8 shots; 15.1 min; no PP
+4. Brent Burns COL Goals 11%; best +1300 DK; edge +4.2; DK +1300; FD +1200; L10 1/10; L3 1/3; 1.1 shots; 16.1 min; no PP
+5. Logan Stanley NYI Goals 10%; best +1500 DK; edge +4.1; DK +1500; FD +1400; L10 1/10; L3 0/3; 1.4 shots; 20.9 min; no PP
+6. Martin Necas COL Points 66%; best -175 DK; edge +2.6; DK -175; FD -225; L10 6/10; L3 3/3; 2.8 shots; 19.8 min; no PP
+7. Jean-Gabriel Pageau NYI Goals 18%; best +550 FD; edge +2.5; DK +500; FD +550; L10 1/10; L3 0/3; 1.3 shots; 15.6 min; no PP
+8. Victor Eklund NYI Goals 24%; best +360 DK; edge +2.5; DK +360; FD +360; L10 1/10; L3 0/3; 0.9 shots; 14.9 min; PP2
+9. Brayden Schenn NYI Goals 21%; best +390 DK; edge +0.4; DK +390; FD +390; L10 1/10; L3 0/3; 1.1 shots; 16.5 min; PP1
+10. Adam Pelech NYI Goals 6%; best +1500 DK; edge +0.1; DK +1500; FD +1400; L10 1/10; L3 1/3; 1.8 shots; 20.2 min; no PP
+11. Tony DeAngelo NYI Goals 8%; best +1100 DK; edge +0.1; DK +1100; FD +1000; L10 2/10; L3 1/3; 2.1 shots; 18.5 min; PP2
+12. Casey Cizikas NYI Goals 11%; best +850 DK; edge +0.1; DK +850; FD +800; L10 1/10; L3 1/3; 0.8 shots; 12.1 min; no PP
+13. Artturi Lehkonen COL Assists 33%; best +205 DK; edge -0.1; DK +205; FD +168; L10 5/10; L3 1/3; 2.6 shots; 19.0 min; PP2
+14. Jaden Schwartz COL Assists 26%; best +280 DK; edge -0.4; DK +280; FD -; L10 1/10; L3 0/3; 2.0 shots; 14.2 min; PP2
+15. Sam Malinski COL Goals 7%; best +1200 DK; edge -0.4; DK +1200; FD +1100; L10 0/10; L3 0/3; 2.2 shots; 19.2 min; no PP
+12 of 63 priced legs show a positive edge at the best book.
 
-ALL PRICED SKATERS (shots/game last 10, minutes, PP unit | G | P | A: chance, best price, edge, last 10)  [NO PRICES PULLED: every projected skater, model chance only]
+ALL PRICED SKATERS (shots/game last 10, minutes, PP unit | G | P | A: chance, best price, edge, last 10)
 COL
-- Martin Necas (2.8, 19.8, no PP): G 38% no price, L10 3/10, L3 1/3 | P 66% no price, L10 6/10, L3 3/3 | A 46% no price, L10 5/10, L3 3/3
-- Cale Makar (2.6, 23.2, PP1): G 22% no price, L10 2/10, L3 1/3 | P 64% no price, L10 5/10, L3 1/3 | A 54% no price, L10 4/10, L3 0/3
-- Brock Nelson (2.6, 18.6, PP2): G 31% no price, L10 3/10, L3 0/3 | P 57% no price, L10 8/10, L3 2/3 | A 36% no price, L10 7/10, L3 2/3
-- Artturi Lehkonen (2.6, 19.0, PP2): G 33% no price, L10 7/10, L3 2/3 | P 55% no price, L10 7/10, L3 2/3 | A 33% no price, L10 5/10, L3 1/3
-- Gabriel Landeskog (1.7, 15.7, PP1): G 24% no price, L10 3/10, L3 1/3 | P 50% no price, L10 6/10, L3 2/3 | A 30% no price, L10 4/10, L3 2/3
-- Nazem Kadri (2.6, 18.3, PP1): G 20% no price, L10 3/10, L3 3/3 | P 50% no price, L10 7/10, L3 3/3 | A 37% no price, L10 5/10, L3 1/3
-- T.J. Hughes (2.0, 15.3, PP2): G 17% no price, L10 3/10, L3 2/3 | P 47% no price, L10 8/10, L3 2/3 | A 36% no price, L10 7/10, L3 1/3
-- Jaden Schwartz (2.0, 14.2, PP2): G 20% no price, L10 2/10, L3 1/3 | P 41% no price, L10 3/10, L3 1/3 | A 26% no price, L10 1/10, L3 0/3
-- Sam Malinski (2.2, 19.2, no PP): G 7% no price, L10 0/10, L3 0/3 | P 41% no price, L10 5/10, L3 2/3 | A 37% no price, L10 5/10, L3 2/3
-- Devon Toews (2.1, 22.9, PP1): G 12% no price, L10 3/10, L3 0/3 | P 37% no price, L10 4/10, L3 0/3 | A 30% no price, L10 2/10, L3 0/3
-- Brent Burns (1.1, 16.1, no PP): G 11% no price, L10 1/10, L3 1/3 | P 36% no price, L10 3/10, L3 2/3 | A 28% no price, L10 3/10, L3 2/3
-- Parker Kelly (1.6, 13.1, no PP): G 22% no price, L10 3/10, L3 0/3 | P 33% no price, L10 4/10, L3 1/3 | A 17% no price, L10 2/10, L3 1/3
-- Nicholas Roy (1.8, 13.5, PP1): G 13% no price, L10 2/10, L3 0/3 | P 30% no price, L10 4/10, L3 2/3 | A 22% no price, L10 2/10, L3 2/3
-- Logan O’Connor (0.9, 13.1, no PP): G 9% no price, L10 2/10, L3 1/3 | P 28% no price, L10 4/10, L3 1/3 | A 20% no price, L10 2/10, L3 0/3
-- Noah Juulsen (0.5, 12.4, no PP): G 3% no price, L10 0/10, L3 0/3 | P 20% no price, L10 2/10, L3 1/3 | A 18% no price, L10 2/10, L3 1/3
-- Brett Kulak (1.3, 19.1, no PP): G 2% no price, L10 0/10, L3 0/3 | P 16% no price, L10 2/10, L3 1/3 | A 14% no price, L10 2/10, L3 1/3
+- Martin Necas (2.8, 19.8, no PP): G 38% +210 DK +5.5, L10 3/10, L3 1/3 | P 66% -175 DK +2.6, L10 6/10, L3 3/3 | A 46% +105 DK -3.1, L10 5/10, L3 3/3
+- Cale Makar (2.6, 23.2, PP1): G 22% +310 FD -2.8, L10 2/10, L3 1/3 | P 64% -220 DK -4.3, L10 5/10, L3 1/3 | A 54% -145 DK -4.9, L10 4/10, L3 0/3
+- Brock Nelson (2.6, 18.6, PP2): G 31% +220 FD -0.7, L10 3/10, L3 0/3 | P 57% -140 DK -0.9, L10 8/10, L3 2/3 | A 36% +150 DK -4.4, L10 7/10, L3 2/3
+- Artturi Lehkonen (2.6, 19.0, PP2): G 33% +180 FD -3.0, L10 7/10, L3 2/3 | P 55% -130 DK -1.6, L10 7/10, L3 2/3 | A 33% +205 DK -0.1, L10 5/10, L3 1/3
+- Gabriel Landeskog (1.7, 15.7, PP1): G 24% +265 DK -3.5, L10 3/10, L3 1/3 | P 50% -105 DK -0.8, L10 6/10, L3 2/3 | A 30% +195 DK -3.9, L10 4/10, L3 2/3
+- Nazem Kadri (2.6, 18.3, PP1): G 20% +240 FD -9.8, L10 3/10, L3 3/3 | P 50% -125 DK -5.7, L10 7/10, L3 3/3 | A 37% +160 DK -1.7, L10 5/10, L3 1/3
+- T.J. Hughes (2.0, 15.3, PP2): G 17% +350 DK -5.1, L10 3/10, L3 2/3 | P 47% -120 DK -7.4, L10 8/10, L3 2/3 | A 36% +130 DK -7.4, L10 7/10, L3 1/3
+- Jaden Schwartz (2.0, 14.2, PP2): G 20% +390 FD -0.5, L10 2/10, L3 1/3 | P 41% +135 DK -1.7, L10 3/10, L3 1/3 | A 26% +280 DK -0.4, L10 1/10, L3 0/3
+- Sam Malinski (2.2, 19.2, no PP): G 7% +1200 DK -0.4, L10 0/10, L3 0/3 | P 41% no price, L10 5/10, L3 2/3 | A 37% no price, L10 5/10, L3 2/3
+- Devon Toews (2.1, 22.9, PP1): G 12% +525 FD -4.1, L10 3/10, L3 0/3 | P 37% +100 DK -12.7, L10 4/10, L3 0/3 | A 30% +145 DK -11.2, L10 2/10, L3 0/3
+- Brent Burns (1.1, 16.1, no PP): G 11% +1300 DK +4.2, L10 1/10, L3 1/3 | P 36% no price, L10 3/10, L3 2/3 | A 28% no price, L10 3/10, L3 2/3
+- Parker Kelly (1.6, 13.1, no PP): G 22% +600 DK +7.8, L10 3/10, L3 0/3 | P 33% no price, L10 4/10, L3 1/3 | A 17% no price, L10 2/10, L3 1/3
+- Nicholas Roy (1.8, 13.5, PP1): G 13% +500 DK -3.9, L10 2/10, L3 0/3 | P 30% no price, L10 4/10, L3 2/3 | A 22% no price, L10 2/10, L3 2/3
+- Logan O’Connor (0.9, 13.1, no PP): G 9% +800 DK -2.1, L10 2/10, L3 1/3 | P 28% no price, L10 4/10, L3 1/3 | A 20% no price, L10 2/10, L3 0/3
+- Noah Juulsen (0.5, 12.4, no PP): G 3% +2200 DK -1.1, L10 0/10, L3 0/3 | P 20% no price, L10 2/10, L3 1/3 | A 18% no price, L10 2/10, L3 1/3
+- Brett Kulak (1.3, 19.1, no PP): G 2% +2000 FD -2.5, L10 0/10, L3 0/3 | P 16% no price, L10 2/10, L3 1/3 | A 14% no price, L10 2/10, L3 1/3
 NYI
-- Bo Horvat (2.1, 21.1, PP1): G 32% no price, L10 0/10, L3 0/3 | P 59% no price, L10 4/10, L3 2/3 | A 33% no price, L10 4/10, L3 2/3
-- Matthew Schaefer (3.2, 27.1, PP1): G 22% no price, L10 1/10, L3 0/3 | P 55% no price, L10 2/10, L3 0/3 | A 39% no price, L10 1/10, L3 0/3
-- Matias Maccelli (1.6, 15.0, PP1): G 18% no price, L10 1/10, L3 0/3 | P 45% no price, L10 5/10, L3 2/3 | A 32% no price, L10 4/10, L3 2/3
-- Simon Holmstrom (1.2, 18.2, PP2): G 23% no price, L10 2/10, L3 1/3 | P 42% no price, L10 6/10, L3 2/3 | A 27% no price, L10 4/10, L3 1/3
-- Brayden Schenn (1.1, 16.5, PP1): G 21% no price, L10 1/10, L3 0/3 | P 40% no price, L10 4/10, L3 0/3 | A 26% no price, L10 3/10, L3 0/3
-- Jean-Gabriel Pageau (1.3, 15.6, no PP): G 18% no price, L10 1/10, L3 0/3 | P 39% no price, L10 2/10, L3 1/3 | A 24% no price, L10 1/10, L3 1/3
-- Victor Eklund (0.9, 14.9, PP2): G 24% no price, L10 1/10, L3 0/3 | P 39% no price, L10 2/10, L3 1/3 | A 20% no price, L10 1/10, L3 1/3
-- Cal Ritchie (1.1, 12.6, PP2): G 19% no price, L10 1/10, L3 1/3 | P 36% no price, L10 2/10, L3 1/3 | A 23% no price, L10 1/10, L3 0/3
-- Emil Heineman (0.8, 15.1, no PP): G 21% no price, L10 2/10, L3 1/3 | P 35% no price, L10 4/10, L3 2/3 | A 16% no price, L10 2/10, L3 1/3
-- Tony DeAngelo (2.1, 18.5, PP2): G 8% no price, L10 2/10, L3 1/3 | P 33% no price, L10 3/10, L3 1/3 | A 29% no price, L10 2/10, L3 0/3
-- Logan Stanley (1.4, 20.9, no PP): G 10% no price, L10 1/10, L3 0/3 | P 26% no price, L10 2/10, L3 1/3 | A 17% no price, L10 1/10, L3 1/3
-- Casey Cizikas (0.8, 12.1, no PP): G 11% no price, L10 1/10, L3 1/3 | P 20% no price, L10 3/10, L3 1/3 | A 11% no price, L10 2/10, L3 0/3
-- Adam Pelech (1.8, 20.2, no PP): G 6% no price, L10 1/10, L3 1/3 | P 20% no price, L10 1/10, L3 1/3 | A 14% no price, L10 0/10, L3 0/3
-- Scott Mayfield (0.8, 12.2, no PP): G 4% no price, L10 0/10, L3 0/3 | P 18% no price, L10 1/10, L3 0/3 | A 16% no price, L10 1/10, L3 0/3
-- Ondrej Palat (1.5, 13.6, PP2): G 7% no price, L10 1/10, L3 0/3 | P 17% no price, L10 1/10, L3 0/3 | A 11% no price, L10 0/10, L3 0/3
+- Bo Horvat (2.1, 21.1, PP1): G 32% +175 DK -3.9, L10 0/10, L3 0/3 | P 59% -155 DK -2.0, L10 4/10, L3 2/3 | A 33% +145 DK -7.5, L10 4/10, L3 2/3
+- Matthew Schaefer (3.2, 27.1, PP1): G 22% +300 DK -2.9, L10 1/10, L3 0/3 | P 55% -150 DK -4.7, L10 2/10, L3 0/3 | A 39% +110 DK -9.0, L10 1/10, L3 0/3
+- Matias Maccelli (1.6, 15.0, PP1): G 18% +380 DK -3.3, L10 1/10, L3 0/3 | P 45% +105 DK -3.8, L10 5/10, L3 2/3 | A 32% +172 FD -5.0, L10 4/10, L3 2/3
+- Simon Holmstrom (1.2, 18.2, PP2): G 23% +330 FD -0.6, L10 2/10, L3 1/3 | P 42% +122 FD -2.8, L10 6/10, L3 2/3 | A 27% +235 FD -3.0, L10 4/10, L3 1/3
+- Brayden Schenn (1.1, 16.5, PP1): G 21% +390 DK +0.4, L10 1/10, L3 0/3 | P 40% +145 DK -0.6, L10 4/10, L3 0/3 | A 26% +265 DK -1.6, L10 3/10, L3 0/3
+- Jean-Gabriel Pageau (1.3, 15.6, no PP): G 18% +550 FD +2.5, L10 1/10, L3 0/3 | P 39% no price, L10 2/10, L3 1/3 | A 24% no price, L10 1/10, L3 1/3
+- Victor Eklund (0.9, 14.9, PP2): G 24% +360 DK +2.5, L10 1/10, L3 0/3 | P 39% +125 DK -5.9, L10 2/10, L3 1/3 | A 20% +235 DK -9.6, L10 1/10, L3 1/3
+- Cal Ritchie (1.1, 12.6, PP2): G 19% +400 DK -1.2, L10 1/10, L3 1/3 | P 36% no price, L10 2/10, L3 1/3 | A 23% no price, L10 1/10, L3 0/3
+- Emil Heineman (0.8, 15.1, no PP): G 21% +500 DK +4.6, L10 2/10, L3 1/3 | P 35% no price, L10 4/10, L3 2/3 | A 16% no price, L10 2/10, L3 1/3
+- Tony DeAngelo (2.1, 18.5, PP2): G 8% +1100 DK +0.1, L10 2/10, L3 1/3 | P 33% +180 DK -2.8, L10 3/10, L3 1/3 | A 29% +220 DK -2.0, L10 2/10, L3 0/3
+- Logan Stanley (1.4, 20.9, no PP): G 10% +1500 DK +4.1, L10 1/10, L3 0/3 | P 26% no price, L10 2/10, L3 1/3 | A 17% no price, L10 1/10, L3 1/3
+- Casey Cizikas (0.8, 12.1, no PP): G 11% +850 DK +0.1, L10 1/10, L3 1/3 | P 20% no price, L10 3/10, L3 1/3 | A 11% no price, L10 2/10, L3 0/3
+- Adam Pelech (1.8, 20.2, no PP): G 6% +1500 DK +0.1, L10 1/10, L3 1/3 | P 20% no price, L10 1/10, L3 1/3 | A 14% no price, L10 0/10, L3 0/3
+- Scott Mayfield (0.8, 12.2, no PP): G 4% +2200 DK -0.5, L10 0/10, L3 0/3 | P 18% no price, L10 1/10, L3 0/3 | A 16% no price, L10 1/10, L3 0/3
+- Ondrej Palat (1.5, 13.6, PP2): G 7% +800 DK -3.8, L10 1/10, L3 0/3 | P 17% no price, L10 1/10, L3 0/3 | A 11% no price, L10 0/10, L3 0/3
 CBJ
 TBL
 NJD
@@ -92,9 +152,115 @@ WSH
 VAN
 
 DATA CHECKS
-Games with no prices: COL @ NYI, CBJ @ TBL, NJD @ NYR, WSH @ VAN
+Games with no prices: none
 Teams with no lineup: CBJ, TBL, NJD, NYR, WSH, VAN
-Priced players missing from the projected lineups: none
+Priced players missing from the projected lineups:
+- Alex Ovechkin WSH (not on any lineup)
+- Ryan Mcdonagh TBL (not on any lineup)
+- Luke Schenn VAN (not on any lineup)
+- John Carlson TBL (not on any lineup)
+- Victor Hedman TBL (not on any lineup)
+- Charlie Coyle CBJ (not on any lineup)
+- Erik Gudbranson CBJ (not on any lineup)
+- Boone Jenner WSH (not on any lineup)
+- Nikita Kucherov TBL (not on any lineup)
+- Mika Zibanejad NYR (not on any lineup)
+- Dougie Hamilton NJD (not on any lineup)
+- Jamie Oleksiak VAN (not on any lineup)
+- Jt Miller NYR (not on any lineup)
+- Stefan Noesen NJD (not on any lineup)
+- Yanni Gourde TBL (not on any lineup)
+- Zemgus Girgensons TBL (not on any lineup)
+- Tom Wilson WSH (not on any lineup)
+- Damon Severson CBJ (not on any lineup)
+- Connor Brown NJD (not on any lineup)
+- Scott Sabourin TBL (not on any lineup)
+- Jake Guentzel TBL (not on any lineup)
+- Sean Monahan CBJ (not on any lineup)
+- Valeri Nichushkin CBJ (not on any lineup)
+- Ryan Pulock NYI (listed injured, shoulder)
+- Alex Tuch WSH (not on any lineup)
+- Marcus Pettersson NYR (not on any lineup)
+- Brayden Point TBL (not on any lineup)
+- Jonas Siegenthaler NJD (not on any lineup)
+- Timo Meier NJD (not on any lineup)
+- Dylan Strome WSH (not on any lineup)
+- Brock Boeser VAN (not on any lineup)
+- Glenn Gawdin NYR (not on any lineup)
+- Zach Werenski CBJ (not on any lineup)
+- Anthony Beauvillier WSH (not on any lineup)
+- Ivan Provorov CBJ (not on any lineup)
+- Evan Rodrigues NJD (not on any lineup)
+- Vladislav Gavrikov NYR (not on any lineup)
+- Matt Roy WSH (not on any lineup)
+- Adam Fox NYR (not on any lineup)
+- Dante Fabbro CBJ (not on any lineup)
+- Taylor Raddysh NYR (not on any lineup)
+- Pierreluc Dubois WSH (not on any lineup)
+- Filip Hronek VAN (not on any lineup)
+- Vincent Desharnais WSH (not on any lineup)
+- Jeffrey Viel TBL (not on any lineup)
+- Cody Glass NJD (not on any lineup)
+- Nico Hischier NJD (not on any lineup)
+- Jesper Boqvist NJD (not on any lineup)
+- Eeli Tolvanen NYR (not on any lineup)
+- Timothy Liljegren WSH (not on any lineup)
+- Charlesedouard Dastous TBL (not on any lineup)
+- Sean Durzi NYR (not on any lineup)
+- Martin Fehervary WSH (not on any lineup)
+- Isac Lundestrom CBJ (not on any lineup)
+- Declan Chisholm NJD (not on any lineup)
+- Linus Karlsson VAN (not on any lineup)
+- Jack St Ivany WSH (not on any lineup)
+- Paul Cotter VAN (not on any lineup)
+- Chase Wouters VAN (not on any lineup)
+- Matthew Robertson NYR (not on any lineup)
+- Jack Hughes NJD (not on any lineup)
+- Ilya Mikheyev TBL (not on any lineup)
+- Aliaksei Protas WSH (not on any lineup)
+- Dmitri Voronkov CBJ (not on any lineup)
+- Maxwell Crozier TBL (not on any lineup)
+- Arseny Gritsyuk NJD (not on any lineup)
+- Tye Kartye NYR (not on any lineup)
+- Drew Oconnor VAN (not on any lineup)
+- Marco Rossi VAN (not on any lineup)
+- Justin Sourdif WSH (not on any lineup)
+- Alexis Lafreniere NYR (not on any lineup)
+- Luke Evangelista NJD (not on any lineup)
+- Will Cuylle NYR (not on any lineup)
+- Gage Goncalves TBL (not on any lineup)
+- Mikael Pyyhtia CBJ (not on any lineup)
+- Matt Rempe NYR (not on any lineup)
+- Lucas Mercuri TBL (not on any lineup)
+- Janis Moser TBL (not on any lineup)
+- Kent Johnson CBJ (not on any lineup)
+- Scott Morrow NYR (not on any lineup)
+- Luke Hughes NJD (not on any lineup)
+- Cole Sillinger CBJ (not on any lineup)
+- Matthew Knies CBJ (not on any lineup)
+- Jaroslav Chmelar NYR (not on any lineup)
+- Emil Lilleberg TBL (not on any lineup)
+- Arshdeep Bains VAN (not on any lineup)
+- Luca Del Bel Belluz CBJ (not on any lineup)
+- Kirill Kudryavtsev VAN (not on any lineup)
+- Jonathan Lekkerimaki VAN (not on any lineup)
+- Denton Mateychuk CBJ (not on any lineup)
+- Liam Ohgren VAN (not on any lineup)
+- Ethen Frank WSH (not on any lineup)
+- Noah Laba NYR (not on any lineup)
+- Dominic James TBL (not on any lineup)
+- Max Sasson NYR (not on any lineup)
+- Adam Fantilli CBJ (not on any lineup)
+- Lenni Hameenaho NJD (not on any lineup)
+- Ryan Leonard WSH (not on any lineup)
+- Tom Willander VAN (not on any lineup)
+- Ty Mueller VAN (not on any lineup)
+- Cole Hutson WSH (not on any lineup)
+- Jacob Quillan VAN (not on any lineup)
+- Anton Silaev NJD (not on any lineup)
+- Ilya Protas WSH (not on any lineup)
+- Jack Williams CBJ (not on any lineup)
+- Elias Pettersson (WSH @ VAN): price not matched to a player
 Unconfirmed goalies:
 - COL: Scott Wedgewood (expected, not confirmed)
 - NYI: Ilya Sorokin (expected, not confirmed)
