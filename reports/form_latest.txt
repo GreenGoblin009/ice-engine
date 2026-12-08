@@ -4,7 +4,7 @@ X = got it, . = missed. Oldest game on the left, newest on the right. Last 20 re
 Every player shows tonight's opponent and start time so the game can be checked.
 [NO PRICES PULLED: every skater on tonight's teams shown, price check skipped, hit rates compared to the league rate]
 
-=== POINTS: LINES UP on every check (16 of 449 priced) ===
+=== POINTS: LINES UP on every check (16 of 450 priced) ===
 - Nathan MacKinnon COL @ STL 8:00 PM ET | - (DK -, FD -) | model 73% | L10 7/10 L20 13/20 season 13/20 | max miss run 2, missed last 2 | shots L5 2.2 L10 2.7, attempts L10 5.3 | away season 5/10, away in L20 5/10 | L50 34/50, away in L50 17/26, shots L50 3.9, attempts L50 7.0 | XX.XXX.X..XXXXXX.X..
 - David Pastrnak BOS @ FLA 7:00 PM ET | - (DK -, FD -) | model 72% | L10 7/10 L20 15/20 season 18/26 | max miss run 1, missed last 0 | shots L5 2.4 L10 3.2, attempts L10 7.8 | away season 7/10, away in L20 6/8 | L50 35/50, away in L50 16/24, shots L50 3.3, attempts L50 6.7 | XXX.XXX.XXXX.X.XXX.X
 - Jack Eichel VGK @ MTL 7:00 PM ET | - (DK -, FD -) | model 69% | L10 9/10 L20 15/20 season 23/31 | max miss run 2, missed last 0 | shots L5 3.2 L10 3.2, attempts L10 5.2 | away season 10/14, away in L20 7/10 | L50 34/50, away in L50 14/22, shots L50 3.0, attempts L50 5.3 | X.X..XXXX.XXXXXXX.XX
@@ -106,7 +106,7 @@ Every player shows tonight's opponent and start time so the game can be checked.
 - [steady] Lane Hutson MTL vs VGK 7:00 PM ET | - (DK -, FD -) | model 61% | L10 4/10 L20 11/20 season 17/31 | max miss run 5, missed last 1 | shots L5 2.2 L10 2.2, attempts L10 6.0 | home season 9/16, home in L20 6/10 | L50 27/50, home in L50 14/26, shots L50 1.7, attempts L50 4.7 | .XXXXXX..XXX.....XX.
 - [shots] Leo Carlsson ANA @ OTT 7:00 PM ET | - (DK -, FD -) | model 61% | L10 5/10 L20 12/20 season 17/26 | max miss run 2, missed last 1 | shots L5 1.6 L10 1.8, attempts L10 4.8 | away season 9/13, away in L20 7/10 | L50 30/50, away in L50 13/24, shots L50 2.5, attempts L50 4.8 | ..X.XXXXXXX..X.X.XX.
 
-=== ASSISTS: LINES UP on every check (3 of 449 priced) ===
+=== ASSISTS: LINES UP on every check (3 of 450 priced) ===
 - Nathan MacKinnon COL @ STL 8:00 PM ET | - (DK -, FD -) | model 54% | L10 6/10 L20 10/20 season 10/20 | max miss run 2, missed last 2 | shots L5 2.2 L10 2.7, attempts L10 5.3 | away season 5/10, away in L20 5/10 | L50 24/50, away in L50 13/26, shots L50 3.9, attempts L50 7.0 | .X.X.X.X..XX.XXX.X..
 - J.T. Miller NYR @ CAR 7:00 PM ET | - (DK -, FD -) | model 41% | L10 5/10 L20 9/20 season 13/30 | max miss run 2, missed last 2 | shots L5 2.4 L10 2.3, attempts L10 5.4 | away season 5/13, away in L20 4/8 | L50 24/50, away in L50 7/19, shots L50 2.0, attempts L50 4.2 | ..X..XX..XXXX.X..X..
 - Sam Malinski COL @ STL 8:00 PM ET | - (DK -, FD -) | model 36% | L10 5/10 L20 10/20 season 12/29 | max miss run 2, missed last 2 | shots L5 2.0 L10 2.2, attempts L10 5.1 | away season 8/16, away in L20 7/12 | L50 20/50, away in L50 13/26, shots L50 2.0, attempts L50 5.1 | .XX.XX..X.X..X.XXX..
@@ -195,7 +195,7 @@ Every player shows tonight's opponent and start time so the game can be checked.
 - [steady] Travis Konecny PHI @ WPG 7:00 PM ET | - (DK -, FD -) | model 42% | L10 4/10 L20 7/20 season 8/22 | max miss run 8, missed last 4 | shots L5 2.6 L10 2.6, attempts L10 4.8 | away season 5/13, away in L20 4/12 | L50 18/50, away in L50 12/27, shots L50 2.1, attempts L50 4.4 | X.XX........XXXX....
 - [steady] Josh Morrissey WPG vs PHI 7:00 PM ET | - (DK -, FD -) | model 41% | L10 3/10 L20 7/20 season 7/17 | max miss run 4, missed last 4 | shots L5 1.6 L10 1.9, attempts L10 3.9 | home season 2/8, home in L20 2/9 | L50 17/50, home in L50 8/25, shots L50 2.2, attempts L50 4.8 | ....XX..XX..XX.X....
 
-=== GOALS: LINES UP on every check (72 of 449 priced) ===
+=== GOALS: LINES UP on every check (72 of 450 priced) ===
 - Leon Draisaitl EDM @ MIN 8:00 PM ET | - (DK -, FD -) | model 49% | L10 8/10 L20 13/20 season 21/32 | max miss run 3, missed last 0 | shots L5 3.6 L10 3.2, attempts L10 7.5 | away season 10/16, away in L20 7/11 | L50 29/50, away in L50 14/24, shots L50 3.4, attempts L50 6.6 | ...XXXX..XX.XX.XXXXX
 - Cutter Gauthier ANA @ OTT 7:00 PM ET | - (DK -, FD -) | model 44% | L10 5/10 L20 14/20 season 15/30 | max miss run 2, missed last 1 | shots L5 4.2 L10 3.9, attempts L10 8.1 | away season 6/15, away in L20 6/8 | L50 27/50, away in L50 11/25, shots L50 4.0, attempts L50 7.9  ** HOT: goals + shots line up ** | .XXXXXXXXXX..XX.X.X.
 - Kyle Connor WPG vs PHI 7:00 PM ET | - (DK -, FD -) | model 43% | L10 4/10 L20 10/20 season 17/32 | max miss run 5, missed last 5 | shots L5 3.0 L10 3.2, attempts L10 5.4 | home season 7/15, home in L20 3/8 | L50 25/50, home in L50 11/23, shots L50 3.9, attempts L50 7.0 | XX.X..XXX.XX.XX.....
