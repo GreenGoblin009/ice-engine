@@ -7,14 +7,14 @@ Times are US Eastern. Read-only: built from the same models as the board.
 GAMES (start, projected goals, model game total; book game totals are not pulled)
 - 7:00 PM ET  VGK 3.02 @ MTL 3.16  (total 6.18)
 - 7:00 PM ET  ANA 3.10 @ OTT 3.36  (total 6.46)  green light: OTT
-- 7:00 PM ET  BOS 3.08 @ FLA 3.19  (total 6.26)
-- 7:00 PM ET  NYR 2.58 @ CAR 3.39  (total 5.97)  green light: CAR
-- 7:00 PM ET  PHI 2.68 @ WPG 3.07  (total 5.76)
-- 7:30 PM ET  CHI 2.75 @ PIT 3.20  (total 5.96)
-- 8:00 PM ET  COL 3.41 @ STL 2.76  (total 6.18)  green light: COL
-- 8:00 PM ET  NSH 3.02 @ CGY 2.73  (total 5.76)
-- 8:00 PM ET  EDM 3.10 @ MIN 3.27  (total 6.37)
-- 10:00 PM ET  SEA 3.18 @ SJS 2.96  (total 6.14)
+- 7:00 PM ET  BOS 3.08 @ FLA 3.19  (total 6.27)
+- 7:00 PM ET  NYR 2.58 @ CAR 3.54  (total 6.12)  green light: CAR
+- 7:00 PM ET  PHI 2.68 @ WPG 3.08  (total 5.76)
+- 7:30 PM ET  CHI 2.76 @ PIT 3.20  (total 5.96)
+- 8:00 PM ET  COL 3.40 @ STL 2.70  (total 6.10)  green light: COL
+- 8:00 PM ET  NSH 3.03 @ CGY 2.73  (total 5.76)
+- 8:00 PM ET  EDM 3.10 @ MIN 3.28  (total 6.38)
+- 10:00 PM ET  SEA 3.18 @ SJS 2.97  (total 6.15)
 
 GOALIES (shrunk two-season save %, raw save % and games)
 - VGK: no goalie listed
@@ -68,13 +68,13 @@ TEAM FORM, last 10 regular-season games (per game: GF / GA | shots for / against
 - OTT: 3.2 / 2.7 | 25.1 / 27.6 | PP 6.9% (2/29) | PK 85.2%
 - BOS: 3.1 / 3.9 | 28.4 / 26.7 | PP 31.0% (9/29) | PK 86.1%
 - FLA: 3.0 / 2.6 | 26.6 / 24.3 | PP 13.8% (4/29) | PK 76.7%
-- NYR: 2.9 / 2.7 | 27.4 / 29.2 | PP 30.0% (9/30) | PK 76.7%
+- NYR: 2.8 / 3.5 | 27.3 / 30.2 | PP 30.0% (9/30) | PK 77.4%
 - CAR: 3.9 / 1.9 | 35.5 / 23.2 | PP 33.3% (12/36) | PK 77.8%
 - PHI: 3.0 / 3.5 | 25.4 / 24.4 | PP 20.0% (7/35) | PK 75.0%
 - WPG: 3.2 / 3.1 | 25.8 / 29.0 | PP 16.7% (4/24) | PK 81.5%
 - CHI: 2.5 / 2.9 | 21.2 / 30.7 | PP 41.7% (10/24) | PK 84.8%
 - PIT: 3.0 / 3.7 | 31.0 / 27.0 | PP 15.0% (3/20) | PK 69.6%
-- COL: 4.2 / 2.1 | 31.5 / 26.2 | PP 27.3% (9/33) | PK 89.3%
+- COL: 4.1 / 1.8 | 32.2 / 26.4 | PP 23.3% (7/30) | PK 88.5%
 - STL: 4.5 / 3.5 | 25.4 / 31.0 | PP 23.8% (5/21) | PK 67.9%
 - NSH: 3.3 / 3.3 | 28.0 / 27.6 | PP 20.7% (6/29) | PK 94.7%
 - CGY: 2.5 / 3.6 | 28.6 / 28.0 | PP 10.7% (3/28) | PK 74.2%
