@@ -1,6 +1,6 @@
 # Projection scoreboard
 
-Updated 2026-12-07 18:55 ET. Uses the last slate report committed before first puck each day.
+Updated 2026-12-08 17:00 ET. Uses the last slate report committed before first puck each day.
 Brier and log-loss: lower is better. 'Naive' guesses the same average for everyone; the model should beat it.
 
 ## Skater chances, 1+ goal / point / assist
@@ -109,8 +109,8 @@ Brier and log-loss: lower is better. 'Naive' guesses the same average for everyo
 
 ## Game totals
 
-Games: 359. Average projected total 6.07, actual 6.30 (actual minus projected: +0.23).
-Mean absolute error 1.90 goals, against 1.92 for a flat guess at the average.
+Games: 362. Average projected total 6.07, actual 6.31 (actual minus projected: +0.24).
+Mean absolute error 1.91 goals, against 1.92 for a flat guess at the average.
 
 | Date | Game | Projected | Actual |
 |---|---|---|---|
@@ -473,6 +473,9 @@ Mean absolute error 1.90 goals, against 1.92 for a flat guess at the average.
 | 2026-12-06 | WPG@ANA | 6.34 | 7 |
 | 2026-12-06 | BUF@SEA | 6.12 | 8 |
 | 2026-12-07 | COL@NYI | 6.06 | 3 |
+| 2026-12-07 | CBJ@TBL | 5.97 | 5 |
+| 2026-12-07 | NJD@NYR | 5.98 | 11 |
+| 2026-12-07 | WSH@VAN | 6.46 | 6 |
 
 ## Data notes
 
@@ -528,3 +531,4 @@ Mean absolute error 1.90 goals, against 1.92 for a flat guess at the average.
 - 2026-12-05: 166 skaters in the report, 3 not matched to a final box score
 - 2026-12-06: 66 skaters in the report, 3 not matched to a final box score
 - 2026-12-07: 30 skaters in the report, 1 not matched to a final box score
+- 2026-12-08: 335 skaters in the report, 335 not matched to a final box score
