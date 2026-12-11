@@ -6,8 +6,8 @@ Times are US Eastern. Read-only: built from the same models as the board.
 
 GAMES (start, projected goals, model game total; book game totals are not pulled)
 - 7:00 PM ET  NYR 2.87 @ DET 2.98  (total 5.85)
-- 7:00 PM ET  CGY 2.70 @ PHI 2.94  (total 5.64)
-- 7:00 PM ET  NYI 2.57 @ CAR 3.39  (total 5.96)  green light: CAR
+- 7:00 PM ET  CGY 2.69 @ PHI 2.91  (total 5.60)
+- 7:00 PM ET  NYI 2.58 @ CAR 3.37  (total 5.95)  green light: CAR
 - 10:00 PM ET  LAK 3.07 @ SJS 2.86  (total 5.93)
 
 GOALIES (shrunk two-season save %, raw save % and games)
@@ -34,9 +34,9 @@ Questionable: no projected skater carries a questionable or day-to-day note.
 TEAM FORM, last 10 regular-season games (per game: GF / GA | shots for / against | PP | PK)
 - NYR: 2.3 / 4.0 | 25.7 / 31.6 | PP 26.7% (8/30) | PK 74.3%
 - DET: 1.9 / 3.1 | 26.3 / 24.1 | PP 21.4% (3/14) | PK 75.0%
-- CGY: 2.6 / 3.9 | 29.0 / 29.1 | PP 10.3% (3/29) | PK 75.0%
+- CGY: 2.8 / 3.7 | 29.1 / 31.1 | PP 10.0% (3/30) | PK 78.1%
 - PHI: 3.1 / 3.4 | 25.8 / 24.3 | PP 24.1% (7/29) | PK 79.2%
-- NYI: 2.3 / 2.9 | 25.7 / 29.1 | PP 10.0% (2/20) | PK 76.2%
+- NYI: 2.2 / 2.8 | 27.2 / 29.3 | PP 10.0% (2/20) | PK 81.8%
 - CAR: 4.1 / 1.8 | 36.7 / 23.3 | PP 31.7% (13/41) | PK 77.8%
 - LAK: 3.8 / 2.7 | 26.1 / 28.5 | PP 28.6% (8/28) | PK 78.8%
 - SJS: 2.7 / 4.9 | 28.9 / 29.1 | PP 25.0% (8/32) | PK 58.8%
