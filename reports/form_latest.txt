@@ -4,7 +4,7 @@ X = got it, . = missed. Oldest game on the left, newest on the right. Last 20 re
 Every player shows tonight's opponent and start time so the game can be checked.
 [NO PRICES PULLED: every skater on tonight's teams shown, price check skipped, hit rates compared to the league rate]
 
-=== POINTS: LINES UP on every check (5 of 182 priced) ===
+=== POINTS: LINES UP on every check (5 of 181 priced) ===
 - Sebastian Aho CAR vs NYI 7:00 PM ET | - (DK -, FD -) | model 67% | L10 8/10 L20 15/20 season 23/30 | max miss run 1, missed last 0 | shots L5 3.2 L10 2.6, attempts L10 6.0 | home season 11/15, home in L20 8/11 | L50 38/50, home in L50 18/23, shots L50 2.8, attempts L50 5.9 | .XXX.X.XXXX.XXXXX.XX
 - Adam Fox NYR @ DET 7:00 PM ET | - (DK -, FD -) | model 61% | L10 7/10 L20 14/20 season 21/30 | max miss run 2, missed last 1 | shots L5 1.0 L10 1.5, attempts L10 3.5 | away season 8/14, away in L20 6/9 | L50 37/50, away in L50 14/22, shots L50 1.4, attempts L50 4.2 | XXXX.XXX..XXXXX..XX.
 - Seth Jarvis CAR vs NYI 7:00 PM ET | - (DK -, FD -) | model 53% | L10 6/10 L20 11/19 season 11/19 | max miss run 2, missed last 0 | shots L5 3.8 L10 3.1, attempts L10 4.9 | home season 6/11, home in L20 6/11 | L50 11/19, home in L50 6/11, shots L50 2.5, attempts L50 4.3 | XX.XX..X.X..XX.XX.X
@@ -68,8 +68,8 @@ Every player shows tonight's opponent and start time so the game can be checked.
 - [steady,shots] Noah Cates PHI vs CGY 7:00 PM ET | - (DK -, FD -) | model 39% | L10 5/10 L20 8/20 season 10/33 | max miss run 6, missed last 0 | shots L5 1.0 L10 1.1, attempts L10 3.1 | home season 7/15, home in L20 5/8 | L50 19/50, home in L50 9/23, shots L50 1.4, attempts L50 2.7 | X.X......XXXX.X....X
 - [shots] Denver Barkey PHI vs CGY 7:00 PM ET | - (DK -, FD -) | model 39% | L10 6/10 L20 11/20 season 15/29 | max miss run 2, missed last 0 | shots L5 1.6 L10 1.2, attempts L10 2.7 | home season 7/12, home in L20 5/8 | L50 23/50, home in L50 9/22, shots L50 1.0, attempts L50 2.2 | ..X.XXX..XX.X.XX.X.X
 - [hit rate,steady,shots] Gabe Perreault NYR @ DET 7:00 PM ET | - (DK -, FD -) | model 39% | L10 3/10 L20 6/20 season 9/24 | max miss run 5, missed last 3 | shots L5 1.8 L10 1.8, attempts L10 3.3 | away season 3/12, away in L20 2/10 | L50 21/50, away in L50 10/21, shots L50 1.8, attempts L50 3.2 | X.X...X.....XX..X...
-- [hit rate,steady,shots] Jean-Gabriel Pageau NYI @ CAR 7:00 PM ET | - (DK -, FD -) | model 39% | L10 2/10 L20 6/20 season 10/28 | max miss run 4, missed last 3 | shots L5 1.6 L10 1.2, attempts L10 2.1 | away season 4/12, away in L20 3/8 | L50 17/50, away in L50 7/21, shots L50 1.2, attempts L50 2.1 | X..XX..X....X...X...
 - [steady] Brandt Clarke LAK @ SJS 10:00 PM ET | - (DK -, FD -) | model 39% | L10 4/10 L20 10/20 season 15/28 | max miss run 5, missed last 1 | shots L5 2.8 L10 1.9, attempts L10 4.9 | away season 5/13, away in L20 2/8 | L50 21/50, away in L50 6/24, shots L50 1.8, attempts L50 4.5 | .X.XXX..XXX.....XXX.
+- [hit rate,steady,shots] Jean-Gabriel Pageau NYI @ CAR 7:00 PM ET | - (DK -, FD -) | model 39% | L10 2/10 L20 6/20 season 10/28 | max miss run 4, missed last 3 | shots L5 1.6 L10 1.2, attempts L10 2.1 | away season 4/12, away in L20 3/8 | L50 17/50, away in L50 7/21, shots L50 1.2, attempts L50 2.1 | X..XX..X....X...X...
 - [hit rate,steady,shots] Victor Eklund NYI @ CAR 7:00 PM ET | - (DK -, FD -) | model 39% | L10 3/10 L20 9/20 season 12/31 | max miss run 4, missed last 0 | shots L5 0.8 L10 1.0, attempts L10 2.0 | away season 4/14, away in L20 4/9 | L50 13/32, away in L50 4/14, shots L50 1.3, attempts L50 2.6 | .X.XXXXX....X..X...X
 - [hit rate,steady] Dmitry Orlov SJS vs LAK 10:00 PM ET | - (DK -, FD -) | model 39% | L10 3/10 L20 8/20 season 13/35 | max miss run 4, missed last 0 | shots L5 1.6 L10 1.6, attempts L10 3.1 | home season 5/16, home in L20 3/9 | L50 22/50, home in L50 12/24, shots L50 1.3, attempts L50 3.0 | .XX.X.X..X..X....X.X
 
@@ -95,7 +95,7 @@ Every player shows tonight's opponent and start time so the game can be checked.
 - [steady] Tyson Foerster PHI vs CGY 7:00 PM ET | - (DK -, FD -) | model 43% | L10 4/10 L20 9/20 season 11/32 | max miss run 3, missed last 3 | shots L5 2.8 L10 2.3, attempts L10 3.9 | home season 4/14, home in L20 3/8 | L50 19/50, home in L50 9/22, shots L50 2.2, attempts L50 4.0 | X..XX..XX..X.XX.X...
 - [steady] Trevor Moore LAK @ SJS 10:00 PM ET | - (DK -, FD -) | model 41% | L10 6/10 L20 9/20 season 11/26 | max miss run 3, missed last 1 | shots L5 2.0 L10 2.5, attempts L10 3.8 | away season 4/11, away in L20 3/8 | L50 25/50, away in L50 12/22, shots L50 2.7, attempts L50 4.6 | ...X.XX...X..XXX.XX.
 
-=== ASSISTS: LINES UP on every check (0 of 182 priced) ===
+=== ASSISTS: LINES UP on every check (0 of 181 priced) ===
 - none
 
 --- ASSISTS: EVERY priced player passing the price rule, best chance first (69) ---
@@ -180,7 +180,7 @@ Every player shows tonight's opponent and start time so the game can be checked.
 - [steady] William Carrier CAR vs NYI 7:00 PM ET | - (DK -, FD -) | model 21% | L10 3/10 L20 7/20 season 12/30 | max miss run 4, missed last 4 | shots L5 2.8 L10 2.2, attempts L10 3.4 | home season 7/15, home in L20 4/11 | L50 14/50, home in L50 8/23, shots L50 1.5, attempts L50 2.7 | .X.X...XX...XX.X....
 - [steady] Tyson Foerster PHI vs CGY 7:00 PM ET | - (DK -, FD -) | model 19% | L10 4/10 L20 7/20 season 7/32 | max miss run 3, missed last 3 | shots L5 2.8 L10 2.3, attempts L10 3.9 | home season 2/14, home in L20 2/8 | L50 8/50, home in L50 3/22, shots L50 2.2, attempts L50 4.0 | X...X...X..X.XX.X...
 
-=== GOALS: LINES UP on every check (22 of 182 priced) ===
+=== GOALS: LINES UP on every check (22 of 181 priced) ===
 - Macklin Celebrini SJS vs LAK 10:00 PM ET | - (DK -, FD -) | model 41% | L10 5/10 L20 10/20 season 14/33 | max miss run 3, missed last 3 | shots L5 2.4 L10 3.0, attempts L10 6.4 | home season 6/16, home in L20 4/9 | L50 21/50, home in L50 10/25, shots L50 3.7, attempts L50 6.9 | .XX..X.X.X..XXXXX...
 - Sebastian Aho CAR vs NYI 7:00 PM ET | - (DK -, FD -) | model 34% | L10 4/10 L20 9/20 season 14/30 | max miss run 2, missed last 0 | shots L5 3.2 L10 2.6, attempts L10 6.0 | home season 7/15, home in L20 6/11 | L50 19/50, home in L50 8/23, shots L50 2.8, attempts L50 5.9 | .X.X.X..XX..X..XX..X
 - Artemi Panarin LAK @ SJS 10:00 PM ET | - (DK -, FD -) | model 33% | L10 3/10 L20 7/20 season 10/24 | max miss run 7, missed last 0 | shots L5 2.4 L10 2.6, attempts L10 5.8 | away season 6/10, away in L20 3/7 | L50 19/50, away in L50 10/21, shots L50 2.7, attempts L50 6.2 | ..XX.X.X.......X.X.X
