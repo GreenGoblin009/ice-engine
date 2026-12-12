@@ -2207,14 +2207,14 @@
           "id": 136,
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "miss",
           "legs": [
             {
               "player": "Collin Graf",
               "team": "SJS",
               "market": "1+ pt",
               "price": "+170",
-              "result": "pending"
+              "result": "miss"
             }
           ]
         }
