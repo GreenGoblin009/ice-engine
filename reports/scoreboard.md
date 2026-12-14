@@ -1,23 +1,23 @@
 # Projection scoreboard
 
-Updated 2026-12-12 21:10 ET. Uses the last slate report committed before first puck each day.
+Updated 2026-12-13 21:05 ET. Uses the last slate report committed before first puck each day.
 Brier and log-loss: lower is better. 'Naive' guesses the same average for everyone; the model should beat it.
 
 ## Skater chances, 1+ goal / point / assist
 
 | Market | N | Avg predicted | Actual rate | Brier | Naive Brier | Log-loss | Naive log-loss |
 |---|---|---|---|---|---|---|---|
-| Goal | 9611 | 16.1% | 15.9% | 0.1257 | 0.1340 | 0.4093 | 0.4387 |
-| Point | 9611 | 36.5% | 36.6% | 0.2086 | 0.2320 | 0.6056 | 0.6567 |
-| Assist | 9611 | 25.3% | 25.6% | 0.1776 | 0.1906 | 0.5368 | 0.5692 |
+| Goal | 9640 | 16.1% | 15.9% | 0.1256 | 0.1338 | 0.4090 | 0.4382 |
+| Point | 9640 | 36.5% | 36.6% | 0.2085 | 0.2319 | 0.6055 | 0.6566 |
+| Assist | 9640 | 25.3% | 25.6% | 0.1775 | 0.1906 | 0.5365 | 0.5691 |
 
 ### Calibration, Goal
 
 | Predicted | N | Avg predicted | Actual |
 |---|---|---|---|
-| 0-15% | 4680 | 7.6% | 8.1% |
-| 15-25% | 3023 | 19.1% | 18.7% |
-| 25-35% | 1371 | 28.6% | 27.7% |
+| 0-15% | 4696 | 7.6% | 8.1% |
+| 15-25% | 3031 | 19.1% | 18.7% |
+| 25-35% | 1376 | 28.6% | 27.6% |
 | 35-45% | 492 | 39.8% | 37.0% |
 | 45-55% | 45 | 47.0% | 51.1% |
 
@@ -25,12 +25,12 @@ Brier and log-loss: lower is better. 'Naive' guesses the same average for everyo
 
 | Predicted | N | Avg predicted | Actual |
 |---|---|---|---|
-| 0-15% | 522 | 11.5% | 14.8% |
-| 15-25% | 2073 | 20.0% | 21.4% |
-| 25-35% | 2240 | 29.4% | 27.7% |
-| 35-45% | 1927 | 39.4% | 39.4% |
-| 45-55% | 1276 | 49.1% | 50.2% |
-| 55-65% | 1075 | 59.4% | 59.1% |
+| 0-15% | 523 | 11.5% | 14.7% |
+| 15-25% | 2080 | 20.0% | 21.4% |
+| 25-35% | 2247 | 29.4% | 27.7% |
+| 35-45% | 1934 | 39.4% | 39.4% |
+| 45-55% | 1279 | 49.1% | 50.1% |
+| 55-65% | 1079 | 59.4% | 59.0% |
 | 65-75% | 433 | 68.5% | 66.5% |
 | 75-100% | 65 | 79.2% | 80.0% |
 
@@ -38,21 +38,21 @@ Brier and log-loss: lower is better. 'Naive' guesses the same average for everyo
 
 | Predicted | N | Avg predicted | Actual |
 |---|---|---|---|
-| 0-15% | 1804 | 10.9% | 13.6% |
-| 15-25% | 3502 | 19.5% | 19.6% |
-| 25-35% | 2297 | 29.2% | 28.1% |
-| 35-45% | 1204 | 38.9% | 39.2% |
-| 45-55% | 567 | 48.8% | 48.7% |
-| 55-65% | 212 | 57.7% | 57.1% |
+| 0-15% | 1807 | 10.9% | 13.6% |
+| 15-25% | 3515 | 19.5% | 19.5% |
+| 25-35% | 2304 | 29.2% | 28.1% |
+| 35-45% | 1208 | 38.9% | 39.3% |
+| 45-55% | 568 | 48.8% | 48.6% |
+| 55-65% | 213 | 57.7% | 56.8% |
 | 65-75% | 25 | 66.9% | 72.0% |
 
 ### Point chance by role
 
 | Role | N | Avg predicted | Actual |
 |---|---|---|---|
-| PP1 | 2899 | 53.5% | 56.3% |
-| PP2 | 2761 | 36.6% | 35.9% |
-| no PP | 3951 | 23.8% | 22.6% |
+| PP1 | 2908 | 53.5% | 56.3% |
+| PP2 | 2771 | 36.6% | 35.8% |
+| no PP | 3961 | 23.8% | 22.5% |
 
 ## Does recent form add anything? (predicted vs actual by last-3 and last-10 hits)
 
@@ -61,45 +61,45 @@ Brier and log-loss: lower is better. 'Naive' guesses the same average for everyo
 
 | Last 3 | N | Avg predicted | Actual |
 |---|---|---|---|
-| 0/3 | 2609 | 26.4% | 26.8% |
-| 1/3 | 3289 | 34.8% | 34.4% |
-| 2/3 | 2154 | 44.6% | 44.2% |
-| 3/3 | 754 | 54.6% | 57.3% |
+| 0/3 | 2617 | 26.4% | 26.7% |
+| 1/3 | 3303 | 34.8% | 34.4% |
+| 2/3 | 2160 | 44.6% | 44.3% |
+| 3/3 | 755 | 54.6% | 57.4% |
 
 ### Goal, by hits in the last 3 games
 
 | Last 3 | N | Avg predicted | Actual |
 |---|---|---|---|
-| 0/3 | 5360 | 12.6% | 12.6% |
-| 1/3 | 2636 | 19.8% | 19.8% |
-| 2/3 | 731 | 25.8% | 25.0% |
+| 0/3 | 5378 | 12.6% | 12.6% |
+| 1/3 | 2645 | 19.8% | 19.8% |
+| 2/3 | 733 | 25.8% | 25.0% |
 | 3/3 | 79 | 33.5% | 36.7% |
 
 ### Assist, by hits in the last 3 games
 
 | Last 3 | N | Avg predicted | Actual |
 |---|---|---|---|
-| 0/3 | 3872 | 20.0% | 19.9% |
-| 1/3 | 3254 | 26.2% | 27.2% |
-| 2/3 | 1409 | 34.3% | 35.0% |
+| 0/3 | 3882 | 19.9% | 19.8% |
+| 1/3 | 3270 | 26.3% | 27.2% |
+| 2/3 | 1412 | 34.3% | 35.0% |
 | 3/3 | 271 | 43.2% | 42.1% |
 
 ### Point, by hits in the last 10 games
 
 | Last 10 | N | Avg predicted | Actual |
 |---|---|---|---|
-| 0-2/10 | 3229 | 23.8% | 24.2% |
-| 3-4/10 | 3181 | 34.5% | 33.1% |
-| 5-6/10 | 2034 | 46.8% | 47.8% |
-| 7-8/10 | 996 | 57.7% | 59.9% |
+| 0-2/10 | 3241 | 23.8% | 24.1% |
+| 3-4/10 | 3189 | 34.5% | 33.1% |
+| 5-6/10 | 2042 | 46.8% | 47.9% |
+| 7-8/10 | 997 | 57.7% | 59.9% |
 | 9-10/10 | 171 | 66.2% | 65.5% |
 
 ### Point and goal, by the game's projected total
 
 | Projected total | Market | N | Avg predicted | Actual |
 |---|---|---|---|---|
-| 0-5.9 | Point | 2775 | 35.2% | 35.4% |
-| 0-5.9 | Goal | 2775 | 15.5% | 15.8% |
+| 0-5.9 | Point | 2804 | 35.2% | 35.3% |
+| 0-5.9 | Goal | 2804 | 15.5% | 15.7% |
 | 5.9-6.2 | Point | 3928 | 36.7% | 36.9% |
 | 5.9-6.2 | Goal | 3928 | 16.2% | 15.8% |
 | 6.2-6.4 | Point | 1904 | 37.3% | 36.5% |
@@ -109,8 +109,8 @@ Brier and log-loss: lower is better. 'Naive' guesses the same average for everyo
 
 ## Game totals
 
-Games: 394. Average projected total 6.07, actual 6.34 (actual minus projected: +0.27).
-Mean absolute error 1.91 goals, against 1.92 for a flat guess at the average.
+Games: 405. Average projected total 6.07, actual 6.32 (actual minus projected: +0.25).
+Mean absolute error 1.93 goals, against 1.94 for a flat guess at the average.
 
 | Date | Game | Projected | Actual |
 |---|---|---|---|
@@ -508,6 +508,17 @@ Mean absolute error 1.91 goals, against 1.92 for a flat guess at the average.
 | 2026-12-12 | MTL@CBJ | 5.78 | 7 |
 | 2026-12-12 | PIT@TBL | 6.38 | 3 |
 | 2026-12-12 | WPG@MIN | 6.11 | 4 |
+| 2026-12-12 | ANA@BUF | 6.44 | 5 |
+| 2026-12-12 | VGK@TOR | 6.13 | 7 |
+| 2026-12-12 | EDM@OTT | 6.17 | 1 |
+| 2026-12-12 | FLA@DET | 5.82 | 9 |
+| 2026-12-12 | UTA@CHI | 6.01 | 8 |
+| 2026-12-12 | STL@DAL | 5.80 | 12 |
+| 2026-12-12 | WSH@COL | 6.43 | 2 |
+| 2026-12-12 | VAN@LAK | 5.99 | 5 |
+| 2026-12-12 | NSH@SEA | 6.05 | 5 |
+| 2026-12-13 | BOS@CAR | 6.36 | 5 |
+| 2026-12-13 | CBJ@NYR | 5.81 | 3 |
 
 ## Data notes
 
@@ -568,3 +579,4 @@ Mean absolute error 1.91 goals, against 1.92 for a flat guess at the average.
 - 2026-12-10: 361 skaters in the report, 4 not matched to a final box score
 - 2026-12-11: 132 skaters in the report, 6 not matched to a final box score
 - 2026-12-12: 127 skaters in the report, 4 not matched to a final box score
+- 2026-12-13: 61 skaters in the report, 32 not matched to a final box score
