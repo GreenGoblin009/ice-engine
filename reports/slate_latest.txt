@@ -5,17 +5,17 @@ Goalies pulled: none yet
 Times are US Eastern. Read-only: built from the same models as the board.
 
 GAMES (start, projected goals, model game total; book game totals are not pulled)
-- 7:00 PM ET  FLA 3.08 @ BOS 3.12  (total 6.20)
-- 7:00 PM ET  CGY 2.62 @ BUF 3.26  (total 5.87)
-- 7:00 PM ET  NYR 2.70 @ NJD 3.41  (total 6.11)  green light: NJD
-- 7:00 PM ET  TBL 3.29 @ PIT 3.06  (total 6.34)
+- 7:00 PM ET  FLA 3.08 @ BOS 3.12  (total 6.21)
+- 7:00 PM ET  CGY 2.62 @ BUF 3.26  (total 5.88)
+- 7:00 PM ET  NYR 2.70 @ NJD 3.42  (total 6.11)  green light: NJD
+- 7:00 PM ET  TBL 3.29 @ PIT 3.06  (total 6.35)
 - 7:00 PM ET  CAR 3.24 @ CBJ 2.54  (total 5.78)
 - 7:30 PM ET  LAK 2.86 @ DET 2.88  (total 5.74)
-- 8:00 PM ET  WPG 2.99 @ STL 3.07  (total 6.07)
-- 8:00 PM ET  SEA 2.85 @ NSH 3.21  (total 6.06)
-- 8:00 PM ET  TOR 2.90 @ MIN 3.29  (total 6.19)
-- 9:00 PM ET  NYI 2.99 @ UTA 3.11  (total 6.10)
-- 9:30 PM ET  WSH 2.97 @ DAL 3.04  (total 6.00)
+- 8:00 PM ET  WPG 2.99 @ STL 3.08  (total 6.07)
+- 8:00 PM ET  SEA 2.85 @ NSH 3.21  (total 6.07)
+- 8:00 PM ET  TOR 2.90 @ MIN 3.29  (total 6.20)
+- 9:00 PM ET  NYI 2.96 @ UTA 3.10  (total 6.07)
+- 9:30 PM ET  WSH 2.97 @ DAL 3.04  (total 6.01)
 
 GOALIES (shrunk two-season save %, raw save % and games)
 - FLA: no goalie listed
@@ -86,7 +86,7 @@ TEAM FORM, last 10 regular-season games (per game: GF / GA | shots for / against
 - TOR: 2.6 / 2.8 | 25.5 / 30.0 | PP 25.0% (6/24) | PK 72.4%
 - MIN: 3.3 / 3.4 | 27.2 / 24.0 | PP 11.5% (3/26) | PK 63.6%
 - NYI: 2.1 / 2.9 | 28.4 / 30.4 | PP 9.5% (2/21) | PK 79.2%
-- UTA: 3.5 / 3.6 | 29.2 / 26.8 | PP 12.5% (3/24) | PK 81.2%
+- UTA: 3.6 / 3.4 | 27.5 / 27.5 | PP 15.4% (4/26) | PK 82.9%
 - WSH: 4.5 / 2.6 | 30.1 / 22.4 | PP 35.5% (11/31) | PK 90.6%
 - DAL: 3.9 / 2.7 | 27.1 / 24.5 | PP 23.3% (7/30) | PK 81.5%
 
