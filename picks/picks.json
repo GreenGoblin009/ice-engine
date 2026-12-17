@@ -2402,6 +2402,21 @@
        "result": "pending"
       }
      ]
+    },
+    {
+     "id": 148,
+     "type": "Points & Assists",
+     "book": "",
+     "status": "pending",
+     "legs": [
+      {
+       "player": "Sam Malinski",
+       "team": "COL",
+       "market": "1+ pt",
+       "price": "+180",
+       "result": "pending"
+      }
+     ]
     }
    ]
   }
