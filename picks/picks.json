@@ -2467,6 +2467,21 @@
        "result": "pending"
       }
      ]
+    },
+    {
+     "id": 152,
+     "type": "Points & Assists",
+     "book": "",
+     "status": "pending",
+     "legs": [
+      {
+       "player": "Jason Robertson",
+       "team": "DAL",
+       "market": "1+ ast",
+       "price": "+130",
+       "result": "pending"
+      }
+     ]
     }
    ]
   }
