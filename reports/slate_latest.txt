@@ -1,26 +1,26 @@
 ICE ENGINE SLATE REPORT  2026-12-18
-Lineups pulled: none yet
+Lineups pulled: Dec 18, 11:44 AM ET
 Prices pulled:  none yet
-Goalies pulled: none yet
+Goalies pulled: Dec 18, 11:44 AM ET
 Times are US Eastern. Read-only: built from the same models as the board.
 
 GAMES (start, projected goals, model game total; book game totals are not pulled)
-- 1:00 PM ET  CHI 2.51 @ OTT 3.32  (total 5.84)
-- 7:00 PM ET  NSH 3.00 @ NYR 2.99  (total 5.99)
-- 7:00 PM ET  DET 2.70 @ PHI 2.90  (total 5.60)
-- 7:00 PM ET  SEA 2.94 @ PIT 3.25  (total 6.19)
-- 7:30 PM ET  MTL 2.98 @ BUF 3.14  (total 6.12)
-- 8:00 PM ET  ANA 3.13 @ MIN 3.51  (total 6.63)  green light: MIN
-- 9:00 PM ET  CAR 3.21 @ COL 3.03  (total 6.24)
-- 10:00 PM ET  NYI 2.85 @ VGK 3.14  (total 5.98)
+- 1:00 PM ET  CHI 2.52 @ OTT 3.33  (total 5.85)
+- 7:00 PM ET  NSH 3.01 @ NYR 3.00  (total 6.01)
+- 7:00 PM ET  DET 2.73 @ PHI 2.90  (total 5.63)
+- 7:00 PM ET  SEA 2.95 @ PIT 3.31  (total 6.26)
+- 7:30 PM ET  MTL 2.98 @ BUF 3.15  (total 6.14)
+- 8:00 PM ET  ANA 3.13 @ MIN 3.51  (total 6.65)  green light: MIN
+- 9:00 PM ET  CAR 3.21 @ COL 3.01  (total 6.22)
+- 10:00 PM ET  NYI 2.85 @ VGK 3.14  (total 6.00)
 
 GOALIES (shrunk two-season save %, raw save % and games)
-- CHI: no goalie listed
-- OTT: no goalie listed
+- CHI: Spencer Knight expected 0.898 (0.896 raw, 81 GP)  | also listed: Drew Commesso 0.906 (0.910 raw, 6 GP)
+- OTT: Linus Ullmark expected 0.903 (0.903 raw, 70 GP)  | also listed: Samuel Ersson 0.882 (0.873 raw, 47 GP)
 - NSH: no goalie listed
 - NYR: no goalie listed
-- DET: no goalie listed
-- PHI: no goalie listed
+- DET: Daniil Tarasov CONFIRMED 0.897 (0.895 raw, 49 GP)
+- PHI: Joseph Woll expected 0.899 (0.897 raw, 60 GP)  | also listed: Aleksei Kolosov 0.905 (0 GP)
 - SEA: no goalie listed
 - PIT: no goalie listed
 - MTL: no goalie listed
@@ -33,12 +33,12 @@ GOALIES (shrunk two-season save %, raw save % and games)
 - VGK: no goalie listed
 
 INJURED / OUT (scratches in brackets)
-- CHI: none listed
-- OTT: none listed
+- CHI: Connor Bedard (shoulder); Patrick Kane (lower body); Bowen Byram (upper body) [Landon Slaggert, Dillon Boucher, Kevin Korchinski]
+- OTT: William Eklund (ankle); Warren Foegele (fractured jaw) [Philip Tomasino]
 - NSH: none listed
 - NYR: none listed
-- DET: none listed
-- PHI: none listed
+- DET: John Gibson (lower body); Michael Rasmussen (lower body) [Anton Johansson]
+- PHI: Nikita Grebenkin (back); Dan Vladar (lower body) [Oliver Bonk, David Jiricek, Noel Acciari]
 - SEA: none listed
 - PIT: none listed
 - MTL: none listed
@@ -56,15 +56,15 @@ TEAM FORM, last 10 regular-season games (per game: GF / GA | shots for / against
 - OTT: 3.2 / 2.1 | 23.0 / 25.3 | PP 7.7% (2/26) | PK 100.0%
 - NSH: 3.6 / 3.5 | 28.8 / 28.2 | PP 26.7% (8/30) | PK 89.5%
 - NYR: 2.8 / 3.8 | 25.3 / 31.5 | PP 30.0% (9/30) | PK 73.7%
-- DET: 2.5 / 3.4 | 29.8 / 22.6 | PP 25.0% (5/20) | PK 73.7%
+- DET: 2.4 / 3.4 | 29.5 / 22.4 | PP 20.0% (4/20) | PK 72.2%
 - PHI: 2.9 / 2.8 | 26.8 / 26.7 | PP 21.9% (7/32) | PK 76.9%
-- SEA: 3.8 / 3.8 | 21.2 / 32.6 | PP 13.0% (3/23) | PK 85.3%
-- PIT: 3.5 / 2.9 | 27.9 / 25.3 | PP 12.5% (3/24) | PK 66.7%
+- SEA: 3.7 / 4.0 | 20.6 / 33.6 | PP 15.0% (3/20) | PK 85.7%
+- PIT: 3.1 / 2.9 | 26.4 / 27.6 | PP 11.1% (3/27) | PK 72.7%
 - MTL: 2.3 / 3.1 | 27.5 / 24.1 | PP 26.7% (8/30) | PK 80.0%
 - BUF: 3.5 / 3.0 | 27.1 / 26.9 | PP 6.9% (2/29) | PK 82.6%
 - ANA: 3.7 / 3.9 | 27.7 / 24.9 | PP 30.8% (8/26) | PK 76.9%
 - MIN: 3.1 / 3.4 | 28.5 / 23.0 | PP 8.0% (2/25) | PK 63.2%
-- CAR: 4.3 / 1.6 | 36.3 / 24.8 | PP 23.5% (8/34) | PK 84.6%
+- CAR: 3.8 / 1.5 | 35.1 / 24.9 | PP 25.0% (8/32) | PK 88.0%
 - COL: 3.5 / 2.6 | 33.3 / 25.0 | PP 24.0% (6/25) | PK 85.7%
 - NYI: 2.2 / 3.0 | 29.2 / 32.1 | PP 9.1% (2/22) | PK 75.9%
 - VGK: 3.7 / 3.2 | 27.9 / 25.1 | PP 33.3% (13/39) | PK 85.2%
@@ -80,11 +80,81 @@ TOP 15 BY EDGE (all three markets)
 
 ALL PRICED SKATERS (shots/game last 10, minutes, PP unit | G | P | A: chance, best price, edge, last 10)  [NO PRICES PULLED: every projected skater, model chance only]
 CHI
+- Roman Kantserov (1.2, 18.2, PP1): G 31% no price, L10 1/10, L3 0/3 | P 52% no price, L10 5/10, L3 2/3 | A 28% no price, L10 4/10, L3 2/3
+- Tyler Bertuzzi (2.8, 16.8, PP1): G 27% no price, L10 3/10, L3 1/3 | P 47% no price, L10 4/10, L3 1/3 | A 29% no price, L10 3/10, L3 0/3
+- Frank Nazar (1.5, 18.5, PP1): G 25% no price, L10 1/10, L3 0/3 | P 43% no price, L10 2/10, L3 0/3 | A 28% no price, L10 1/10, L3 0/3
+- Anton Frondell (2.0, 16.1, PP1): G 19% no price, L10 3/10, L3 1/3 | P 41% no price, L10 4/10, L3 1/3 | A 27% no price, L10 2/10, L3 0/3
+- Teuvo Teravainen (1.1, 15.0, PP2): G 15% no price, L10 2/10, L3 1/3 | P 34% no price, L10 3/10, L3 1/3 | A 24% no price, L10 2/10, L3 0/3
+- Ryan Greene (1.0, 14.2, PP2): G 14% no price, L10 1/10, L3 1/3 | P 31% no price, L10 3/10, L3 2/3 | A 18% no price, L10 2/10, L3 1/3
+- Sam Rinzel (2.1, 20.6, PP1): G 8% no price, L10 1/10, L3 1/3 | P 29% no price, L10 3/10, L3 1/3 | A 23% no price, L10 2/10, L3 0/3
+- Ryan Donato (1.0, 13.9, PP2): G 15% no price, L10 0/10, L3 0/3 | P 29% no price, L10 2/10, L3 0/3 | A 16% no price, L10 2/10, L3 0/3
+- Oliver Moore (0.9, 12.9, no PP): G 10% no price, L10 0/10, L3 0/3 | P 28% no price, L10 1/10, L3 0/3 | A 20% no price, L10 1/10, L3 0/3
+- Artyom Levshunov (1.0, 19.2, PP2): G 3% no price, L10 0/10, L3 0/3 | P 27% no price, L10 1/10, L3 1/3 | A 23% no price, L10 1/10, L3 1/3
+- Andrew Mangiapane (1.3, 12.5, PP2): G 13% no price, L10 3/10, L3 1/3 | P 26% no price, L10 4/10, L3 1/3 | A 14% no price, L10 1/10, L3 0/3
+- Wyatt Kaiser (1.2, 20.6, no PP): G 9% no price, L10 2/10, L3 0/3 | P 24% no price, L10 3/10, L3 1/3 | A 16% no price, L10 2/10, L3 1/3
+- Alex Vlasic (0.7, 23.1, no PP): G 3% no price, L10 0/10, L3 0/3 | P 22% no price, L10 2/10, L3 1/3 | A 20% no price, L10 2/10, L3 1/3
+- Cole Smith (0.9, 14.4, no PP): G 12% no price, L10 1/10, L3 0/3 | P 22% no price, L10 2/10, L3 1/3 | A 10% no price, L10 1/10, L3 1/3
+- Ian Cole (0.4, 21.1, no PP): G 3% no price, L10 0/10, L3 0/3 | P 19% no price, L10 0/10, L3 0/3 | A 17% no price, L10 0/10, L3 0/3
+- Jordan Greenway (0.9, 12.4, no PP): G 4% no price, L10 0/10, L3 0/3 | P 15% no price, L10 2/10, L3 0/3 | A 11% no price, L10 2/10, L3 0/3
+- Ethan Del Mastro (0.2, 13.6, no PP): G 3% no price, L10 0/10, L3 0/3 | P 14% no price, L10 1/10, L3 0/3 | A 12% no price, L10 1/10, L3 0/3
 OTT
+- Tim Stutzle (2.1, 20.8, PP1): G 38% no price, L10 4/10, L3 1/3 | P 67% no price, L10 6/10, L3 1/3 | A 48% no price, L10 3/10, L3 0/3
+- Drake Batherson (1.9, 16.9, PP1): G 31% no price, L10 1/10, L3 0/3 | P 57% no price, L10 3/10, L3 1/3 | A 36% no price, L10 2/10, L3 1/3
+- Shane Pinto (2.5, 20.2, PP2): G 31% no price, L10 4/10, L3 1/3 | P 53% no price, L10 5/10, L3 1/3 | A 28% no price, L10 2/10, L3 1/3
+- Jake Sanderson (2.2, 24.2, PP1): G 17% no price, L10 2/10, L3 0/3 | P 50% no price, L10 3/10, L3 0/3 | A 40% no price, L10 1/10, L3 0/3
+- Dylan Cozens (2.1, 16.8, PP1): G 28% no price, L10 4/10, L3 1/3 | P 50% no price, L10 6/10, L3 1/3 | A 31% no price, L10 3/10, L3 0/3
+- Claude Giroux (1.5, 16.2, PP2): G 18% no price, L10 2/10, L3 1/3 | P 45% no price, L10 4/10, L3 2/3 | A 32% no price, L10 3/10, L3 1/3
+- Thomas Chabot (0.8, 21.9, PP2): G 10% no price, L10 0/10, L3 0/3 | P 44% no price, L10 5/10, L3 1/3 | A 37% no price, L10 5/10, L3 1/3
+- Michael Amadio (0.9, 17.6, PP2): G 23% no price, L10 3/10, L3 1/3 | P 38% no price, L10 3/10, L3 1/3 | A 24% no price, L10 3/10, L3 1/3
+- Ridly Greig (0.8, 18.2, no PP): G 17% no price, L10 1/10, L3 0/3 | P 36% no price, L10 3/10, L3 1/3 | A 25% no price, L10 3/10, L3 1/3
+- Fabian Zetterlund (1.7, 13.7, no PP): G 15% no price, L10 1/10, L3 1/3 | P 35% no price, L10 4/10, L3 1/3 | A 23% no price, L10 3/10, L3 0/3
+- Stephen Halliday (1.1, 11.3, PP1): G 13% no price, L10 2/10, L3 0/3 | P 31% no price, L10 3/10, L3 0/3 | A 20% no price, L10 1/10, L3 0/3
+- Andre Burakovsky (0.9, 11.8, PP2): G 13% no price, L10 1/10, L3 1/3 | P 30% no price, L10 3/10, L3 1/3 | A 22% no price, L10 2/10, L3 0/3
+- Jordan Spence (1.0, 19.6, no PP): G 7% no price, L10 0/10, L3 0/3 | P 29% no price, L10 2/10, L3 0/3 | A 23% no price, L10 2/10, L3 0/3
+- Artem Zub (0.6, 19.8, no PP): G 4% no price, L10 1/10, L3 0/3 | P 27% no price, L10 3/10, L3 0/3 | A 24% no price, L10 2/10, L3 0/3
+- Tyler Kleven (0.9, 16.6, no PP): G 7% no price, L10 1/10, L3 0/3 | P 26% no price, L10 6/10, L3 2/3 | A 20% no price, L10 5/10, L3 2/3
+- Nick Cousins (1.3, 10.3, no PP): G 11% no price, L10 1/10, L3 0/3 | P 25% no price, L10 3/10, L3 0/3 | A 13% no price, L10 2/10, L3 0/3
+- Nikolas Matinpalo (0.4, 15.2, no PP): G 3% no price, L10 1/10, L3 0/3 | P 15% no price, L10 2/10, L3 1/3 | A 12% no price, L10 1/10, L3 1/3
+- Hayden Hodgson (0.3, 5.8, no PP): G 6% no price, L10 1/10, L3 0/3 | P 14% no price, L10 3/10, L3 0/3 | A 10% no price, L10 2/10, L3 0/3
 NSH
 NYR
 DET
+- Lucas Raymond (1.9, 19.4, PP1): G 30% no price, L10 3/10, L3 1/3 | P 62% no price, L10 6/10, L3 2/3 | A 45% no price, L10 6/10, L3 2/3
+- Alex DeBrincat (3.9, 19.1, PP1): G 37% no price, L10 4/10, L3 2/3 | P 60% no price, L10 6/10, L3 3/3 | A 38% no price, L10 3/10, L3 2/3
+- Viktor Arvidsson (2.3, 17.2, PP1): G 29% no price, L10 1/10, L3 1/3 | P 55% no price, L10 6/10, L3 3/3 | A 35% no price, L10 6/10, L3 3/3
+- Moritz Seider (3.1, 25.7, PP1): G 10% no price, L10 0/10, L3 0/3 | P 48% no price, L10 4/10, L3 1/3 | A 43% no price, L10 4/10, L3 1/3
+- Andrew Copp (1.9, 18.9, PP1): G 14% no price, L10 3/10, L3 1/3 | P 41% no price, L10 4/10, L3 2/3 | A 30% no price, L10 1/10, L3 1/3
+- Justin Faulk (2.1, 22.0, PP2): G 17% no price, L10 2/10, L3 1/3 | P 38% no price, L10 4/10, L3 3/3 | A 25% no price, L10 2/10, L3 2/3
+- Emmitt Finnie (1.4, 18.5, PP2): G 20% no price, L10 2/10, L3 1/3 | P 37% no price, L10 4/10, L3 2/3 | A 21% no price, L10 2/10, L3 1/3
+- William Wallinder (1.2, 15.8, no PP): G 11% no price, L10 0/10, L3 0/3 | P 34% no price, L10 3/10, L3 0/3 | A 24% no price, L10 3/10, L3 0/3
+- J.T. Compher (1.3, 15.5, PP2): G 15% no price, L10 2/10, L3 0/3 | P 32% no price, L10 3/10, L3 0/3 | A 20% no price, L10 1/10, L3 0/3
+- Kirby Dach (0.3, 13.1, no PP): G 13% no price, L10 0/10, L3 0/3 | P 29% no price, L10 0/10, L3 0/3 | A 19% no price, L10 0/10, L3 0/3
+- Michael Brandsegg-Nygard (1.8, 14.8, PP2): G 13% no price, L10 2/10, L3 2/3 | P 26% no price, L10 3/10, L3 2/3 | A 19% no price, L10 1/10, L3 0/3
+- Marco Kasper (1.9, 14.3, PP2): G 11% no price, L10 1/10, L3 1/3 | P 23% no price, L10 4/10, L3 2/3 | A 15% no price, L10 3/10, L3 1/3
+- Carter Mazur (0.8, 9.7, no PP): G 8% no price, L10 1/10, L3 1/3 | P 21% no price, L10 2/10, L3 1/3 | A 14% no price, L10 1/10, L3 0/3
+- Nate Danielson (0.4, 11.2, no PP): G 5% no price, L10 0/10, L3 0/3 | P 18% no price, L10 0/10, L3 0/3 | A 15% no price, L10 0/10, L3 0/3
+- Ben Chiarot (1.4, 20.5, no PP): G 5% no price, L10 1/10, L3 0/3 | P 17% no price, L10 3/10, L3 0/3 | A 13% no price, L10 2/10, L3 0/3
+- Keegan Kolesar (0.9, 10.6, no PP): G 7% no price, L10 1/10, L3 0/3 | P 16% no price, L10 1/10, L3 0/3 | A 11% no price, L10 0/10, L3 0/3
+- Albert Johansson (1.3, 17.2, no PP): G 4% no price, L10 0/10, L3 0/3 | P 16% no price, L10 2/10, L3 1/3 | A 13% no price, L10 2/10, L3 1/3
 PHI
+- Travis Konecny (2.5, 17.4, PP1): G 30% no price, L10 4/10, L3 0/3 | P 57% no price, L10 4/10, L3 0/3 | A 41% no price, L10 2/10, L3 0/3
+- Trevor Zegras (1.5, 17.4, PP1): G 23% no price, L10 1/10, L3 1/3 | P 54% no price, L10 2/10, L3 1/3 | A 39% no price, L10 1/10, L3 0/3
+- Matvei Michkov (1.9, 16.8, PP1): G 27% no price, L10 5/10, L3 2/3 | P 51% no price, L10 7/10, L3 2/3 | A 30% no price, L10 3/10, L3 1/3
+- Christian Dvorak (1.7, 18.0, no PP): G 19% no price, L10 1/10, L3 1/3 | P 47% no price, L10 4/10, L3 1/3 | A 36% no price, L10 3/10, L3 0/3
+- Tyson Foerster (2.4, 16.9, PP2): G 28% no price, L10 2/10, L3 1/3 | P 43% no price, L10 4/10, L3 1/3 | A 19% no price, L10 3/10, L3 0/3
+- Owen Tippett (2.4, 15.1, PP2): G 26% no price, L10 4/10, L3 2/3 | P 41% no price, L10 5/10, L3 2/3 | A 22% no price, L10 1/10, L3 0/3
+- Denver Barkey (1.5, 15.3, PP1): G 14% no price, L10 1/10, L3 1/3 | P 40% no price, L10 6/10, L3 2/3 | A 31% no price, L10 6/10, L3 2/3
+- Noah Cates (1.1, 14.4, PP2): G 19% no price, L10 1/10, L3 0/3 | P 40% no price, L10 4/10, L3 2/3 | A 27% no price, L10 3/10, L3 2/3
+- Porter Martone (1.9, 14.4, no PP): G 18% no price, L10 1/10, L3 0/3 | P 39% no price, L10 3/10, L3 1/3 | A 31% no price, L10 2/10, L3 1/3
+- Jamie Drysdale (1.5, 22.8, PP1): G 10% no price, L10 0/10, L3 0/3 | P 38% no price, L10 5/10, L3 2/3 | A 30% no price, L10 5/10, L3 2/3
+- Travis Sanheim (1.1, 23.7, PP2): G 13% no price, L10 0/10, L3 0/3 | P 35% no price, L10 2/10, L3 0/3 | A 26% no price, L10 2/10, L3 0/3
+- Sean Couturier (1.4, 15.6, no PP): G 12% no price, L10 2/10, L3 1/3 | P 34% no price, L10 3/10, L3 1/3 | A 23% no price, L10 1/10, L3 0/3
+- Cole Knuble (0.8, 11.7, no PP): G 19% no price, L10 2/10, L3 0/3 | P 30% no price, L10 3/10, L3 1/3 | A 11% no price, L10 1/10, L3 1/3
+- Michael Bunting (1.9, 12.0, PP2): G 16% no price, L10 1/10, L3 0/3 | P 29% no price, L10 2/10, L3 1/3 | A 20% no price, L10 2/10, L3 1/3
+- Rasmus Ristolainen (1.6, 19.4, no PP): G 6% no price, L10 1/10, L3 0/3 | P 26% no price, L10 2/10, L3 0/3 | A 22% no price, L10 1/10, L3 0/3
+- Cam York (0.8, 19.5, no PP): G 6% no price, L10 1/10, L3 0/3 | P 25% no price, L10 1/10, L3 0/3 | A 21% no price, L10 0/10, L3 0/3
+- Nick Seeler (0.6, 16.2, no PP): G 4% no price, L10 0/10, L3 0/3 | P 17% no price, L10 1/10, L3 0/3 | A 13% no price, L10 1/10, L3 0/3
+- Simon Benoit (0.8, 13.8, no PP): G 2% no price, L10 1/10, L3 0/3 | P 14% no price, L10 5/10, L3 3/3 | A 12% no price, L10 4/10, L3 3/3
 SEA
 PIT
 MTL
@@ -98,15 +168,14 @@ VGK
 
 DATA CHECKS
 Games with no prices: CHI @ OTT, NSH @ NYR, DET @ PHI, SEA @ PIT, MTL @ BUF, ANA @ MIN, CAR @ COL, NYI @ VGK
-Teams with no lineup: CHI, OTT, NSH, NYR, DET, PHI, SEA, PIT, MTL, BUF, ANA, MIN, CAR, COL, NYI, VGK
+Teams with no lineup: NSH, NYR, SEA, PIT, MTL, BUF, ANA, MIN, CAR, COL, NYI, VGK
 Priced players missing from the projected lineups: none
 Unconfirmed goalies:
-- CHI: no goalie listed
-- OTT: no goalie listed
+- CHI: Spencer Knight (expected, not confirmed)
+- OTT: Linus Ullmark (expected, not confirmed)
 - NSH: no goalie listed
 - NYR: no goalie listed
-- DET: no goalie listed
-- PHI: no goalie listed
+- PHI: Joseph Woll (expected, not confirmed)
 - SEA: no goalie listed
 - PIT: no goalie listed
 - MTL: no goalie listed
