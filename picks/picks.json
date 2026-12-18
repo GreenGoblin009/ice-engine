@@ -2517,6 +2517,21 @@
        "result": "pending"
       }
      ]
+    },
+    {
+     "id": 155,
+     "type": "Points & Assists",
+     "book": "",
+     "status": "pending",
+     "legs": [
+      {
+       "player": "Jackson LaCombe",
+       "team": "ANA",
+       "market": "1+ pt",
+       "price": "-120",
+       "result": "pending"
+      }
+     ]
     }
    ]
   }
