@@ -2502,6 +2502,21 @@
        "result": "pending"
       }
      ]
+    },
+    {
+     "id": 154,
+     "type": "Points & Assists",
+     "book": "",
+     "status": "pending",
+     "legs": [
+      {
+       "player": "Travis Konecny",
+       "team": "PHI",
+       "market": "1+ pt",
+       "price": "-115",
+       "result": "pending"
+      }
+     ]
     }
    ]
   }
