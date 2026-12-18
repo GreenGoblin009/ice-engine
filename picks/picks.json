@@ -2532,6 +2532,21 @@
        "result": "pending"
       }
      ]
+    },
+    {
+     "id": 156,
+     "type": "Points & Assists",
+     "book": "",
+     "status": "pending",
+     "legs": [
+      {
+       "player": "Sebastian Aho",
+       "team": "CAR",
+       "market": "1+ ast",
+       "price": "+120",
+       "result": "pending"
+      }
+     ]
     }
    ]
   }
