@@ -2507,14 +2507,14 @@
           "id": 154,
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "miss",
           "legs": [
             {
               "player": "Travis Konecny",
               "team": "PHI",
               "market": "1+ pt",
               "price": "-115",
-              "result": "pending"
+              "result": "miss"
             }
           ]
         },
@@ -2522,14 +2522,14 @@
           "id": 155,
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "hit",
           "legs": [
             {
               "player": "Jackson LaCombe",
               "team": "ANA",
               "market": "1+ pt",
               "price": "-120",
-              "result": "pending"
+              "result": "hit"
             }
           ]
         },
@@ -2537,14 +2537,14 @@
           "id": 156,
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "hit",
           "legs": [
             {
               "player": "Sebastian Aho",
               "team": "CAR",
               "market": "1+ ast",
               "price": "+120",
-              "result": "pending"
+              "result": "hit"
             }
           ]
         }
