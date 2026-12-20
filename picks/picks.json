@@ -2662,6 +2662,36 @@
        "result": "pending"
       }
      ]
+    },
+    {
+     "id": 164,
+     "type": "Points & Assists",
+     "book": "",
+     "status": "pending",
+     "legs": [
+      {
+       "player": "Jared McCann",
+       "team": "SEA",
+       "market": "1+ pt",
+       "price": "-105",
+       "result": "pending"
+      }
+     ]
+    },
+    {
+     "id": 165,
+     "type": "Points & Assists",
+     "book": "",
+     "status": "pending",
+     "legs": [
+      {
+       "player": "Evan Bouchard",
+       "team": "EDM",
+       "market": "1+ ast",
+       "price": "-155",
+       "result": "pending"
+      }
+     ]
     }
    ]
   }
