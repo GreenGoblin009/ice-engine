@@ -2632,6 +2632,36 @@
        "result": "pending"
       }
      ]
+    },
+    {
+     "id": 162,
+     "type": "Points & Assists",
+     "book": "",
+     "status": "pending",
+     "legs": [
+      {
+       "player": "Adam Fox",
+       "team": "NYR",
+       "market": "1+ ast",
+       "price": "+100",
+       "result": "pending"
+      }
+     ]
+    },
+    {
+     "id": 163,
+     "type": "Points & Assists",
+     "book": "",
+     "status": "pending",
+     "legs": [
+      {
+       "player": "Kevin Fiala",
+       "team": "LAK",
+       "market": "1+ pt",
+       "price": "+112",
+       "result": "pending"
+      }
+     ]
     }
    ]
   }
