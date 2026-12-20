@@ -1,7 +1,7 @@
 ICE ENGINE SLATE REPORT  2026-12-20
-Lineups pulled: Dec 20, 3:57 PM ET
+Lineups pulled: Dec 20, 4:48 PM ET
 Prices pulled:  Dec 20, 4:08 PM ET
-Goalies pulled: Dec 20, 3:57 PM ET
+Goalies pulled: Dec 20, 4:48 PM ET
 Times are US Eastern. Read-only: built from the same models as the board.
 
 GAMES (start, projected goals, model game total; book game totals are not pulled)
@@ -23,7 +23,7 @@ GOALIES (shrunk two-season save %, raw save % and games)
 - TBL: Dennis Hildeby expected 0.903 (0.903 raw, 31 GP)  | also listed: Mads Sogaard 0.905 (0 GP)
 - DET: Daniil Tarasov expected 0.897 (0.895 raw, 49 GP)  | also listed: John Gibson 0.894 (0.892 raw, 76 GP)
 - DAL: Casey DeSmith expected 0.901 (0.899 raw, 39 GP)  | also listed: Jake Oettinger 0.902 (0.902 raw, 81 GP)
-- WPG: Nico Daws expected 0.906 (0.906 raw, 19 GP)  | also listed: Stuart Skinner 0.892 (0.890 raw, 74 GP)
+- WPG: Stuart Skinner expected 0.892 (0.890 raw, 74 GP)  | also listed: Isaac Poulter 0.905 (0 GP)
 - LAK: Carter George expected 0.905 (0 GP)  | also listed: Anton Forsberg 0.906 (0.906 raw, 50 GP)
 - BUF: Ukko-Pekka Luukkonen expected 0.902 (0.901 raw, 55 GP)  | also listed: Alex Lyon 0.905 (0.905 raw, 41 GP)
 - NSH: Justus Annunen expected 0.899 (0.897 raw, 38 GP)  | also listed: Juuse Saros 0.899 (0.898 raw, 86 GP)
@@ -43,7 +43,7 @@ INJURED / OUT (scratches in brackets)
 - TBL: Andrei Vasilevskiy (upper body); Brandon Hagel (lower body); Conor Geekie (shoulder surgery); Pontus Holmberg (undisclosed); Emil Lilleberg (lower body); Yanni Gourde (lower body) [Lucas Mercuri]
 - DET: Mason Appleton (undisclosed) [William Wallinder, Michal Postava, Nate Danielson]
 - DAL: Lian Bichsel (lower body); Matt Duchene (core); Radek Faksa (lower body); Tyler Myers (lower body); Tyler Seguin (lower body); Mikko Rantanen (hand) [Matthew Seminoff]
-- WPG: Nick Bjugstad (undisclosed); Dylan DeMelo (lower body) [Henry Thrun, Tyrel Bauer, Isak Rosén]
+- WPG: Nick Bjugstad (undisclosed); Dylan DeMelo (lower body) [Henry Thrun, Tyrel Bauer, Isak Rosén, Nico Daws]
 - LAK: Darcy Kuemper (lower body) [Cody Ceci, Corey Perry, Samuel Helenius]
 - BUF: Jason Zucker (upper body); Mattias Samuelsson (lower body); Noah Ostlund (lower body); Matt Grzelcyk (lower body) [Colten Ellis, Louis Crevier]
 - NSH: none listed [Reid Schaefer, Vitali Pinchuk, Nick Perbix]
@@ -448,7 +448,7 @@ Unconfirmed goalies:
 - TBL: Dennis Hildeby (expected, not confirmed)
 - DET: Daniil Tarasov (expected, not confirmed)
 - DAL: Casey DeSmith (expected, not confirmed)
-- WPG: Nico Daws (expected, not confirmed)
+- WPG: Stuart Skinner (expected, not confirmed)
 - LAK: Carter George (expected, not confirmed)
 - BUF: Ukko-Pekka Luukkonen (expected, not confirmed)
 - NSH: Justus Annunen (expected, not confirmed)
