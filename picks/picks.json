@@ -2637,14 +2637,14 @@
           "id": 162,
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "hit",
           "legs": [
             {
               "player": "Adam Fox",
               "team": "NYR",
               "market": "1+ ast",
               "price": "+100",
-              "result": "pending"
+              "result": "hit"
             }
           ]
         },
@@ -2652,14 +2652,14 @@
           "id": 163,
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "hit",
           "legs": [
             {
               "player": "Kevin Fiala",
               "team": "LAK",
               "market": "1+ pt",
               "price": "+112",
-              "result": "pending"
+              "result": "hit"
             }
           ]
         },
@@ -2667,14 +2667,14 @@
           "id": 164,
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "hit",
           "legs": [
             {
               "player": "Jared McCann",
               "team": "SEA",
               "market": "1+ pt",
               "price": "-105",
-              "result": "pending"
+              "result": "hit"
             }
           ]
         },
@@ -2682,14 +2682,14 @@
           "id": 165,
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "hit",
           "legs": [
             {
               "player": "Evan Bouchard",
               "team": "EDM",
               "market": "1+ ast",
               "price": "-155",
-              "result": "pending"
+              "result": "hit"
             }
           ]
         }
