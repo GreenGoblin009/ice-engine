@@ -1,6 +1,6 @@
 ICE ENGINE SLATE REPORT  2026-12-21
 Lineups pulled: Dec 21, 11:44 AM ET
-Prices pulled:  none yet
+Prices pulled:  Dec 21, 11:46 AM ET
 Goalies pulled: Dec 21, 11:44 AM ET
 Times are US Eastern. Read-only: built from the same models as the board.
 
@@ -49,51 +49,110 @@ TEAM FORM, last 10 regular-season games (per game: GF / GA | shots for / against
 - VGK: 3.4 / 3.2 | 29.0 / 25.7 | PP 33.3% (13/39) | PK 80.0%
 
 TOP 15 GOALS BY ROLE-ADJUSTED CHANCE
+1. Auston Matthews TOR 37%; best +140 FD; edge -4.4; DK +135; FD +140; L10 2/10; L3 0/3; 3.3 shots; 20.5 min; PP1
+2. Alex Tuch WSH 36%; best +175 DK; edge -0.4; DK +175; FD +170; L10 1/10; L3 0/3; 2.3 shots; 19.5 min; PP1
+3. William Nylander TOR 33%; best +240 FD; edge +3.5; DK +235; FD +240; L10 1/10; L3 0/3; 2.1 shots; 18.5 min; PP1
+4. John Tavares TOR 31%; best +310 DK; edge +7.0; DK +310; FD +310; L10 3/10; L3 1/3; 1.9 shots; 16.6 min; PP1
+5. Cole Hutson WSH 28%; best +240 FD; edge -1.6; DK +230; FD +240; L10 5/10; L3 1/3; 2.5 shots; 20.3 min; PP1
+6. Tom Wilson WSH 27%; best +380 DK; edge +6.5; DK +380; FD +350; L10 2/10; L3 0/3; 1.4 shots; 17.3 min; PP2
+7. Ryan Leonard WSH 27%; best +210 DK; edge -5.2; DK +210; FD +210; L10 3/10; L3 1/3; 2.7 shots; 14.8 min; PP1
+8. Jack Roslovic TOR 27%; best +330 FD; edge +3.7; DK +300; FD +330; L10 2/10; L3 0/3; 2.0 shots; 17.3 min; PP2
+9. Kirill Marchenko TOR 26%; best +240 FD; edge -2.9; DK +220; FD +240; L10 1/10; L3 1/3; 2.1 shots; 17.5 min; PP1
+10. Aliaksei Protas WSH 26%; best +380 DK; edge +4.7; DK +380; FD +360; L10 2/10; L3 1/3; 1.9 shots; 16.6 min; no PP
+11. Alex Ovechkin WSH 23%; best +390 DK; edge +2.8; DK +390; FD +380; L10 2/10; L3 1/3; 1.5 shots; 12.8 min; PP2
+12. Jordan Kyrou WSH 23%; best +290 FD; edge -2.8; DK +260; FD +290; L10 2/10; L3 1/3; 1.4 shots; 14.3 min; PP2
+13. Gavin McKenna TOR 22%; best +360 FD; edge +0.4; DK +340; FD +360; L10 3/10; L3 0/3; 1.1 shots; 14.6 min; PP2
+14. Pierre-Luc Dubois WSH 22%; best +330 DK; edge -1.7; DK +330; FD +290; L10 2/10; L3 0/3; 0.6 shots; 16.4 min; PP1
+15. Easton Cowan TOR 21%; best +500 DK; edge +4.1; DK +500; FD +470; L10 1/10; L3 1/3; 1.4 shots; 16.7 min; PP2
 
 TOP 15 POINTS BY ROLE-ADJUSTED CHANCE
+1. Kirill Marchenko TOR 63%; best -155 DK; edge +2.2; DK -155; FD -162; L10 3/10; L3 1/3; 2.1 shots; 17.5 min; PP1
+2. William Nylander TOR 60%; best -130 DK; edge +3.3; DK -130; FD -138; L10 3/10; L3 2/3; 2.1 shots; 18.5 min; PP1
+3. Auston Matthews TOR 60%; best -235 DK; edge -10.3; DK -235; FD -; L10 3/10; L3 0/3; 3.3 shots; 20.5 min; PP1
+4. Cole Hutson WSH 60%; best -190 DK; edge -5.8; DK -190; FD -230; L10 9/10; L3 2/3; 2.5 shots; 20.3 min; PP1
+5. Alex Tuch WSH 58%; best -155 DK; edge -2.6; DK -155; FD -186; L10 4/10; L3 0/3; 2.3 shots; 19.5 min; PP1
+6. John Tavares TOR 58%; best +115 DK; edge +11.4; DK +115; FD -; L10 5/10; L3 2/3; 1.9 shots; 16.6 min; PP1
+7. Darren Raddysh TOR 55%; best -120 DK; edge +0.5; DK -120; FD -132; L10 6/10; L3 2/3; 2.6 shots; 23.8 min; PP1
+8. Ryan Leonard WSH 53%; best -130 DK; edge -4.0; DK -130; FD -150; L10 6/10; L3 1/3; 2.7 shots; 14.8 min; PP1
+9. Dylan Strome WSH 51%; best -105 DK; edge -0.1; DK -105; FD -; L10 6/10; L3 2/3; 1.4 shots; 15.8 min; PP2
+10. Jordan Kyrou WSH 50%; best -110 DK; edge -1.9; DK -110; FD -; L10 3/10; L3 2/3; 1.4 shots; 14.3 min; PP2
+11. Aliaksei Protas WSH 50%; best +115 DK; edge +3.8; DK +115; FD -; L10 5/10; L3 1/3; 1.9 shots; 16.6 min; no PP
+12. Gavin McKenna TOR 49%; best +100 DK; edge -1.2; DK +100; FD -113; L10 7/10; L3 0/3; 1.1 shots; 14.6 min; PP2
+13. Alex Ovechkin WSH 47%; best +145 DK; edge +6.4; DK +145; FD -; L10 3/10; L3 1/3; 1.5 shots; 12.8 min; PP2
+14. Jack Roslovic TOR 46%; best +105 DK; edge -2.8; DK +105; FD -; L10 3/10; L3 1/3; 2.0 shots; 17.3 min; PP2
+15. Pierre-Luc Dubois WSH 45%; best -110 DK; edge -7.7; DK -110; FD -128; L10 4/10; L3 2/3; 0.6 shots; 16.4 min; PP1
 
 TOP 15 ASSISTS BY ROLE-ADJUSTED CHANCE
+1. Darren Raddysh TOR 46%; best +120 DK; edge +0.2; DK +120; FD +106; L10 5/10; L3 1/3; 2.6 shots; 23.8 min; PP1
+2. William Nylander TOR 44%; best +150 DK; edge +4.4; DK +150; FD +142; L10 2/10; L3 2/3; 2.1 shots; 18.5 min; PP1
+3. Kirill Marchenko TOR 43%; best +122 FD; edge -2.5; DK +120; FD +122; L10 2/10; L3 0/3; 2.1 shots; 17.5 min; PP1
+4. Auston Matthews TOR 39%; best +100 DK; edge -11.0; DK +100; FD -122; L10 1/10; L3 0/3; 3.3 shots; 20.5 min; PP1
+5. Dylan Strome WSH 38%; best +165 DK; edge +0.7; DK +165; FD -; L10 5/10; L3 1/3; 1.4 shots; 15.8 min; PP2
+6. Cole Hutson WSH 38%; best -110 DK; edge -14.2; DK -110; FD -130; L10 6/10; L3 1/3; 2.5 shots; 20.3 min; PP1
+7. John Tavares TOR 38%; best +220 DK; edge +6.8; DK +220; FD -; L10 4/10; L3 1/3; 1.9 shots; 16.6 min; PP1
+8. Ilya Protas WSH 33%; best +150 DK; edge -6.9; DK +150; FD +118; L10 5/10; L3 1/3; 1.4 shots; 13.7 min; PP1
+9. Aliaksei Protas WSH 33%; best +200 DK; edge -0.3; DK +200; FD -; L10 4/10; L3 1/3; 1.9 shots; 16.6 min; no PP
+10. Jordan Kyrou WSH 33%; best +185 DK; edge -2.2; DK +185; FD -; L10 2/10; L3 1/3; 1.4 shots; 14.3 min; PP2
+11. Ryan Leonard WSH 33%; best +170 DK; edge -4.4; DK +170; FD +148; L10 5/10; L3 0/3; 2.7 shots; 14.8 min; PP1
+12. Gavin McKenna TOR 32%; best +165 DK; edge -5.4; DK +165; FD +144; L10 4/10; L3 0/3; 1.1 shots; 14.6 min; PP2
+13. Pierre-Luc Dubois WSH 32%; best +155 DK; edge -7.5; DK +155; FD +144; L10 2/10; L3 2/3; 0.6 shots; 16.4 min; PP1
+14. Alex Ovechkin WSH 32%; best +270 DK; edge +4.6; DK +270; FD -; L10 2/10; L3 0/3; 1.5 shots; 12.8 min; PP2
+15. Alex Tuch WSH 31%; best +140 DK; edge -10.7; DK +140; FD +132; L10 3/10; L3 0/3; 2.3 shots; 19.5 min; PP1
 
 TOP 15 BY EDGE (all three markets)
-0 of 0 priced legs show a positive edge at the best book.
+1. John Tavares TOR Points 58%; best +115 DK; edge +11.4; DK +115; FD -; L10 5/10; L3 2/3; 1.9 shots; 16.6 min; PP1
+2. Teddy Blueger TOR Goals 17%; best +1000 FD; edge +8.0; DK +900; FD +1000; L10 0/10; L3 0/3; 1.3 shots; 13.3 min; no PP
+3. Easton Cowan TOR Points 44%; best +175 DK; edge +7.8; DK +175; FD -; L10 3/10; L3 1/3; 1.4 shots; 16.7 min; PP2
+4. John Tavares TOR Goals 31%; best +310 DK; edge +7.0; DK +310; FD +310; L10 3/10; L3 1/3; 1.9 shots; 16.6 min; PP1
+5. John Tavares TOR Assists 38%; best +220 DK; edge +6.8; DK +220; FD -; L10 4/10; L3 1/3; 1.9 shots; 16.6 min; PP1
+6. Tom Wilson WSH Goals 27%; best +380 DK; edge +6.5; DK +380; FD +350; L10 2/10; L3 0/3; 1.4 shots; 17.3 min; PP2
+7. Alex Ovechkin WSH Points 47%; best +145 DK; edge +6.4; DK +145; FD -; L10 3/10; L3 1/3; 1.5 shots; 12.8 min; PP2
+8. Aliaksei Protas WSH Goals 26%; best +380 DK; edge +4.7; DK +380; FD +360; L10 2/10; L3 1/3; 1.9 shots; 16.6 min; no PP
+9. Alex Ovechkin WSH Assists 32%; best +270 DK; edge +4.6; DK +270; FD -; L10 2/10; L3 0/3; 1.5 shots; 12.8 min; PP2
+10. Morgan Rielly TOR Goals 12%; best +1200 FD; edge +4.6; DK +850; FD +1200; L10 1/10; L3 0/3; 0.8 shots; 19.6 min; PP2
+11. William Nylander TOR Assists 44%; best +150 DK; edge +4.4; DK +150; FD +142; L10 2/10; L3 2/3; 2.1 shots; 18.5 min; PP1
+12. Easton Cowan TOR Goals 21%; best +500 DK; edge +4.1; DK +500; FD +470; L10 1/10; L3 1/3; 1.4 shots; 16.7 min; PP2
+13. Aliaksei Protas WSH Points 50%; best +115 DK; edge +3.8; DK +115; FD -; L10 5/10; L3 1/3; 1.9 shots; 16.6 min; no PP
+14. Jack Roslovic TOR Goals 27%; best +330 FD; edge +3.7; DK +300; FD +330; L10 2/10; L3 0/3; 2.0 shots; 17.3 min; PP2
+15. William Nylander TOR Goals 33%; best +240 FD; edge +3.5; DK +235; FD +240; L10 1/10; L3 0/3; 2.1 shots; 18.5 min; PP1
+32 of 67 priced legs show a positive edge at the best book.
 
-ALL PRICED SKATERS (shots/game last 10, minutes, PP unit | G | P | A: chance, best price, edge, last 10)  [NO PRICES PULLED: every projected skater, model chance only]
+ALL PRICED SKATERS (shots/game last 10, minutes, PP unit | G | P | A: chance, best price, edge, last 10)
 WSH
-- Cole Hutson (2.5, 20.3, PP1): G 28% no price, L10 5/10, L3 1/3 | P 60% no price, L10 9/10, L3 2/3 | A 38% no price, L10 6/10, L3 1/3
-- Alex Tuch (2.3, 19.5, PP1): G 36% no price, L10 1/10, L3 0/3 | P 58% no price, L10 4/10, L3 0/3 | A 31% no price, L10 3/10, L3 0/3
-- Ryan Leonard (2.7, 14.8, PP1): G 27% no price, L10 3/10, L3 1/3 | P 53% no price, L10 6/10, L3 1/3 | A 33% no price, L10 5/10, L3 0/3
-- Dylan Strome (1.4, 15.8, PP2): G 21% no price, L10 2/10, L3 1/3 | P 51% no price, L10 6/10, L3 2/3 | A 38% no price, L10 5/10, L3 1/3
-- Jordan Kyrou (1.4, 14.3, PP2): G 23% no price, L10 2/10, L3 1/3 | P 50% no price, L10 3/10, L3 2/3 | A 33% no price, L10 2/10, L3 1/3
-- Tom Wilson (1.4, 17.3, PP2): G 27% no price, L10 2/10, L3 0/3 | P 50% no price, L10 4/10, L3 0/3 | A 34% no price, L10 3/10, L3 0/3
-- Aliaksei Protas (1.9, 16.6, no PP): G 26% no price, L10 2/10, L3 1/3 | P 50% no price, L10 5/10, L3 1/3 | A 33% no price, L10 4/10, L3 1/3
-- Alex Ovechkin (1.5, 12.8, PP2): G 23% no price, L10 2/10, L3 1/3 | P 47% no price, L10 3/10, L3 1/3 | A 32% no price, L10 2/10, L3 0/3
-- Pierre-Luc Dubois (0.6, 16.4, PP1): G 22% no price, L10 2/10, L3 0/3 | P 45% no price, L10 4/10, L3 2/3 | A 32% no price, L10 2/10, L3 2/3
-- Ilya Protas (1.4, 13.7, PP1): G 17% no price, L10 3/10, L3 0/3 | P 45% no price, L10 7/10, L3 1/3 | A 33% no price, L10 5/10, L3 1/3
-- Anthony Beauvillier (1.2, 12.4, no PP): G 15% no price, L10 1/10, L3 0/3 | P 31% no price, L10 4/10, L3 1/3 | A 18% no price, L10 3/10, L3 1/3
-- Justin Sourdif (2.1, 14.0, PP2): G 15% no price, L10 1/10, L3 0/3 | P 29% no price, L10 3/10, L3 0/3 | A 20% no price, L10 3/10, L3 0/3
-- Ivan Miroshnichenko (1.4, 10.1, no PP): G 15% no price, L10 2/10, L3 0/3 | P 27% no price, L10 3/10, L3 0/3 | A 17% no price, L10 2/10, L3 0/3
-- Jack St. Ivany (0.5, 14.8, no PP): G 5% no price, L10 0/10, L3 0/3 | P 27% no price, L10 2/10, L3 1/3 | A 23% no price, L10 2/10, L3 1/3
-- Matt Roy (1.5, 21.9, no PP): G 6% no price, L10 1/10, L3 0/3 | P 26% no price, L10 5/10, L3 1/3 | A 21% no price, L10 4/10, L3 1/3
-- Martin Fehervary (0.8, 20.3, no PP): G 6% no price, L10 0/10, L3 0/3 | P 26% no price, L10 2/10, L3 0/3 | A 22% no price, L10 2/10, L3 0/3
-- Vincent Desharnais (0.5, 18.4, no PP): G 4% no price, L10 0/10, L3 0/3 | P 19% no price, L10 2/10, L3 0/3 | A 16% no price, L10 2/10, L3 0/3
+- Cole Hutson (2.5, 20.3, PP1): G 28% +240 FD -1.6, L10 5/10, L3 1/3 | P 60% -190 DK -5.8, L10 9/10, L3 2/3 | A 38% -110 DK -14.2, L10 6/10, L3 1/3
+- Alex Tuch (2.3, 19.5, PP1): G 36% +175 DK -0.4, L10 1/10, L3 0/3 | P 58% -155 DK -2.6, L10 4/10, L3 0/3 | A 31% +140 DK -10.7, L10 3/10, L3 0/3
+- Ryan Leonard (2.7, 14.8, PP1): G 27% +210 DK -5.2, L10 3/10, L3 1/3 | P 53% -130 DK -4.0, L10 6/10, L3 1/3 | A 33% +170 DK -4.4, L10 5/10, L3 0/3
+- Dylan Strome (1.4, 15.8, PP2): G 21% +340 DK -2.1, L10 2/10, L3 1/3 | P 51% -105 DK -0.1, L10 6/10, L3 2/3 | A 38% +165 DK +0.7, L10 5/10, L3 1/3
+- Jordan Kyrou (1.4, 14.3, PP2): G 23% +290 FD -2.8, L10 2/10, L3 1/3 | P 50% -110 DK -1.9, L10 3/10, L3 2/3 | A 33% +185 DK -2.2, L10 2/10, L3 1/3
+- Tom Wilson (1.4, 17.3, PP2): G 27% +380 DK +6.5, L10 2/10, L3 0/3 | P 50% no price, L10 4/10, L3 0/3 | A 34% no price, L10 3/10, L3 0/3
+- Aliaksei Protas (1.9, 16.6, no PP): G 26% +380 DK +4.7, L10 2/10, L3 1/3 | P 50% +115 DK +3.8, L10 5/10, L3 1/3 | A 33% +200 DK -0.3, L10 4/10, L3 1/3
+- Alex Ovechkin (1.5, 12.8, PP2): G 23% +390 DK +2.8, L10 2/10, L3 1/3 | P 47% +145 DK +6.4, L10 3/10, L3 1/3 | A 32% +270 DK +4.6, L10 2/10, L3 0/3
+- Pierre-Luc Dubois (0.6, 16.4, PP1): G 22% +330 DK -1.7, L10 2/10, L3 0/3 | P 45% -110 DK -7.7, L10 4/10, L3 2/3 | A 32% +155 DK -7.5, L10 2/10, L3 2/3
+- Ilya Protas (1.4, 13.7, PP1): G 17% +300 DK -8.0, L10 3/10, L3 0/3 | P 45% -115 DK -8.9, L10 7/10, L3 1/3 | A 33% +150 DK -6.9, L10 5/10, L3 1/3
+- Anthony Beauvillier (1.2, 12.4, no PP): G 15% +650 FD +1.9, L10 1/10, L3 0/3 | P 31% no price, L10 4/10, L3 1/3 | A 18% no price, L10 3/10, L3 1/3
+- Justin Sourdif (2.1, 14.0, PP2): G 15% +500 DK -1.6, L10 1/10, L3 0/3 | P 29% no price, L10 3/10, L3 0/3 | A 20% no price, L10 3/10, L3 0/3
+- Ivan Miroshnichenko (1.4, 10.1, no PP): G 15% +650 FD +1.4, L10 2/10, L3 0/3 | P 27% no price, L10 3/10, L3 0/3 | A 17% no price, L10 2/10, L3 0/3
+- Jack St. Ivany (0.5, 14.8, no PP): G 5% +2200 DK +1.1, L10 0/10, L3 0/3 | P 27% no price, L10 2/10, L3 1/3 | A 23% no price, L10 2/10, L3 1/3
+- Matt Roy (1.5, 21.9, no PP): G 6% +1500 DK -0.3, L10 1/10, L3 0/3 | P 26% no price, L10 5/10, L3 1/3 | A 21% no price, L10 4/10, L3 1/3
+- Martin Fehervary (0.8, 20.3, no PP): G 6% +2100 FD +1.0, L10 0/10, L3 0/3 | P 26% no price, L10 2/10, L3 0/3 | A 22% no price, L10 2/10, L3 0/3
+- Vincent Desharnais (0.5, 18.4, no PP): G 4% +1900 DK -1.5, L10 0/10, L3 0/3 | P 19% no price, L10 2/10, L3 0/3 | A 16% no price, L10 2/10, L3 0/3
 TOR
-- Kirill Marchenko (2.1, 17.5, PP1): G 26% no price, L10 1/10, L3 1/3 | P 63% no price, L10 3/10, L3 1/3 | A 43% no price, L10 2/10, L3 0/3
-- William Nylander (2.1, 18.5, PP1): G 33% no price, L10 1/10, L3 0/3 | P 60% no price, L10 3/10, L3 2/3 | A 44% no price, L10 2/10, L3 2/3
-- Auston Matthews (3.3, 20.5, PP1): G 37% no price, L10 2/10, L3 0/3 | P 60% no price, L10 3/10, L3 0/3 | A 39% no price, L10 1/10, L3 0/3
-- John Tavares (1.9, 16.6, PP1): G 31% no price, L10 3/10, L3 1/3 | P 58% no price, L10 5/10, L3 2/3 | A 38% no price, L10 4/10, L3 1/3
-- Darren Raddysh (2.6, 23.8, PP1): G 20% no price, L10 2/10, L3 1/3 | P 55% no price, L10 6/10, L3 2/3 | A 46% no price, L10 5/10, L3 1/3
-- Gavin McKenna (1.1, 14.6, PP2): G 22% no price, L10 3/10, L3 0/3 | P 49% no price, L10 7/10, L3 0/3 | A 32% no price, L10 4/10, L3 0/3
-- Jack Roslovic (2.0, 17.3, PP2): G 27% no price, L10 2/10, L3 0/3 | P 46% no price, L10 3/10, L3 1/3 | A 28% no price, L10 1/10, L3 1/3
-- Easton Cowan (1.4, 16.7, PP2): G 21% no price, L10 1/10, L3 1/3 | P 44% no price, L10 3/10, L3 1/3 | A 28% no price, L10 2/10, L3 0/3
-- Morgan Rielly (0.8, 19.6, PP2): G 12% no price, L10 1/10, L3 0/3 | P 39% no price, L10 3/10, L3 1/3 | A 29% no price, L10 2/10, L3 1/3
-- Oliver Ekman-Larsson (0.6, 19.4, no PP): G 8% no price, L10 0/10, L3 0/3 | P 30% no price, L10 1/10, L3 0/3 | A 25% no price, L10 1/10, L3 0/3
-- Nick Paul (1.6, 15.9, PP2): G 14% no price, L10 2/10, L3 0/3 | P 29% no price, L10 3/10, L3 0/3 | A 18% no price, L10 1/10, L3 0/3
-- Teddy Blueger (1.3, 13.3, no PP): G 17% no price, L10 0/10, L3 0/3 | P 27% no price, L10 0/10, L3 0/3 | A 14% no price, L10 0/10, L3 0/3
-- Jake McCabe (0.8, 21.2, no PP): G 6% no price, L10 0/10, L3 0/3 | P 26% no price, L10 1/10, L3 0/3 | A 21% no price, L10 1/10, L3 0/3
-- Troy Stecher (1.0, 19.2, no PP): G 6% no price, L10 0/10, L3 0/3 | P 24% no price, L10 2/10, L3 0/3 | A 20% no price, L10 2/10, L3 0/3
-- Dakota Joshua (0.4, 10.8, no PP): G 13% no price, L10 1/10, L3 0/3 | P 24% no price, L10 1/10, L3 0/3 | A 13% no price, L10 0/10, L3 0/3
-- Colton Sissons (0.7, 14.8, no PP): G 12% no price, L10 2/10, L3 0/3 | P 22% no price, L10 2/10, L3 0/3 | A 12% no price, L10 0/10, L3 0/3
-- Brandon Duhaime (1.1, 11.6, no PP): G 6% no price, L10 1/10, L3 0/3 | P 12% no price, L10 1/10, L3 0/3 | A 8% no price, L10 0/10, L3 0/3
+- Kirill Marchenko (2.1, 17.5, PP1): G 26% +240 FD -2.9, L10 1/10, L3 1/3 | P 63% -155 DK +2.2, L10 3/10, L3 1/3 | A 43% +122 FD -2.5, L10 2/10, L3 0/3
+- William Nylander (2.1, 18.5, PP1): G 33% +240 FD +3.5, L10 1/10, L3 0/3 | P 60% -130 DK +3.3, L10 3/10, L3 2/3 | A 44% +150 DK +4.4, L10 2/10, L3 2/3
+- Auston Matthews (3.3, 20.5, PP1): G 37% +140 FD -4.4, L10 2/10, L3 0/3 | P 60% -235 DK -10.3, L10 3/10, L3 0/3 | A 39% +100 DK -11.0, L10 1/10, L3 0/3
+- John Tavares (1.9, 16.6, PP1): G 31% +310 DK +7.0, L10 3/10, L3 1/3 | P 58% +115 DK +11.4, L10 5/10, L3 2/3 | A 38% +220 DK +6.8, L10 4/10, L3 1/3
+- Darren Raddysh (2.6, 23.8, PP1): G 20% +500 FD +3.2, L10 2/10, L3 1/3 | P 55% -120 DK +0.5, L10 6/10, L3 2/3 | A 46% +120 DK +0.2, L10 5/10, L3 1/3
+- Gavin McKenna (1.1, 14.6, PP2): G 22% +360 FD +0.4, L10 3/10, L3 0/3 | P 49% +100 DK -1.2, L10 7/10, L3 0/3 | A 32% +165 DK -5.4, L10 4/10, L3 0/3
+- Jack Roslovic (2.0, 17.3, PP2): G 27% +330 FD +3.7, L10 2/10, L3 0/3 | P 46% +105 DK -2.8, L10 3/10, L3 1/3 | A 28% +195 DK -6.2, L10 1/10, L3 1/3
+- Easton Cowan (1.4, 16.7, PP2): G 21% +500 DK +4.1, L10 1/10, L3 1/3 | P 44% +175 DK +7.8, L10 3/10, L3 1/3 | A 28% +290 DK +2.0, L10 2/10, L3 0/3
+- Morgan Rielly (0.8, 19.6, PP2): G 12% +1200 FD +4.6, L10 1/10, L3 0/3 | P 39% no price, L10 3/10, L3 1/3 | A 29% no price, L10 2/10, L3 1/3
+- Oliver Ekman-Larsson (0.6, 19.4, no PP): G 8% +1300 FD +1.0, L10 0/10, L3 0/3 | P 30% no price, L10 1/10, L3 0/3 | A 25% no price, L10 1/10, L3 0/3
+- Nick Paul (1.6, 15.9, PP2): G 14% +490 FD -3.3, L10 2/10, L3 0/3 | P 29% no price, L10 3/10, L3 0/3 | A 18% no price, L10 1/10, L3 0/3
+- Teddy Blueger (1.3, 13.3, no PP): G 17% +1000 FD +8.0, L10 0/10, L3 0/3 | P 27% no price, L10 0/10, L3 0/3 | A 14% no price, L10 0/10, L3 0/3
+- Jake McCabe (0.8, 21.2, no PP): G 6% +1800 DK +0.9, L10 0/10, L3 0/3 | P 26% no price, L10 1/10, L3 0/3 | A 21% no price, L10 1/10, L3 0/3
+- Troy Stecher (1.0, 19.2, no PP): G 6% +2100 FD +1.6, L10 0/10, L3 0/3 | P 24% no price, L10 2/10, L3 0/3 | A 20% no price, L10 2/10, L3 0/3
+- Colton Sissons (0.7, 14.8, no PP): G 12% +800 FD +1.1, L10 2/10, L3 0/3 | P 22% no price, L10 2/10, L3 0/3 | A 12% no price, L10 0/10, L3 0/3
+- Brandon Duhaime (1.1, 11.6, no PP): G 6% +1000 DK -3.0, L10 1/10, L3 0/3 | P 12% no price, L10 1/10, L3 0/3 | A 8% no price, L10 0/10, L3 0/3
 STL
 FLA
 CBJ
@@ -104,9 +163,154 @@ CAR
 VGK
 
 DATA CHECKS
-Games with no prices: WSH @ TOR, STL @ FLA, CBJ @ PHI, UTA @ VAN, CAR @ VGK
+Games with no prices: none
 Teams with no lineup: STL, FLA, CBJ, PHI, UTA, VAN, CAR, VGK
-Priced players missing from the projected lineups: none
+Priced players missing from the projected lineups:
+- Brad Marchand FLA (not on any lineup)
+- Jordan Staal CAR (not on any lineup)
+- Lars Eller FLA (not on any lineup)
+- Luke Schenn VAN (not on any lineup)
+- Dmitry Kulikov FLA (not on any lineup)
+- Brayden Mcnabb VGK (not on any lineup)
+- Anders Lee UTA (not on any lineup)
+- Nic Dowd VGK (not on any lineup)
+- Charlie Coyle CBJ (not on any lineup)
+- Cam Fowler STL (not on any lineup)
+- Taylor Hall CAR (not on any lineup)
+- Brendan Gallagher VAN (not on any lineup)
+- Mark Stone VGK (not on any lineup)
+- Nick Seeler PHI (not on any lineup)
+- Vincent Trocheck UTA (not on any lineup)
+- William Karlsson VGK (not on any lineup)
+- Sean Couturier PHI (not on any lineup)
+- Jamie Oleksiak VAN (not on any lineup)
+- Mark Jankowski CAR (not on any lineup)
+- Tomas Hertl VGK (not on any lineup)
+- Colton Parayko STL (not on any lineup)
+- Shayne Gostisbehere CAR (not on any lineup)
+- Jordan Martinook CAR (not on any lineup)
+- Damon Severson CBJ (not on any lineup)
+- Jaccob Slavin CAR (not on any lineup)
+- Liam Obrien UTA (not on any lineup)
+- Nate Schmidt UTA (not on any lineup)
+- Mackenzie Weegar UTA (not on any lineup)
+- Carter Verhaeghe FLA (not on any lineup)
+- Shea Theodore VGK (not on any lineup)
+- William Carrier CAR (not on any lineup)
+- Aleksander Barkov FLA (not on any lineup)
+- Seth Jones FLA (not on any lineup)
+- Sean Monahan CBJ (not on any lineup)
+- Rasmus Ristolainen PHI (not on any lineup)
+- Valeri Nichushkin CBJ (not on any lineup)
+- Ross Johnston STL (not on any lineup)
+- Garnet Hathaway FLA (not on any lineup)
+- Aaron Ekblad FLA (not on any lineup)
+- Sam Reinhart FLA (not on any lineup)
+- Sam Bennett FLA (not on any lineup)
+- Nikolaj Ehlers CAR (not on any lineup)
+- Travis Sanheim PHI (not on any lineup)
+- Nick Schmaltz UTA (not on any lineup)
+- Ivan Barbashev VGK (not on any lineup)
+- Christian Dvorak PHI (not on any lineup)
+- Michael Bunting PHI (not on any lineup)
+- Gustav Forsling FLA (not on any lineup)
+- Noah Hanifin VGK (not on any lineup)
+- Rasmus Andersson VGK (not on any lineup)
+- Jack Eichel VGK (not on any lineup)
+- Sebastian Aho CAR (not on any lineup)
+- Travis Konecny PHI (not on any lineup)
+- Brandon Carlo STL (not on any lineup)
+- Brock Boeser VAN (not on any lineup)
+- Parker Wotherspoon VGK (not on any lineup)
+- Zach Werenski CBJ (not on any lineup)
+- Jeremy Lauzon VGK (not on any lineup)
+- Lawson Crouse UTA (not on any lineup)
+- Mitch Marner VGK (not on any lineup)
+- Ivan Provorov CBJ (not on any lineup)
+- John Marino UTA (not on any lineup)
+- Noel Acciari PHI (not on any lineup)
+- Kevin Stenlund UTA (not on any lineup)
+- Niko Mikkola FLA (not on any lineup)
+- Jalen Chatfield CAR (not on any lineup)
+- Matthew Tkachuk FLA (not on any lineup)
+- Clayton Keller UTA (not on any lineup)
+- Andrew Peeke UTA (not on any lineup)
+- Dante Fabbro CBJ (not on any lineup)
+- Mikhail Sergachev UTA (not on any lineup)
+- Filip Hronek VAN (not on any lineup)
+- Zack Macewen TOR (listed scratched)
+- Kailer Yamamoto UTA (not on any lineup)
+- Jonas Rondbjerg VGK (not on any lineup)
+- Robert Thomas STL (not on any lineup)
+- Eetu Luostarinen FLA (not on any lineup)
+- Noah Cates PHI (not on any lineup)
+- Alexey Toropchenko STL (not on any lineup)
+- Sean Walker CAR (not on any lineup)
+- Pius Suter STL (not on any lineup)
+- Eric Robinson CAR (not on any lineup)
+- Brady Tkachuk FLA (not on any lineup)
+- Isac Lundestrom CBJ (not on any lineup)
+- Kandre Miller CAR (not on any lineup)
+- Andrei Svechnikov CAR (not on any lineup)
+- Barrett Hayton UTA (not on any lineup)
+- Jack Mcbain UTA (not on any lineup)
+- Jonatan Berggren STL (not on any lineup)
+- Linus Karlsson VAN (not on any lineup)
+- Paul Cotter VAN (not on any lineup)
+- Simon Benoit PHI (not on any lineup)
+- Jake Christiansen CBJ (not on any lineup)
+- Chase Wouters VAN (not on any lineup)
+- Trevor Zegras PHI (not on any lineup)
+- Raphael Lavoie VGK (not on any lineup)
+- Cam York PHI (not on any lineup)
+- Connor Mcmichael STL (not on any lineup)
+- Philip Broberg STL (not on any lineup)
+- Dmitri Voronkov CBJ (not on any lineup)
+- Drew Oconnor VAN (not on any lineup)
+- Dylan Holloway STL (not on any lineup)
+- Marco Rossi VAN (not on any lineup)
+- Jake Neighbours STL (not on any lineup)
+- Seth Jarvis CAR (not on any lineup)
+- Alexander Nikishin CAR (not on any lineup)
+- Justin Barron STL (not on any lineup)
+- Anton Lundell FLA (not on any lineup)
+- Jamie Drysdale PHI (not on any lineup)
+- Tyson Foerster PHI (not on any lineup)
+- Mikael Pyyhtia CBJ (not on any lineup)
+- Kent Johnson CBJ (not on any lineup)
+- Dylan Guenther UTA (not on any lineup)
+- Logan Stankoven CAR (not on any lineup)
+- Cole Sillinger CBJ (not on any lineup)
+- Matthew Knies CBJ (not on any lineup)
+- Logan Mailloux STL (not on any lineup)
+- Mason Mctavish STL (not on any lineup)
+- Jackson Blake CAR (not on any lineup)
+- Logan Cooley UTA (not on any lineup)
+- Luca Del Bel Belluz CBJ (not on any lineup)
+- Aleksanteri Kaskimaki STL (not on any lineup)
+- Kirill Kudryavtsev VAN (not on any lineup)
+- Jonathan Lekkerimaki VAN (not on any lineup)
+- Denton Mateychuk CBJ (not on any lineup)
+- Liam Ohgren VAN (not on any lineup)
+- Jimmy Snuggerud STL (not on any lineup)
+- Marc Gatcomb VGK (not on any lineup)
+- Sandis Vilmanis FLA (not on any lineup)
+- Cole Knuble PHI (not on any lineup)
+- Braeden Bowman VGK (not on any lineup)
+- Denver Barkey PHI (not on any lineup)
+- Adam Fantilli CBJ (not on any lineup)
+- Otto Stenberg STL (not on any lineup)
+- Tom Willander VAN (not on any lineup)
+- Uvis Balinskis FLA (not on any lineup)
+- Dmitri Simashev UTA (not on any lineup)
+- Matvei Michkov PHI (not on any lineup)
+- Ty Mueller VAN (not on any lineup)
+- Trevor Connelly VGK (not on any lineup)
+- Jacob Quillan VAN (not on any lineup)
+- Porter Martone PHI (not on any lineup)
+- Jack Williams CBJ (not on any lineup)
+- Yegor Borikov UTA (not on any lineup)
+- Elias Pettersson (UTA @ VAN): price not matched to a player
 Unconfirmed goalies:
 - WSH: Logan Thompson (expected, not confirmed)
 - TOR: Anthony Stolarz (expected, not confirmed)
