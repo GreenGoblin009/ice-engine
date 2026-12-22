@@ -5,17 +5,17 @@ Goalies pulled: none yet
 Times are US Eastern. Read-only: built from the same models as the board.
 
 GAMES (start, projected goals, model game total; book game totals are not pulled)
-- 7:00 PM ET  STL 2.91 @ TBL 3.35  (total 6.26)  green light: TBL
-- 7:00 PM ET  BOS 3.04 @ NYI 3.12  (total 6.17)
+- 7:00 PM ET  STL 2.91 @ TBL 3.35  (total 6.27)  green light: TBL
+- 7:00 PM ET  BOS 3.04 @ NYI 3.13  (total 6.17)
 - 7:00 PM ET  NJD 3.28 @ NYR 2.74  (total 6.02)
 - 7:00 PM ET  BUF 3.08 @ PIT 3.09  (total 6.17)
-- 7:00 PM ET  MTL 3.01 @ CBJ 2.78  (total 5.80)
+- 7:00 PM ET  MTL 3.01 @ CBJ 2.79  (total 5.80)
 - 7:00 PM ET  TOR 3.03 @ DET 2.91  (total 5.94)
 - 8:00 PM ET  WPG 2.87 @ NSH 3.08  (total 5.96)
-- 8:00 PM ET  CGY 2.61 @ DAL 3.19  (total 5.80)
+- 8:00 PM ET  CGY 2.61 @ DAL 3.19  (total 5.81)
 - 8:00 PM ET  LAK 2.75 @ MIN 3.37  (total 6.13)  green light: MIN
-- 9:30 PM ET  VGK 3.22 @ ANA 3.28  (total 6.49)
-- 9:40 PM ET  SJS 2.97 @ SEA 3.23  (total 6.20)
+- 9:30 PM ET  VGK 3.20 @ ANA 3.22  (total 6.42)
+- 9:40 PM ET  SJS 2.97 @ SEA 3.23  (total 6.21)
 
 GOALIES (shrunk two-season save %, raw save % and games)
 - STL: no goalie listed
@@ -85,8 +85,8 @@ TEAM FORM, last 10 regular-season games (per game: GF / GA | shots for / against
 - DAL: 3.9 / 3.1 | 29.3 / 23.8 | PP 32.1% (9/28) | PK 81.5%
 - LAK: 3.1 / 3.6 | 31.3 / 28.3 | PP 27.6% (8/29) | PK 84.0%
 - MIN: 3.1 / 3.2 | 31.0 / 22.0 | PP 24.0% (6/25) | PK 61.1%
-- VGK: 3.4 / 3.2 | 29.0 / 25.7 | PP 33.3% (13/39) | PK 80.0%
-- ANA: 3.4 / 3.5 | 27.2 / 24.4 | PP 25.0% (7/28) | PK 70.4%
+- VGK: 3.7 / 2.9 | 28.7 / 25.9 | PP 31.6% (12/38) | PK 75.9%
+- ANA: 3.4 / 3.5 | 27.3 / 24.4 | PP 25.0% (7/28) | PK 70.4%
 - SJS: 3.4 / 3.8 | 28.0 / 29.7 | PP 33.3% (9/27) | PK 53.3%
 - SEA: 4.1 / 4.3 | 23.3 / 34.7 | PP 25.0% (4/16) | PK 80.8%
 
@@ -122,6 +122,9 @@ VGK
 ANA
 SJS
 SEA
+
+ROLE SHIFTS (last 5 games vs earlier this season; a higher line or PP unit tonight than usual). Report only: not in the model chance yet.
+- none flagged
 
 DATA CHECKS
 Games with no prices: STL @ TBL, BOS @ NYI, NJD @ NYR, BUF @ PIT, MTL @ CBJ, TOR @ DET, WPG @ NSH, CGY @ DAL, LAK @ MIN, VGK @ ANA, SJS @ SEA
