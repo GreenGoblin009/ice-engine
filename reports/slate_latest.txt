@@ -256,56 +256,28 @@ ANA
 SJS
 SEA
 
-ROLE SHIFTS (last 5 games vs earlier this season; a higher line or PP unit tonight than usual). Report only: not in the model chance yet.
-- Connor Brown NJD: TOI 19.1 (was 16.4); shots 1.8 (was 2.0) | P 48% no price
-- Nico Hischier NJD: TOI 20.6 (was 18.2); shots 2.0 (was 2.2) | P 55% no price
-- Luke Hughes NJD: TOI 25.4 (was 24.5); shots 4.0 (was 2.3) | P 42% no price
-- Brenden Dillon NJD: TOI 16.1 (was 14.5); shots 0.8 (was 0.3) | P 16% no price
-- Gabe Perreault NYR: TOI 16.9 (was 16.7); shots 2.0 (was 1.9); PP 3.0 min (was 1.7) | P 40% no price
-- Mika Zibanejad NYR: TOI 21.6 (was 20.3); shots 3.6 (was 1.8) | P 63% no price
-- Alexis Lafreniere NYR: TOI 20.2 (was 18.5); shots 3.0 (was 2.2) | P 47% no price
-- J.T. Miller NYR: TOI 21.5 (was 19.5); shots 2.4 (was 2.0) | P 57% no price
-- Will Cuylle NYR: TOI 17.0 (was 17.0); shots 3.4 (was 2.2) | P 37% no price
-- Jaroslav Chmelar NYR: TOI 11.9 (was 9.9); shots 1.2 (was 0.8) | P 18% no price
-- Zach Benson BUF: TOI 23.0 (was 20.3); shots 2.0 (was 2.6) | P 56% no price
-- Tage Thompson BUF: TOI 22.2 (was 19.9); shots 2.4 (was 3.5) | P 67% no price
+ROLE SHIFTS (big moves only: last 5 games vs earlier this season, or moved up 2+ lines / onto a PP unit tonight; most flags first). Report only: not in the model chance yet.
 - Josh Doan BUF: TOI 20.2 (was 15.2); shots 4.2 (was 1.8) | P 44% no price
-- Peyton Krebs BUF: TOI 14.0 (was 14.7); shots 0.6 (was 0.6); tonight line 2, usually line 3 | P 37% no price
-- Konsta Helenius BUF: TOI 15.3 (was 13.1); shots 1.8 (was 1.0); tonight line 2, usually line 3 | P 35% no price
-- Tyson Kozak BUF: TOI 10.0 (was 10.8); shots 0.8 (was 0.4); tonight line 3, usually line 4 | P 16% no price
+- Zach Benson BUF: TOI 23.0 (was 20.3); shots 2.0 (was 2.6) | P 56% no price
 - Olen Zellweger BUF: TOI 20.2 (was 18.0); shots 1.4 (was 1.5); tonight PP2, usually no PP | P 26% no price
-- Rasmus Dahlin BUF: TOI 25.6 (was 25.0); shots 3.4 (was 2.4) | P 62% no price
 - Owen Power BUF: TOI 23.1 (was 24.9); shots 2.2 (was 1.2) | P 35% no price
-- Braden Schneider BUF: TOI 20.8 (was 18.5); shots 0.4 (was 1.4) | P 18% no price
-- Zach Metsa BUF: TOI 14.2 (was 12.5); shots 1.6 (was 0.6) | P 15% no price
-- Tommy Novak PIT: TOI 16.9 (was 15.9); shots 2.4 (was 1.7); tonight line 1, usually line 2; tonight PP1, usually PP2 | P 43% no price
-- Sidney Crosby PIT: TOI 19.8 (was 19.4); shots 3.0 (was 2.0) | P 62% no price
-- Bryan Rust PIT: TOI 18.5 (was 17.8); shots 2.6 (was 1.7) | P 60% no price
-- Rutger McGroarty PIT: TOI 12.9 (was 12.6); shots 1.0 (was 1.3); tonight line 2, usually line 3; tonight PP2, usually no PP | P 34% no price
-- Ben Kindel PIT: TOI 17.6 (was 17.7); shots 1.6 (was 2.3); tonight PP1, usually PP2 | P 39% no price
-- Ville Koivunen PIT: TOI 12.8 (was 13.8); shots 0.8 (was 1.0); tonight line 2, usually line 3 | P 26% no price
-- Nick Robertson PIT: TOI 13.3 (was 13.0); shots 1.0 (was 1.7); tonight line 3, usually line 4 | P 34% no price
-- Kaedan Korczak PIT: TOI 18.8 (was 18.4); shots 2.0 (was 1.1) | P 24% no price
-- Oliver Kapanen MTL: TOI 11.9 (was 11.1); shots 1.6 (was 1.1); tonight line 2, usually line 4 | P 34% no price
-- Owen Beck MTL: TOI 10.8 (was 8.9); shots 0.8 (was 1.1); tonight line 3, usually line 4 | P 25% no price
-- Arber Xhekaj MTL: TOI 15.3 (was 13.5); shots 0.6 (was 1.0) | P 10% no price
 - Matthew Knies CBJ: TOI 21.3 (was 18.7); shots 1.2 (was 1.9) | P 50% no price
-- Conor Garland CBJ: TOI 12.3 (was 13.2); shots 1.0 (was 1.2); PP 1.4 min (was 1.3); tonight line 1, usually line 2 | P 30% no price
 - Luca Del Bel Belluz CBJ: TOI 13.8 (was 12.2); shots 1.4 (was 0.6); tonight PP1, usually PP2 | P 30% no price
-- Isac Lundestrom CBJ: TOI 10.3 (was 7.8); shots 0.6 (was 0.5) | P 20% no price
-- Zach Werenski CBJ: TOI 25.9 (was 27.8); shots 4.0 (was 3.2) | P 63% no price
 - Ivan Provorov CBJ: TOI 23.5 (was 22.2); shots 2.8 (was 1.7) | P 33% no price
-- Denton Mateychuk CBJ: TOI 21.9 (was 20.1); shots 1.6 (was 1.5) | P 34% no price
-- Kirill Marchenko TOR: TOI 17.7 (was 17.5); shots 1.6 (was 2.4); tonight line 1, usually line 3 | P 62% no price
-- Gavin McKenna TOR: TOI 16.2 (was 14.2); shots 0.6 (was 1.6) | P 46% no price
-- William Nylander TOR: TOI 15.9 (was 19.3); shots 1.8 (was 2.4); tonight PP1, usually PP2 | P 61% no price
-- Brandon Duhaime TOR: TOI 10.6 (was 11.7); shots 1.8 (was 0.8) | P 11% no price
 - Michael Brandsegg-Nygard DET: TOI 14.5 (was 15.1); shots 2.4 (was 1.7); tonight line 1, usually line 3 | P 25% no price
-- Carter Mazur DET: TOI 10.1 (was 9.6); shots 1.6 (was 0.7); tonight line 3, usually line 4 | P 19% no price
 - Keegan Kolesar DET: TOI 13.5 (was 10.4); shots 1.0 (was 0.5) | P 16% no price
-- Albert Johansson DET: TOI 18.8 (was 17.0); shots 0.4 (was 1.4) | P 14% no price
 - Moritz Seider DET: TOI 24.0 (was 25.8); shots 3.6 (was 2.0) | P 49% no price
 - Justin Faulk DET: TOI 23.2 (was 21.1); shots 2.8 (was 1.5) | P 39% no price
+- Oliver Kapanen MTL: TOI 11.9 (was 11.1); shots 1.6 (was 1.1); tonight line 2, usually line 4 | P 34% no price
+- Connor Brown NJD: TOI 19.1 (was 16.4); shots 1.8 (was 2.0) | P 48% no price
+- Luke Hughes NJD: TOI 25.4 (was 24.5); shots 4.0 (was 2.3) | P 42% no price
+- Gabe Perreault NYR: TOI 16.9 (was 16.7); shots 2.0 (was 1.9); PP 3.0 min (was 1.7) | P 40% no price
+- Mika Zibanejad NYR: TOI 21.6 (was 20.3); shots 3.6 (was 1.8) | P 63% no price
+- Will Cuylle NYR: TOI 17.0 (was 17.0); shots 3.4 (was 2.2) | P 37% no price
+- Tommy Novak PIT: TOI 16.9 (was 15.9); shots 2.4 (was 1.7); tonight PP1, usually PP2 | P 43% no price
+- Rutger McGroarty PIT: TOI 12.9 (was 12.6); shots 1.0 (was 1.3); tonight PP2, usually no PP | P 34% no price
+- Ben Kindel PIT: TOI 17.6 (was 17.7); shots 1.6 (was 2.3); tonight PP1, usually PP2 | P 39% no price
+- (2 smaller shifts not shown)
 
 DATA CHECKS
 Games with no prices: STL @ TBL, BOS @ NYI, NJD @ NYR, BUF @ PIT, MTL @ CBJ, TOR @ DET, WPG @ NSH, CGY @ DAL, LAK @ MIN, VGK @ ANA, SJS @ SEA
