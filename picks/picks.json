@@ -2702,14 +2702,14 @@
           "id": 166,
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "hit",
           "legs": [
             {
               "player": "Seth Jarvis",
               "team": "CAR",
               "market": "1+ pt",
               "price": "-105",
-              "result": "pending"
+              "result": "hit"
             }
           ]
         },
