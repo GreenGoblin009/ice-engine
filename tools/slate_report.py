@@ -224,6 +224,35 @@ def role_shifts(skaters, logs, lineups_hist, cur, res, teams):
     return lines
 
 
+SURGE_MAX, SURGE_UP, SURGE_MIN = 15, 0.7, 1.6   # list size; shots/game up vs earlier; minimum recent shots/game
+
+
+def shot_surge(skaters, logs, cur, res):
+    """Skaters shooting clearly more over their last SHIFT_RECENT games than earlier this season
+    (for goal lottos): recent and earlier shots per game, each recent game, minutes trend, goal price."""
+    found = []
+    for l in skaters:
+        pid = l["player_id"]
+        lg = [x for x in logs.get(pid, []) if x["season"] == cur and x["sog"] is not None]
+        if len(lg) < 15:
+            continue
+        rec, rest = lg[:SHIFT_RECENT], lg[SHIFT_RECENT:]
+        a, b = sum(x["sog"] for x in rec) / len(rec), sum(x["sog"] for x in rest) / len(rest)
+        if a < SURGE_MIN or a - b < SURGE_UP:
+            continue
+        t_rec = [toi_min(x["toi"]) for x in rec if x["toi"]]
+        t_rest = [toi_min(x["toi"]) for x in rest if x["toi"]]
+        toi = f"; min {sum(t_rec) / len(t_rec):.1f} (was {sum(t_rest) / len(t_rest):.1f})" if t_rec and t_rest else ""
+        g_rec = sum(x["goals"] or 0 for x in rec)
+        g = res.get(pid, {}).get("Goals")
+        gtxt = (f" | G {g['adj'] * 100:.0f}%" + (f" {fmt_odds(g['price'])} {BOOK_SHORT.get(g['book'], g['book'])} edge {g['edge']:+.1f}"
+                if g["price"] is not None else " no price")) if g else ""
+        found.append((a - b, f"- {l['player_name']} {l['team']}: shots {a:.1f}/g last {len(rec)} (was {b:.1f}) "
+                      f"[{', '.join(str(x['sog']) for x in rec)}]; {g_rec} G in those games{toi}{gtxt}"))
+    found.sort(key=lambda r: -r[0])
+    return [t for _, t in found[:SURGE_MAX]]
+
+
 def hits(logs, col):
     v = [r[col] for r in logs if r[col] is not None]
     return len(v), sum(1 for x in v if x > 0.5)
@@ -511,6 +540,13 @@ def build(day):
             out(t)
     except Exception as exc:
         out(f"- role shifts unavailable: {exc}")
+
+    out(f"\nSHOT SURGE, GOAL LOTTO LOOK (shots per game last {SHIFT_RECENT} vs earlier this season, newest game first in brackets; biggest jump first)")
+    try:
+        for t in shot_surge(skaters, logs, cur, res) or ["- none"]:
+            out(t)
+    except Exception as exc:
+        out(f"- shot surge unavailable: {exc}")
 
     # ---- data checks ----
     out("\nDATA CHECKS")
