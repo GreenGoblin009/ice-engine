@@ -214,8 +214,9 @@ table.gl td{padding:5px 8px 5px 0; border-top:1px solid var(--line);}
 .leg i{flex:none; width:9px; height:9px; border-radius:50%; background:var(--amber);}
 .leg i.is-hit{background:var(--green);} .leg i.is-miss{background:var(--red);} .leg i.is-void{background:var(--muted);}
 .leg .lp{margin-left:auto; font-family:'Rajdhani',sans-serif; font-weight:700; font-size:15px;}
-/* Ladder Challenge */
-#bLadder{white-space:normal !important; line-height:1.05; font-size:13px !important;}
+/* Method tab + Lineups stat chip */
+.jchip{font-size:10.5px; margin-top:2px; font-weight:700; line-height:1.25;} .jchip small{display:block; font-weight:500; color:var(--muted); font-size:9.5px;}
+.mchips{display:flex; flex-wrap:wrap; gap:4px; margin-top:7px;} .mchips span{font-size:10.5px; padding:2px 6px; border-radius:6px; border:1px solid var(--line); color:var(--muted);} .mchips span.ok{color:var(--green); border-color:var(--green);} .mchips span.no{opacity:.7;}
 .rungs{display:flex; gap:5px; margin:10px 0 4px;}
 .rung{flex:1; text-align:center; padding:7px 0; border-radius:7px; border:1px solid var(--line); background:var(--card2); font-family:'Rajdhani',sans-serif; font-weight:700; font-size:13px; color:var(--muted);}
 .rung.is-hit{background:rgba(47,191,113,.15); color:var(--green); border-color:var(--green);}
@@ -243,7 +244,7 @@ table.gl td{padding:5px 8px 5px 0; border-top:1px solid var(--line);}
     <button id="bForm" style="display:none;">Form</button>
     <button id="bLeaders">Leaders</button>
     <button id="bPicks">Ice Cold Picks</button>
-    <button id="bLadder">Ladder Challenge</button>
+    <button id="bMethod">Method</button>
   </div>
   <div id="msg"></div>
   <div id="view"></div>
@@ -649,7 +650,7 @@ function setUpdated(){
 /* ============ VIEWS ============ */
 function setView(v){
   S.view=v;
-  ['Teams','Lineups','Hot','Form','Leaders','Picks','Ladder'].forEach(n=>$('b'+n).classList.toggle('active',(n.toLowerCase()===v)));
+  ['Teams','Lineups','Hot','Form','Leaders','Picks','Method'].forEach(n=>$('b'+n).classList.toggle('active',(n.toLowerCase()===v)));
   $('teamPickWrap').style.display = v==='lineups' ? 'block':'none';
   render();
 }
@@ -662,7 +663,7 @@ async function render(){
     else if(S.view==='hot') await renderHot();
     else if(S.view==='form') await renderForm();
     else if(S.view==='picks') await renderPicks();
-    else if(S.view==='ladder') await renderLadder();
+    else if(S.view==='method') await renderMethod();
     else await renderTop();
   }catch(e){ $('msg').innerHTML=`<div class="err">${esc(e.message)}</div>`; }
 }
@@ -711,25 +712,57 @@ function jerseyCard(l){
     ${!off&&l.pp_unit?`<div class="ppbadge">PP${l.pp_unit}</div>`:''}
   </button>`;
 }
-function renderLineups(){
+S.lu=S.lu||{stat:'Points',line:0.5,win:'Last 10'};
+const LU_STATS=['Points','Goals','Assists','Shots','Shot Attempts'];
+const LU_LINES={Points:[0.5,1.5],Goals:[0.5],Assists:[0.5,1.5],Shots:[1.5,2.5,3.5],'Shot Attempts':[3.5,4.5,5.5,6.5]};
+function luChip(l){
+  if(l.status!=='projected'||l.slot==='goalie'||!l.player_id) return '';
+  const U=S.lu, logs=S.logCache.get(l.player_id);
+  if(!logs) return '<div class="jchip muted">…</div>';
+  const rows=filterRows(logs,{window:U.win,split:'Home+Away'});
+  const h=hitStats(rows,U.stat,U.line);
+  if(!h.n) return '<div class="jchip muted">no games</div>';
+  const pct=Math.round(h.pct*100), col=pct>=60?'var(--green)':pct>=40?'var(--amber)':'var(--red)';
+  return `<div class="jchip" style="color:${col}">${h.over}/${h.n} · ${pct}%<small>avg ${h.avg.toFixed(1)} per game</small></div>`;
+}
+function jerseyCardStat(l){
+  return jerseyCard(l).replace('</button>',luChip(l)+'</button>');
+}
+async function renderLineups(){
   const teams=[...new Set(S.lineups.map(l=>l.team))].sort();
   const sel=$('teamPick');
   if(!teams.length){ sel.innerHTML=''; $('view').innerHTML=`<div class="empty">${(S.hide&&S.hide.size&&S.lineupsAll&&S.lineupsAll.length)?'Every game is hidden. Tap a game above, or Show all.':'No lineups posted for this day yet. They refresh through the day.'}</div>`; return; }
   if(!S.team||!teams.includes(S.team)) S.team=teams[0];
   sel.innerHTML=teams.map(t=>`<option ${t===S.team?'selected':''}>${t}</option>`).join('');
+  const U=S.lu;
+  if(!LU_LINES[U.stat].includes(U.line)) U.line=STATS[U.stat].line;
+  const opt=(arr,cur,f)=>arr.map(x=>`<option value="${x}" ${String(x)===String(cur)?'selected':''}>${f?f(x):x}</option>`).join('');
+  const controls=`<div class="lgrid">
+    <div><label>Stat</label><select id="luStat">${opt(LU_STATS,U.stat)}</select></div>
+    <div><label>Line (over)</label><select id="luLine">${opt(LU_LINES[U.stat],U.line)}</select></div>
+    <div style="grid-column:1/3;"><label>Timeframe</label><select id="luWin">${opt(['Last 5','Last 10','Last 20','Season'],U.win)}</select></div></div>`;
   const rows=S.lineups.filter(l=>l.team===S.team);
-  const grp=(title,list)=>list.length?`<div class="section-label">${title}</div><div class="jersey-grid">${list.map(jerseyCard).join('')}</div>`:'';
+  const grp=(title,list)=>list.length?`<div class="section-label">${title}</div><div class="jersey-grid">${list.map(jerseyCardStat).join('')}</div>`:'';
   const proj=rows.filter(l=>l.status==='projected');
   const out=rows.filter(l=>l.status!=='projected');
-  const lines=[1,2,3,4].map(n=>grp(`LINE ${n}`,proj.filter(l=>l.slot==='line'&&l.slot_number===n))).join('');
-  const pairs=[1,2,3].map(n=>grp(`PAIR ${n}`,proj.filter(l=>l.slot==='pair'&&l.slot_number===n))).join('');
-  const ppg=[1,2].map(n=>grp(`POWER PLAY ${n}`,proj.filter(l=>(l.slot==='line'||l.slot==='pair')&&l.pp_unit===n))).join('');
-  const ppNote=(proj.some(l=>l.pp_unit)?'':'<div class="muted small" style="margin:10px 0;">Power-play units aren\'t saved for this team yet. They fill in with the next lineup refresh.</div>');
-  const gl=grp('GOALIES',proj.filter(l=>l.slot==='goalie'));
-  const other=grp('SCRATCHED / INJURED',out);
-  const g=dayGames().find(x=>x.away===S.team||x.home===S.team);
-  const head=g?`<div class="muted small" style="margin-bottom:4px;">${esc(g.away)} @ ${esc(g.home)} · ${fmtTime(g.start_time_utc)}</div>`:'';
-  $('view').innerHTML=head+lines+pairs+ppg+ppNote+gl+other;
+  const draw=()=>{
+    const lines=[1,2,3,4].map(n=>grp(`LINE ${n}`,proj.filter(l=>l.slot==='line'&&l.slot_number===n))).join('');
+    const pairs=[1,2,3].map(n=>grp(`PAIR ${n}`,proj.filter(l=>l.slot==='pair'&&l.slot_number===n))).join('');
+    const ppg=[1,2].map(n=>grp(`POWER PLAY ${n}`,proj.filter(l=>(l.slot==='line'||l.slot==='pair')&&l.pp_unit===n))).join('');
+    const ppNote=(proj.some(l=>l.pp_unit)?'':'<div class="muted small" style="margin:10px 0;">Power-play units aren\'t saved for this team yet. They fill in with the next lineup refresh.</div>');
+    const gl=grp('GOALIES',proj.filter(l=>l.slot==='goalie'));
+    const other=grp('SCRATCHED / INJURED',out);
+    const g=dayGames().find(x=>x.away===S.team||x.home===S.team);
+    const head=g?`<div class="muted small" style="margin-bottom:4px;">${esc(g.away)} @ ${esc(g.home)} · ${fmtTime(g.start_time_utc)}</div>`:'';
+    const note=`<div class="muted small" style="margin:0 0 8px;">Under each name: how often he went over ${U.line} ${esc(U.stat.toLowerCase())} in his ${esc(U.win.toLowerCase())}, and his average per game.</div>`;
+    $('view').innerHTML=controls+head+note+lines+pairs+ppg+ppNote+gl+other;
+    $('luStat').onchange=e=>{U.stat=e.target.value; U.line=STATS[U.stat].line; renderLineups();};
+    $('luLine').onchange=e=>{U.line=+e.target.value; renderLineups();};
+    $('luWin').onchange=e=>{U.win=e.target.value; renderLineups();};
+  };
+  draw();
+  const need=proj.filter(l=>l.slot!=='goalie'&&l.player_id).map(l=>l.player_id).filter(id=>!S.logCache.has(id));
+  if(need.length){ await loadLogs(need); if(S.view==='lineups'&&S.team===rows[0].team) draw(); }
 }
 
 /* ---- stats from logs ---- */
@@ -1302,6 +1335,99 @@ async function renderPicks(){
 }
 
 
+/* ============ METHOD: the user's five-check pick method, tested on two seasons (reports/method_backtest.md) ============ */
+// Checks: 1 pattern ALL (last 10 at/over the bar, last 20 backing it); 2 pattern at tonight's venue (home or away, last 10 there);
+// 3 shot attempts last 10 (F 4.5+, D 4.0+); 4 line position, proxied by ice time (F 15.5+ min, D 21+ min); 5 ice time holding (last 5 >= last 20).
+// Goals count checks 3-5 only: in the backtest the two pattern checks did nothing for goals (hot goal patterns fade).
+S.method=S.method||{stat:'Points',min:4,price:'any'};
+const METHOD_BAR={Points:5,Assists:4,Goals:3};
+const METHOD_NOTE={Points:'Backtest, two seasons: all five checks hit 60.4% vs 57.1% expected (4+ of 5: 58.1% vs 55.0%). Players passing none hit 3 points under.',
+  Assists:'Backtest, two seasons: all five checks hit 46.1% vs 43.2% expected. Attempts, line and ice time alone: +4.1 points.',
+  Goals:'Backtest, two seasons: attempts, line and ice time hit 27.2% vs 25.0% expected, fair price about +270. Pattern checks are shown but not counted: they did nothing for goals.'};
+async function renderMethod(){
+  const M=S.method, gs=dayGames(), goals=M.stat==='Goals', top=goals?3:5;
+  if(M.min>top) M.min=top;
+  const minOpts=goals?[[3,'All three'],[2,'2 or more'],[0,'Any']]:[[5,'All five'],[4,'4 or more'],[3,'3 or more'],[0,'Any']];
+  const controls=`<div class="lgrid">
+    <div><label>Stat</label><select id="mStat">${['Points','Assists','Goals'].map(x=>`<option ${x===M.stat?'selected':''}>${x}</option>`).join('')}</select></div>
+    <div><label>Checks passed</label><select id="mMin">${minOpts.map(([v,t])=>`<option value="${v}" ${v===M.min?'selected':''}>${t}</option>`).join('')}</select></div>
+    <div style="grid-column:1/3;"><label>Price</label><select id="mPrice">${[['any','Any price'],['safe','−130 or better'],['plus','+100 or longer'],['plus260','+260 or longer']].map(([v,t])=>`<option value="${v}" ${v===M.price?'selected':''}>${t}</option>`).join('')}</select></div></div>`;
+  const wire=()=>{ $('mStat').onchange=e=>{M.stat=e.target.value;renderMethod();}; $('mMin').onchange=e=>{M.min=+e.target.value;renderMethod();}; $('mPrice').onchange=e=>{M.price=e.target.value;renderMethod();}; };
+  if(!gs.length){ $('view').innerHTML=controls+`<div class="empty">${dayGamesAll().length?'Every game is hidden. Tap a game above, or Show all.':'No games on this day.'}</div>`; wire(); return; }
+  const {sk,prevTeams}=await formSkaters(gs);
+  if(S.view!=='method') return;
+  if(!sk.length){ $('view').innerHTML=controls+'<div class="empty">The Method list fills in once lineups are posted.</div>'; wire(); return; }
+  const need=sk.map(x=>x.player_id).filter(id=>!S.logCache.has(id));
+  if(need.length){ $('view').innerHTML=controls+`<div class="empty">Loading real game logs for ${need.length} players (first time only)…</div>`; wire(); await loadLogs(need); if(S.view!=='method') return; }
+  const mk={Goals:'player_goal_scorer_anytime',Points:'player_points',Assists:'player_assists'}[M.stat];
+  const best=new Map(); (S.odds||[]).forEach(o=>{ if(o.market===mk&&+o.line===0.5&&o.player_id){ const b=best.get(o.player_id); if(!b||o.price>b.price) best.set(o.player_id,{price:o.price,book:o.book}); } });
+  const bookShort=b=>({DraftKings:'DK',FanDuel:'FD',BetMGM:'MGM','BetOnline.ag':'BetOnline',Bovada:'Bovada'}[b]||b);
+  const bar=METHOD_BAR[M.stat], avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null;
+  // model chance: same role-pool shrink as the Form tab (his season-long rate mixed with the rate of players in his ice-time role)
+  const pool={}, tot={o:0,n:0}, info=new Map();
+  sk.forEach(l=>{ const logs=S.logCache.get(l.player_id)||[]; const h=hitStats(logs,M.stat,0.5); const pos=(S.players.get(l.player_id)||{}).pos||'F'; const bk=roleBucket(pos,avgToiMin(logs)); info.set(l.player_id,{h,bk}); tot.o+=h.over; tot.n+=h.n; if(bk){ const q=pool[bk]||(pool[bk]={o:0,n:0,c:0}); q.o+=h.over; q.n+=h.n; q.c++; } });
+  const allRate=tot.n?tot.o/tot.n:0.3, poolRate=bk=>(bk&&pool[bk]&&pool[bk].c>=8)?pool[bk].o/pool[bk].n:allRate;
+  let rows=sk.map(l=>{
+    const logs=S.logCache.get(l.player_id)||[];
+    const gm=dayGames().find(g=>g.away===l.team||g.home===l.team); if(!gm) return null;
+    const home=gm.home===l.team, opp=home?gm.away:gm.home;
+    const pos=(S.players.get(l.player_id)||{}).pos||'F', isD=pos==='D';
+    const gFull=logs.filter(x=>statVal(x,M.stat)!=null);
+    if(gFull.length<20) return null;
+    const seq=gFull.slice(0,20).map(x=>statVal(x,M.stat)>0.5?1:0);   // newest first
+    const l10=seq.slice(0,10).reduce((a,b)=>a+b,0), l20=seq.reduce((a,b)=>a+b,0);
+    const vAll=gFull.filter(x=>x.home_road===(home?'H':'R')), vseq=vAll.slice(0,10).map(x=>statVal(x,M.stat)>0.5?1:0), vh=vseq.reduce((a,b)=>a+b,0);
+    const at=logs.slice(0,10).filter(x=>x.shot_attempts!=null), atpg=avg(at.map(x=>x.shot_attempts));
+    const toi=logs.filter(x=>x.toi).map(x=>toiMinutes(x.toi));
+    const t10=avg(toi.slice(0,10)), t5=avg(toi.slice(0,5)), t20=avg(toi.slice(0,20));
+    const c=[ l10>=bar&&l20>=2*bar-1, vseq.length>=6&&vh/vseq.length>=bar/10, at.length>=8&&atpg>=(isD?4.0:4.5), t10!=null&&t10>=(isD?21:15.5), t5!=null&&t20!=null&&t5>=t20 ];
+    const n=goals?(c[2]+c[3]+c[4]):c.filter(Boolean).length;
+    let now=0; for(const v of seq){ if(v) break; now++; }
+    let hitRun=0; for(const v of seq){ if(!v) break; hitRun++; }
+    let longest=0, run=0; seq.forEach(v=>{ run=v?0:run+1; longest=Math.max(longest,run); });
+    const pa=patPeriod(seq), pv=vseq.length>=12?patPeriod(vseq):null;
+    const pc=best.get(l.player_id);
+    const inf=info.get(l.player_id), mc=modelChance(l.player_id,M.stat,0.5,opp)??(inf&&inf.h.n?(inf.h.over+SHRINK_K*poolRate(inf.bk))/(inf.h.n+SHRINK_K):null);
+    const og=S.lineups.find(x=>x.team===opp&&x.slot==='goalie'&&x.slot_number===1), osv=og&&og.player_id?S.goalieSV.get(og.player_id):null;
+    return {l,gm,home,opp,isD,seq,l10,l20,vseq,vh,atpg,at:at.length,t10,t5,t20,c,n,now,hitRun,longest,pa,pv,pc,mc,og,osv};
+  }).filter(Boolean);
+  rows=rows.filter(r=>r.n>=M.min);
+  if(M.price==='safe') rows=rows.filter(r=>r.pc&&r.pc.price>=-130);
+  else if(M.price==='plus') rows=rows.filter(r=>r.pc&&r.pc.price>=100);
+  else if(M.price==='plus260') rows=rows.filter(r=>r.pc&&r.pc.price>=260);
+  rows.sort((a,b)=>(b.n-a.n)||((b.mc||0)-(a.mc||0)));
+  const total=rows.length; rows=rows.slice(0,150);
+  const chip=(ok,txt,counted=true)=>`<span class="${ok?'ok':'no'}"${counted?'':' style="opacity:.45"'}>${ok?'✓':'✗'} ${txt}</span>`;
+  const list=rows.length?rows.map(r=>{
+    const chips=[
+      chip(r.c[0],`Pattern ${r.l10}/10 · ${r.l20}/20`,!goals),
+      chip(r.c[1],`${r.home?'Home':'Away'} ${r.vh}/${r.vseq.length}`,!goals),
+      chip(r.c[2],`Attempts ${r.atpg!=null?r.atpg.toFixed(1):'-'}`),
+      chip(r.c[3],`${r.l.slot==='pair'?'Pair':'Line'} ${r.l.slot_number||'-'} · ${r.t10!=null?r.t10.toFixed(1):'-'} min`),
+      chip(r.c[4],`TOI ${r.t5!=null?r.t5.toFixed(1):'-'} vs ${r.t20!=null?r.t20.toFixed(1):'-'}`)].join('');
+    const t=[];
+    if(r.hitRun>=3) t.push(`<b class="a">${r.hitRun} HITS IN A ROW</b>`); else if(r.now>=3) t.push(`<b class="a">${r.now} MISSES IN A ROW</b>`);
+    t.push(`longest miss run ${r.longest} in last 20`);
+    if(r.pa) t.push(`<b class="bl">${r.pa.p}-GAME CYCLE ${Math.round(r.pa.fit*100)}%${r.pa.next?' says HIT':' says MISS'}</b>`);
+    if(r.pv) t.push(`<b class="${r.pv.next?'g':'a'}">${r.home?'HOME':'AWAY'} CYCLE ${r.pv.next?'AGREES':'DISAGREES'}</b>`);
+    if(r.l.pp_unit) t.push(`<b class="${r.l.pp_unit===1?'bl':''}">PP${r.l.pp_unit}</b>`);
+    if(r.og) t.push(`vs ${esc(r.og.player_name)}${r.osv!=null?' '+r.osv.toFixed(3).replace(/^0/,''):''}`);
+    const pc=r.pc, be=pc?impliedProb(pc.price):null;
+    const col=r.n===top?'var(--green)':r.n>=top-1?'var(--amber)':'var(--red)';
+    const bars=r.seq.slice().reverse().map(v=>`<i class="${v?'y':''}"></i>`).join('');
+    return `<div class="prow" data-pid="${r.l.player_id}" data-stat="${M.stat}" data-line="0.5" data-split="Home+Away" data-win="Season"${pc?` data-odds="${pc.price}"`:''}>
+      <div><div class="pname">${esc(r.l.player_name)}</div>
+        <div class="pmeta"><b style="color:var(--text)">${esc(matchup(r.gm))}</b> · ${pc?`<b style="color:var(--text)">${fmtOdds(pc.price)}</b> ${esc(bookShort(pc.book))} · break-even ${Math.round(be*100)}%`:'no line yet'}</div>
+        <div class="fbar">${bars}</div>
+        <div class="mchips">${chips}</div>
+        <div class="fline">${t.join(' · ')}</div></div>
+      <div style="text-align:right;min-width:74px;"><div class="pbig" style="color:${col}">${r.n}/${top}</div><div class="psub">CHECKS</div>${r.mc!=null?`<div class="muted small" style="margin-top:4px;">model ${Math.round(r.mc*100)}%</div>`:''}</div></div>`;
+  }).join(''):'<div class="empty">No players pass that many checks yet. Lower the number of checks or widen the price.</div>';
+  const banner=prevTeams.length?`<div class="muted small" style="margin:0 0 10px;">Lineups not posted yet for ${esc(prevTeams.join(', '))}. Showing each of those teams' most recent lineup, so a scratch or line change is possible.</div>`:'';
+  const note=`<details class="more" style="margin:0 0 10px;"><summary>${esc(METHOD_NOTE[M.stat])} Tap for details.</summary><div class="muted small" style="margin-top:6px;">Five checks per player: (1) Pattern: last 10 at or over the bar (${bar} of 10 for ${M.stat.toLowerCase()}) with the last 20 backing it; (2) the same bar in his last 10 games at tonight's venue, home or away; (3) shot attempts per game over the last 10 (forwards 4.5+, defensemen 4.0+); (4) line position, measured by ice time over the last 10 (forwards 15.5+ min, defensemen 21+ min); (5) ice time holding: last 5 games not below his last 20. Line position is an ice-time stand-in for the backtest; the actual line and power-play unit are shown on each card. These are hit rates, not profit: the backtest had no prices. Cycles are shown for reading patterns and are not counted. Showing ${rows.length} of ${total}.</div></details>`;
+  $('view').innerHTML=controls+banner+note+list; wire();
+}
+
 /* ============ LADDER CHALLENGE: separate 7-day rollover, from picks/ladder.json ============ */
 // Own file, own tracker: not part of the Ice Engine record or bankroll. Start small,
 // roll the whole payout into the next day's pick, 7 days. A miss ends the attempt and
@@ -1539,10 +1665,11 @@ if(FORM_PUBLIC||location.hash==='#form') $('bForm').style.display='';
 $('bForm').onclick=()=>setView('form');
 if(location.hash==='#form') setView('form');   // direct link to the Form tab
 $('bPicks').onclick=()=>setView('picks');
-$('bLadder').onclick=()=>setView('ladder');
+$('bMethod').onclick=()=>setView('method');
 if(location.hash==='#picks') setView('picks');   // direct link to the picks tab
 if(location.hash==='#ladder'){ if(!WIP_LADDER) setView('ladder'); else history.replaceState(null,'',location.pathname+location.search); } // old #ladder bookmarks open the home page while the ladder is hidden
 $('teamPick').onchange=e=>{ S.team=e.target.value; renderLineups(); };
+if(location.hash==='#method') setView('method');
 setInterval(()=>{ if(S.autoDay && etToday()!==S.autoDay) init(false); },300000);
 $('reload').onclick=()=>init(true);
 
