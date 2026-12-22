@@ -158,7 +158,8 @@ def role_bucket(pos, toi):
 
 # ROLE SHIFTS: a player whose recent ice time, shots or line is well above his usual.
 # Report only; the model chance above still uses his longer-run minutes.
-SHIFT_TOI, SHIFT_SOG, SHIFT_PP = 1.5, 0.8, 30   # minutes, shots per game, PP seconds per game
+SHIFT_TOI, SHIFT_SOG, SHIFT_PP = 2.5, 1.0, 45   # minutes, shots per game, PP seconds per game
+SHIFT_MAX = 20                                    # most players listed
 SHIFT_RECENT = 5                                  # games counted as "recent"
 SHIFT_HIST_DAYS = 21                              # days of saved lineups that define his "usual" line
 
@@ -178,45 +179,49 @@ def role_shifts(skaters, logs, lineups_hist, cur, res, teams):
         if len(lg) < 15:
             continue
         rec, rest = lg[:SHIFT_RECENT], lg[SHIFT_RECENT:]
-        notes, flagged = [], False
+        notes, score = [], 0
         t_rec = [toi_min(x["toi"]) for x in rec if x["toi"]]
         t_rest = [toi_min(x["toi"]) for x in rest if x["toi"]]
         if len(t_rec) >= 4 and t_rest:
             a, b = sum(t_rec) / len(t_rec), sum(t_rest) / len(t_rest)
             if a - b >= SHIFT_TOI:
-                flagged = True
+                score += 1
             notes.append(f"TOI {a:.1f} (was {b:.1f})")
         s_rec = [x["sog"] for x in rec if x["sog"] is not None]
         s_rest = [x["sog"] for x in rest if x["sog"] is not None]
         if len(s_rec) >= 4 and s_rest:
             a, b = sum(s_rec) / len(s_rec), sum(s_rest) / len(s_rest)
-            if a - b >= SHIFT_SOG:
-                flagged = True
+            if a - b >= SHIFT_SOG and a >= 2.0:
+                score += 1
             notes.append(f"shots {a:.1f} (was {b:.1f})")
         p_rec = [x["pp_toi"] for x in rec if x.get("pp_toi") is not None]
         p_rest = [x["pp_toi"] for x in rest if x.get("pp_toi") is not None]
         if len(p_rec) >= 4 and p_rest:
             a, b = sum(p_rec) / len(p_rec), sum(p_rest) / len(p_rest)
             if a - b >= SHIFT_PP:
-                flagged = True
+                score += 1
             notes.append(f"PP {a / 60:.1f} min (was {b / 60:.1f})")
         hist = lineups_hist.get(pid, [])
         if len(hist) >= 5:
             usual_line = mode(h["slot_number"] for h in hist if h["slot"] == "line" and h["slot_number"])
             usual_pp = mode(h["pp_unit"] or 9 for h in hist)
-            if l["slot"] == "line" and usual_line and l["slot_number"] < usual_line:
-                flagged = True
+            if l["slot"] == "line" and usual_line and usual_line - l["slot_number"] >= 2:
+                score += 1
                 notes.append(f"tonight line {l['slot_number']}, usually line {usual_line}")
             tonight_pp = l["pp_unit"] or 9
-            if usual_pp is not None and tonight_pp < usual_pp:
-                flagged = True
+            if usual_pp is not None and tonight_pp < usual_pp and (tonight_pp == 1 or usual_pp == 9):
+                score += 1
                 notes.append(f"tonight PP{tonight_pp}, usually {'PP' + str(usual_pp) if usual_pp != 9 else 'no PP'}")
-        if flagged:
+        if score:
             e = res.get(pid, {})
             x = e.get("Points")
             chance = f" | P {x['adj'] * 100:.0f}%" + (f" {fmt_odds(x['price'])} edge {x['edge']:+.1f}" if x["price"] is not None else " no price") if x else ""
-            found.append((teams.index(l["team"]) if l["team"] in teams else 99, f"- {l['player_name']} {l['team']}: " + "; ".join(notes) + chance))
-    return [t for _, t in sorted(found, key=lambda r: r[0])]
+            found.append((-score, f"- {l['player_name']} {l['team']}: " + "; ".join(notes) + chance))
+    found.sort(key=lambda r: r[0])
+    lines = [t for _, t in found[:SHIFT_MAX]]
+    if len(found) > SHIFT_MAX:
+        lines.append(f"- ({len(found) - SHIFT_MAX} smaller shifts not shown)")
+    return lines
 
 
 def hits(logs, col):
@@ -490,7 +495,7 @@ def build(day):
                 f"G {leg(p.get('Goals'))} | P {leg(p.get('Points'))} | A {leg(p.get('Assists'))}")
 
     # ---- role shifts (report only; a failure here must never break the report) ----
-    out(f"\nROLE SHIFTS (last {SHIFT_RECENT} games vs earlier this season; a higher line or PP unit tonight than usual). Report only: not in the model chance yet.")
+    out(f"\nROLE SHIFTS (big moves only: last {SHIFT_RECENT} games vs earlier this season, or moved up 2+ lines / onto a PP unit tonight; most flags first). Report only: not in the model chance yet.")
     try:
         start = (day - timedelta(days=SHIFT_HIST_DAYS)).isoformat()
         ids = sorted({l["player_id"] for l in skaters})
