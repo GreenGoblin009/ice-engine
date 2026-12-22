@@ -279,6 +279,23 @@ ROLE SHIFTS (big moves only: last 5 games vs earlier this season, or moved up 2+
 - Ben Kindel PIT: TOI 17.6 (was 17.7); shots 1.6 (was 2.3); tonight PP1, usually PP2 | P 39% no price
 - (2 smaller shifts not shown)
 
+SHOT SURGE, GOAL LOTTO LOOK (shots per game last 5 vs earlier this season, newest game first in brackets; biggest jump first)
+- Josh Doan BUF: shots 4.2/g last 5 (was 1.8) [5, 6, 6, 2, 2]; 2 G in those games; min 20.2 (was 15.2) | G 22% no price
+- Mika Zibanejad NYR: shots 3.6/g last 5 (was 1.8) [4, 2, 4, 5, 3]; 2 G in those games; min 21.6 (was 20.3) | G 31% no price
+- Luke Hughes NJD: shots 4.0/g last 5 (was 2.3) [4, 7, 2, 3, 4]; 2 G in those games; min 25.4 (was 24.5) | G 16% no price
+- Moritz Seider DET: shots 3.6/g last 5 (was 2.0) [2, 6, 3, 1, 6]; 0 G in those games; min 24.0 (was 25.8) | G 10% no price
+- Justin Faulk DET: shots 2.8/g last 5 (was 1.5) [4, 3, 0, 4, 3]; 2 G in those games; min 23.2 (was 21.1) | G 17% no price
+- Will Cuylle NYR: shots 3.4/g last 5 (was 2.2) [2, 5, 2, 3, 5]; 1 G in those games; min 17.0 (was 17.0) | G 20% no price
+- Ivan Provorov CBJ: shots 2.8/g last 5 (was 1.7) [4, 3, 3, 0, 4]; 0 G in those games; min 23.5 (was 22.2) | G 11% no price
+- Owen Power BUF: shots 2.2/g last 5 (was 1.2) [4, 2, 1, 1, 3]; 1 G in those games; min 23.1 (was 24.9) | G 11% no price
+- Zach Metsa BUF: shots 1.6/g last 5 (was 0.6) [2, 2, 0, 2, 2]; 1 G in those games; min 14.2 (was 12.5) | G 5% no price
+- Rasmus Dahlin BUF: shots 3.4/g last 5 (was 2.4) [4, 4, 1, 3, 5]; 2 G in those games; min 25.6 (was 25.0) | G 22% no price
+- Sidney Crosby PIT: shots 3.0/g last 5 (was 2.0) [5, 3, 2, 4, 1]; 2 G in those games; min 19.8 (was 19.4) | G 31% no price
+- Brandon Duhaime TOR: shots 1.8/g last 5 (was 0.8) [3, 2, 1, 1, 2]; 0 G in those games; min 10.6 (was 11.7) | G 5% no price
+- Bryan Rust PIT: shots 2.6/g last 5 (was 1.7) [6, 2, 3, 1, 1]; 1 G in those games; min 18.5 (was 17.8) | G 33% no price
+- Kaedan Korczak PIT: shots 2.0/g last 5 (was 1.1) [4, 1, 1, 1, 3]; 0 G in those games; min 18.8 (was 18.4) | G 3% no price
+- Carter Mazur DET: shots 1.6/g last 5 (was 0.7) [0, 2, 1, 2, 3]; 1 G in those games; min 10.1 (was 9.6) | G 7% no price
+
 DATA CHECKS
 Games with no prices: STL @ TBL, BOS @ NYI, NJD @ NYR, BUF @ PIT, MTL @ CBJ, TOR @ DET, WPG @ NSH, CGY @ DAL, LAK @ MIN, VGK @ ANA, SJS @ SEA
 Teams with no lineup: STL, TBL, BOS, NYI, WPG, NSH, CGY, DAL, LAK, MIN, VGK, ANA, SJS, SEA
