@@ -33,7 +33,7 @@ import math
 import os
 import sys
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 import ice_engine_daily_pull as engine  # noqa: E402
@@ -55,7 +55,7 @@ BOOK_SHORT = {"DraftKings": "DK", "FanDuel": "FD", "BetMGM": "MGM", "BetOnline.a
               "BetRivers": "BR", "Bovada": "BOV"}
 TOP_N = 15
 LOG_COLS = ("player_id,game_id,season,game_date,team,opponent,goals,assists,points,sog,"
-            "shots_against,goals_against,toi")
+            "shots_against,goals_against,toi,pp_toi")
 
 
 def select(query):
@@ -154,6 +154,69 @@ def role_bucket(pos, toi):
     if pos == "D":
         return "D1" if toi < 18.5 else ("D2" if toi < 21.5 else "D3")
     return "F1" if toi < 12.5 else ("F2" if toi < 15.5 else ("F3" if toi < 18 else "F4"))
+
+
+# ROLE SHIFTS: a player whose recent ice time, shots or line is well above his usual.
+# Report only; the model chance above still uses his longer-run minutes.
+SHIFT_TOI, SHIFT_SOG, SHIFT_PP = 1.5, 0.8, 30   # minutes, shots per game, PP seconds per game
+SHIFT_RECENT = 5                                  # games counted as "recent"
+SHIFT_HIST_DAYS = 21                              # days of saved lineups that define his "usual" line
+
+
+def mode(vals):
+    vals = list(vals)
+    return max(set(vals), key=vals.count) if vals else None
+
+
+def role_shifts(skaters, logs, lineups_hist, cur, res, teams):
+    """One line per projected skater whose last SHIFT_RECENT games beat his season by a clear margin
+    in ice time, shots or power-play time, or who is placed higher tonight than he usually is."""
+    found = []
+    for l in skaters:
+        pid = l["player_id"]
+        lg = [x for x in logs.get(pid, []) if x["season"] == cur]
+        if len(lg) < 15:
+            continue
+        rec, rest = lg[:SHIFT_RECENT], lg[SHIFT_RECENT:]
+        notes, flagged = [], False
+        t_rec = [toi_min(x["toi"]) for x in rec if x["toi"]]
+        t_rest = [toi_min(x["toi"]) for x in rest if x["toi"]]
+        if len(t_rec) >= 4 and t_rest:
+            a, b = sum(t_rec) / len(t_rec), sum(t_rest) / len(t_rest)
+            if a - b >= SHIFT_TOI:
+                flagged = True
+            notes.append(f"TOI {a:.1f} (was {b:.1f})")
+        s_rec = [x["sog"] for x in rec if x["sog"] is not None]
+        s_rest = [x["sog"] for x in rest if x["sog"] is not None]
+        if len(s_rec) >= 4 and s_rest:
+            a, b = sum(s_rec) / len(s_rec), sum(s_rest) / len(s_rest)
+            if a - b >= SHIFT_SOG:
+                flagged = True
+            notes.append(f"shots {a:.1f} (was {b:.1f})")
+        p_rec = [x["pp_toi"] for x in rec if x.get("pp_toi") is not None]
+        p_rest = [x["pp_toi"] for x in rest if x.get("pp_toi") is not None]
+        if len(p_rec) >= 4 and p_rest:
+            a, b = sum(p_rec) / len(p_rec), sum(p_rest) / len(p_rest)
+            if a - b >= SHIFT_PP:
+                flagged = True
+            notes.append(f"PP {a / 60:.1f} min (was {b / 60:.1f})")
+        hist = lineups_hist.get(pid, [])
+        if len(hist) >= 5:
+            usual_line = mode(h["slot_number"] for h in hist if h["slot"] == "line" and h["slot_number"])
+            usual_pp = mode(h["pp_unit"] or 9 for h in hist)
+            if l["slot"] == "line" and usual_line and l["slot_number"] < usual_line:
+                flagged = True
+                notes.append(f"tonight line {l['slot_number']}, usually line {usual_line}")
+            tonight_pp = l["pp_unit"] or 9
+            if usual_pp is not None and tonight_pp < usual_pp:
+                flagged = True
+                notes.append(f"tonight PP{tonight_pp}, usually {'PP' + str(usual_pp) if usual_pp != 9 else 'no PP'}")
+        if flagged:
+            e = res.get(pid, {})
+            x = e.get("Points")
+            chance = f" | P {x['adj'] * 100:.0f}%" + (f" {fmt_odds(x['price'])} edge {x['edge']:+.1f}" if x["price"] is not None else " no price") if x else ""
+            found.append((teams.index(l["team"]) if l["team"] in teams else 99, f"- {l['player_name']} {l['team']}: " + "; ".join(notes) + chance))
+    return [t for _, t in sorted(found, key=lambda r: r[0])]
 
 
 def hits(logs, col):
@@ -425,6 +488,24 @@ def build(day):
         for p in sorted([p for p in priced if p["team"] == tm], key=lambda p: -(p.get("Points") or {"adj": 0})["adj"]):
             out(f"- {p['name']}{q(p)} ({num(p['shpg'])}, {num(p['toi'])}, {ppu(p)}): "
                 f"G {leg(p.get('Goals'))} | P {leg(p.get('Points'))} | A {leg(p.get('Assists'))}")
+
+    # ---- role shifts (report only; a failure here must never break the report) ----
+    out(f"\nROLE SHIFTS (last {SHIFT_RECENT} games vs earlier this season; a higher line or PP unit tonight than usual). Report only: not in the model chance yet.")
+    try:
+        start = (day - timedelta(days=SHIFT_HIST_DAYS)).isoformat()
+        ids = sorted({l["player_id"] for l in skaters})
+        fetch_h = lambda c: select(f"daily_lineups?lineup_date=gte.{start}&lineup_date=lt.{day_s}&status=eq.projected"
+                                   f"&player_id=in.({','.join(map(str, c))})&select=player_id,lineup_date,slot,slot_number,pp_unit&order=lineup_date.desc,team.asc,list_order.asc")
+        hist = {}
+        with ThreadPoolExecutor(4) as ex:
+            for rows in ex.map(fetch_h, [ids[i:i + 12] for i in range(0, len(ids), 12)]):
+                for r in rows:
+                    hist.setdefault(r["player_id"], []).append(r)
+        shifts = role_shifts(skaters, logs, hist, cur, res, teams)
+        for t in shifts or ["- none flagged"]:
+            out(t)
+    except Exception as exc:
+        out(f"- role shifts unavailable: {exc}")
 
     # ---- data checks ----
     out("\nDATA CHECKS")
