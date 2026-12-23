@@ -2752,14 +2752,14 @@
           "id": 169,
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "hit",
           "legs": [
             {
               "player": "Artemi Panarin",
               "team": "LAK",
               "market": "1+ ast",
               "price": "+124",
-              "result": "pending"
+              "result": "hit"
             }
           ]
         },
