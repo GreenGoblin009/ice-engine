@@ -1,6 +1,6 @@
 # Projection scoreboard
 
-Updated 2026-12-23 12:30 ET. Uses the last slate report committed before first puck each day.
+Updated 2026-12-24 12:25 ET. Uses the last slate report committed before first puck each day.
 Brier and log-loss: lower is better. 'Naive' guesses the same average for everyone; the model should beat it.
 
 ## Skater chances, 1+ goal / point / assist
@@ -8,8 +8,8 @@ Brier and log-loss: lower is better. 'Naive' guesses the same average for everyo
 | Market | N | Avg predicted | Actual rate | Brier | Naive Brier | Log-loss | Naive log-loss |
 |---|---|---|---|---|---|---|---|
 | Goal | 11098 | 16.0% | 15.9% | 0.1255 | 0.1337 | 0.4085 | 0.4381 |
-| Point | 11098 | 36.4% | 36.4% | 0.2090 | 0.2315 | 0.6066 | 0.6556 |
-| Assist | 11098 | 25.3% | 25.4% | 0.1771 | 0.1894 | 0.5358 | 0.5666 |
+| Point | 11098 | 36.4% | 36.4% | 0.2090 | 0.2315 | 0.6065 | 0.6557 |
+| Assist | 11098 | 25.3% | 25.4% | 0.1771 | 0.1895 | 0.5358 | 0.5667 |
 
 ### Calibration, Goal
 
@@ -30,7 +30,7 @@ Brier and log-loss: lower is better. 'Naive' guesses the same average for everyo
 | 25-35% | 2590 | 29.4% | 27.9% |
 | 35-45% | 2206 | 39.3% | 39.4% |
 | 45-55% | 1497 | 49.1% | 49.3% |
-| 55-65% | 1249 | 59.3% | 57.9% |
+| 55-65% | 1249 | 59.3% | 58.0% |
 | 65-75% | 486 | 68.5% | 66.3% |
 | 75-100% | 73 | 79.4% | 82.2% |
 
@@ -42,7 +42,7 @@ Brier and log-loss: lower is better. 'Naive' guesses the same average for everyo
 | 15-25% | 4036 | 19.5% | 19.5% |
 | 25-35% | 2662 | 29.2% | 27.8% |
 | 35-45% | 1402 | 38.9% | 38.1% |
-| 45-55% | 642 | 48.7% | 48.6% |
+| 45-55% | 642 | 48.7% | 48.8% |
 | 55-65% | 241 | 57.7% | 57.3% |
 | 65-75% | 32 | 66.9% | 68.8% |
 
@@ -64,7 +64,7 @@ Brier and log-loss: lower is better. 'Naive' guesses the same average for everyo
 | 0/3 | 3073 | 26.5% | 27.3% |
 | 1/3 | 3851 | 34.9% | 34.2% |
 | 2/3 | 2499 | 44.6% | 43.8% |
-| 3/3 | 870 | 54.7% | 56.1% |
+| 3/3 | 870 | 54.7% | 56.2% |
 
 ### Goal, by hits in the last 3 games
 
@@ -82,7 +82,7 @@ Brier and log-loss: lower is better. 'Naive' guesses the same average for everyo
 | 0/3 | 4547 | 20.0% | 20.1% |
 | 1/3 | 3806 | 26.3% | 26.7% |
 | 2/3 | 1626 | 34.3% | 34.3% |
-| 3/3 | 314 | 43.2% | 40.1% |
+| 3/3 | 314 | 43.2% | 40.4% |
 
 ### Point, by hits in the last 10 games
 
