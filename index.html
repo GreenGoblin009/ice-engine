@@ -1357,26 +1357,25 @@ async function renderMethod(){
   const noun=METHOD_NOUN[M.stat];
   const bookShort=b=>({DraftKings:'DK',FanDuel:'FD',BetMGM:'MGM','BetOnline.ag':'BetOnline',Bovada:'Bovada'}[b]||b);
   const picks=(day.picks[M.stat]||[]).filter(p=>gs.some(g=>g.away===p.team||g.home===p.team));
-  const note=`<details class="more" style="margin:0 0 10px;"><summary>Picks update as lineups and prices change. Tap for how they are chosen.</summary><div class="muted small" style="margin-top:6px;">A pick has a steady scoring rhythm: the longest run of games it has missed in a row never runs past what its own scoring rate allows. That is checked over the last 50 games and this season, overall and at tonight's venue (home or away). Goals must have missed their last game. Assists and points skip a player who just hit and rarely repeats. Shot attempts are only used to rank. Updated ${esc((day.updated||'').slice(11,16))} UTC.</div></details>`;
   const list=picks.length?picks.map(p=>{
     const gm=gs.find(g=>g.away===p.team||g.home===p.team);
     const og=S.lineups.find(x=>x.team===p.opp&&x.slot==='goalie'&&x.slot_number===1), osv=og&&og.player_id?S.goalieSV.get(og.player_id):null;
-    const be=impliedProb(p.price), where=p.home?'at home':'on the road';
+    const where=p.home?'at home':'on the road';
     const since=p.cur===0?`<b class="a">Hit last game</b>`:`${p.cur} ${p.cur===1?'game':'games'} since last ${noun}`;
     const t=[since];
     if(og) t.push(`vs ${esc(og.player_name)}${osv!=null?' '+osv.toFixed(3).replace(/^0/,''):''}`);
     if(p.pp) t.push(`<b class="${p.pp===1?'bl':''}">PP${p.pp}</b>`);
     t.push(`${p.slot==='pair'?'Pair':'Line'} ${p.snum||'-'}`);
     const shots=M.stat==='Goals'?`<div class="fline">Shot attempts ${p.a4} a game last 4 (${p.a10} last 10)</div>`:'';
-    return `<div class="prow" data-pid="${p.pid}" data-stat="${M.stat}" data-line="0.5" data-split="Home+Away" data-win="Season" data-odds="${p.price}">
+    return `<div class="prow" data-pid="${p.pid}" data-stat="${M.stat}" data-line="0.5" data-split="Home+Away" data-win="Season"${p.price!=null?` data-odds="${p.price}"`:''}>
       <div><div class="pname">${esc(p.name)}</div>
-        <div class="pmeta"><b style="color:var(--text)">${esc(matchup(gm))}</b> · <b style="color:var(--text)">${fmtOdds(p.price)}</b> ${esc(bookShort(p.book))}</div>
+        <div class="pmeta"><b style="color:var(--text)">${esc(matchup(gm))}</b> · ${p.price!=null?`<b style="color:var(--text)">${fmtOdds(p.price)}</b> ${esc(bookShort(p.book))}`:'no price yet'}</div>
         <div class="fline" style="color:var(--text)"><b>${M.stat} ${where}: ${p.vh} of ${p.vn}</b>, never more than ${p.vlong} ${p.vlong===1?'game':'games'} in a row without ${/^[aeiou]/.test(noun)?'an':'a'} ${noun}</div>
         <div class="fline">All games, last 50: ${p.ah}/${p.an} · This season: ${p.sh}/${p.sn}</div>${shots}
         <div class="fline">${t.join(' · ')}</div></div>
       <div style="text-align:right;min-width:74px;"><div class="pbig" style="color:var(--green)">${p.vh}/${p.vn}</div><div class="psub">${p.home?'AT HOME':'ON THE ROAD'}</div></div></div>`;
-  }).join(''):`<div class="empty">No ${esc(M.stat.toLowerCase())} picks today. Nothing passed, and the list is not padded.</div>`;
-  $('view').innerHTML=controls+note+list; wire();
+  }).join(''):`<div class="empty">No ${esc(M.stat.toLowerCase())} players have the pattern today.</div>`;
+  $('view').innerHTML=controls+list; wire();
 }
 
 /* ============ LADDER CHALLENGE: separate 7-day rollover, from picks/ladder.json ============ */

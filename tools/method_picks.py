@@ -14,9 +14,6 @@ import stamkos_rules as R  # noqa
 COLS = "player_id,game_id,season,game_date,home_road,goals,assists,points,sog,shot_attempts"
 MARKET = {"goals": "player_goal_scorer_anytime", "assists": "player_assists", "points": "player_points"}
 LABEL = {"points": "Points", "goals": "Goals", "assists": "Assists"}
-BAND = {"goals": (190, 520), "assists": (-130, 350), "points": (-170, 160)}   # price bands (american odds)
-TOP = 8
-EXCLUDE_TEAMS = {"NYI"}      # user does not bet the Islanders
 OUT = "picks/method_picks.json"
 
 
@@ -36,9 +33,9 @@ def main():
         gm[g["away"]] = (g, False); gm[g["home"]] = (g, True)
     sk, seen = [], set()
     for l in lineups:
-        if l["team"] in gm and l["team"] not in EXCLUDE_TEAMS and l["status"] == "projected" and l["slot"] in ("line", "pair") and l["player_id"] and l["player_id"] not in seen:
+        if l["team"] in gm and l["status"] == "projected" and l["slot"] in ("line", "pair") and l["player_id"] and l["player_id"] not in seen:
             seen.add(l["player_id"]); sk.append(l)
-    if len(sk) < 30 or not best:
+    if len(sk) < 30:
         print(f"Not enough data yet (skaters {len(sk)}, prices {len(best)}); leaving picks as they are.")
         return
     ids = [s["player_id"] for s in sk]
@@ -54,30 +51,27 @@ def main():
     picks = {}
     for stat, label in LABEL.items():
         found = []
-        lo, hi = BAND[stat]
         for l in sk:
             prior = logs[l["player_id"]]
             if len(prior) < 30:
                 continue
             pr = best.get((l["player_id"], MARKET[stat]))
-            if not pr or not (lo <= pr["price"] <= hi):
-                continue
             g, home = gm[l["team"]]
             ev = R.evaluate(prior, stat, "H" if home else "R", cs)
             if not R.is_pick(ev, stat):
                 continue
             vw = ev["views"]
             v50, va, sv = vw["L50 venue"], vw["L50 all"], (vw["Season venue"] or vw["Season all"])
-            found.append((R.score(ev), va["rate"], dict(
+            found.append((ev["okc"], v50["rate"], dict(
                 pid=l["player_id"], name=l["player_name"], team=l["team"], opp=(g["home"] if not home else g["away"]), home=home,
-                slot=l["slot"], snum=l["slot_number"], pp=l["pp_unit"], price=pr["price"], book=pr["book"],
+                slot=l["slot"], snum=l["slot_number"], pp=l["pp_unit"], price=(pr["price"] if pr else None), book=(pr["book"] if pr else None),
                 vh=v50["h"], vn=v50["n"], vlong=v50["longest"], ah=va["h"], an=va["n"], along=va["longest"],
                 sh=sv["h"], sn=sv["n"], slong=sv["longest"], cur=ev["cur"], b2b=round(ev["b2b"], 2),
                 okc=ev["okc"], avail=ev["avail"], a4=round(ev["a4"], 1), a10=round(ev["a10"], 1), s4=round(ev["s4"], 1), s10=round(ev["s10"], 1),
                 shots=ev["shots_ok"])))
         found.sort(key=lambda t: (-t[0], -t[1]))
-        picks[label] = [f[2] for f in found[:TOP]]
-        print(label, len(found), "picks;", ", ".join(f"{p['name']} {p['price']:+d}" for p in picks[label][:5]))
+        picks[label] = [f[2] for f in found]
+        print(label, len(found), "picks;", ", ".join(p["name"] for p in picks[label][:5]))
     data = {"days": []}
     if os.path.exists(OUT):
         try:
