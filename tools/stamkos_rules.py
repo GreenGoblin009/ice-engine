@@ -52,7 +52,17 @@ def evaluate(prior, stat, venue, season):
     cur = v["cur"] if v else None
     atcap = bool(v) and cur >= 1 and cur >= (views["L50 venue"] or v)["cap"] - 1
     l20 = view(vals(prior[:20]), mr)
-    return dict(l20=l20, views=views, okc=okc, avail=avail, cur=cur, b2b=(v["b2b"] if v else None), shots_ok=shots_ok,
+    v10 = vals(prior[:10])
+    streak = 0
+    for x in vals(prior[:20]):
+        if not x:
+            break
+        streak += 1
+    run10 = r = 0
+    for x in v10:
+        r = r + 1 if x else 0
+        run10 = max(run10, r)
+    return dict(streak=streak, run10=run10, l20=l20, views=views, okc=okc, avail=avail, cur=cur, b2b=(v["b2b"] if v else None), shots_ok=shots_ok,
                 sog_ok=s4 >= 2.0, a2=a2, a4=a4, a10=a10, s4=s4, s10=s10, atcap=atcap)
 
 
@@ -64,6 +74,7 @@ def base_ok(ev):
     return vw["L50 venue"]["ok"] and ev["okc"] >= max(2, ev["avail"] - 1)
 
 
+STREAK_MAX, RUN10_MAX = 3, 5   # hits in a row: current streak 3+, or a run of 5+ inside the last 10
 L20_MIN = {"goals": 0.50, "assists": 0.60, "points": 0.70}   # last-20 route needs clearly hot form
 
 
@@ -84,6 +95,8 @@ def rest_ok(ev, stat):
     and rarely repeats (back-to-back under 45%)."""
     if ev["cur"] is None:
         return False
+    if ev.get("streak", 0) >= STREAK_MAX or ev.get("run10", 0) >= RUN10_MAX:
+        return False        # a bunch of hits in a row = just hot, no readable pattern (Celebrini)
     if stat == "goals":
         return ev["cur"] >= 1
     return not (ev["cur"] == 0 and ev["b2b"] < 0.45)
