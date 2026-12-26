@@ -80,6 +80,10 @@ def main():
             if not R.is_pick(ev, stat):
                 continue
             vw = ev["views"]
+            st = stat
+            l50 = [x for x in prior[:50] if x.get(st) is not None]
+            glog = "".join(("H" if x.get("home_road") == "H" else "R") + ("1" if x[st] > 0 else "0") for x in l50)   # newest first
+            nsea = sum(1 for x in l50 if x.get("season") == cs)
             v50, va, sv = vw["L50 venue"], vw["L50 all"], (vw["Season venue"] or vw["Season all"])
             found.append((ev["okc"], v50["rate"], dict(
                 pid=l["player_id"], name=l["player_name"], team=l["team"], opp=(g["home"] if not home else g["away"]), home=home,
@@ -87,7 +91,7 @@ def main():
                 vh=v50["h"], vn=v50["n"], vlong=v50["longest"], ah=va["h"], an=va["n"], along=va["longest"],
                 sh=sv["h"], sn=sv["n"], slong=sv["longest"], cur=ev["cur"], b2b=round(ev["b2b"], 2),
                 okc=ev["okc"], avail=ev["avail"], a4=round(ev["a4"], 1), a10=round(ev["a10"], 1), s4=round(ev["s4"], 1), s10=round(ev["s10"], 1),
-                shots=ev["shots_ok"], ret=ret, off=off, back=back, last=str(prior[0]["game_date"])[:10])))
+                shots=ev["shots_ok"], glog=glog, nsea=nsea, ret=ret, off=off, back=back, last=str(prior[0]["game_date"])[:10])))
         found.sort(key=lambda t: (-t[0], -t[1]))
         picks[label] = [f[2] for f in found]
         print(label, len(found), "picks;", ", ".join(p["name"] for p in picks[label][:5]))
