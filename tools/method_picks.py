@@ -94,7 +94,7 @@ def main():
                            ("L20", l20 if R.l20_ok(ev, stat) else None)):
                 if v and (v["ok"] or key == "L20"):
                     tv.append(dict(k=key, h=v["h"], n=v["n"], long=v["longest"], rate=round(v["rate"], 3)))
-            pv = ("L50V" if any(t["k"] == "L50V" for t in tv) else max(tv, key=lambda t: t["rate"])["k"]) if tv else None   # the strongest look = where the screen opens
+            pv = max(tv, key=lambda t: (t["rate"], t["n"]))["k"] if tv else None   # best-looking view (highest hit rate)   # the strongest look = where the screen opens
             found.append((ev["okc"], (v50 or l20)["rate"], dict(
                 pid=l["player_id"], name=l["player_name"], team=l["team"], opp=(g["home"] if not home else g["away"]), home=home,
                 slot=l["slot"], snum=l["slot_number"], pp=l["pp_unit"], price=(pr["price"] if pr else None), book=(pr["book"] if pr else None),
