@@ -1353,13 +1353,16 @@ async function renderPicks(){
 // Goals: must have missed last game. Assists/points: skips a player who just hit and rarely repeats.
 S.method=S.method||{stat:'Goals'};
 const METHOD_NOUN={Goals:'goal',Assists:'assist',Points:'point'};
+const fmtShort=ds=>new Date(ds+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'});
 async function renderMethod(){
   const M=S.method;
   const controls=`<div class="lgrid"><div style="grid-column:1/3;"><label>Stat</label><select id="mStat">${['Points','Goals','Assists'].map(x=>`<option ${x===M.stat?'selected':''}>${x}</option>`).join('')}</select></div></div>`;
   const wire=()=>{ const el=$('mStat'); if(el) el.onchange=e=>{M.stat=e.target.value;renderMethod();}; };
   $('view').innerHTML=controls+'<div class="empty">Loading Method picks…</div>'; wire();
   let data=null;
+  let results={};
   try{ const r=await fetch('picks/method_picks.json',{cache:'no-store'}); if(r.ok) data=await r.json(); }catch(e){}
+  try{ const r=await fetch('picks/method_results.json',{cache:'no-store'}); if(r.ok) results=await r.json(); }catch(e){}
   if(S.view!=='method') return;
   const day=data&&(data.days||[]).find(d=>d.date===S.day);
   if(!day){ $('view').innerHTML=controls+`<div class="empty">No Method picks for ${esc(S.day)} yet. They post once lineups and prices are in (late morning and again mid-afternoon ET).</div>`; wire(); return; }
@@ -1372,6 +1375,7 @@ async function renderMethod(){
   const list=picks.length?picks.map(p=>{
     const gm=gs.find(g=>g.away===p.team||g.home===p.team);
     const og=S.lineups.find(x=>x.team===p.opp&&x.slot==='goalie'&&x.slot_number===1), osv=og&&og.player_id?S.goalieSV.get(og.player_id):null;
+    const rs=((results[S.day]||{})[M.stat]||{})[String(p.pid)];
     const where=p.home?'at home':'on the road';
     const since=p.cur===0?`<b class="a">Hit last game</b>`:`${p.cur} ${p.cur===1?'game':'games'} since last ${noun}`;
     const t=[since];
@@ -1387,9 +1391,19 @@ async function renderMethod(){
         <div class="fline" style="color:var(--text)"><b>${M.stat} ${where}: ${p.vh} of ${p.vn}</b>, never more than ${p.vlong} ${p.vlong===1?'game':'games'} in a row without ${/^[aeiou]/.test(noun)?'an':'a'} ${noun}</div>
         <div class="fline">All games, last 50: ${p.ah}/${p.an} · This season: ${p.sh}/${p.sn}</div>${shots}
         <div class="fline">${t.join(' · ')}</div></div>
-      <div style="text-align:right;min-width:74px;"><div class="pbig" style="color:var(--green)">${p.vh}/${p.vn}</div><div class="psub">${p.home?'AT HOME':'ON THE ROAD'}</div></div></div>`;
+      <div style="text-align:right;min-width:74px;"><div class="pbig" style="color:var(--green)">${p.vh}/${p.vn}</div><div class="psub">${p.home?'AT HOME':'ON THE ROAD'}</div>${rs?`<div style="margin-top:6px;font-weight:700;color:var(--${rs==='hit'?'green':'red'})">${rs==='hit'?'✓ HIT':'✗ MISS'}</div>`:''}</div></div>`;
   }).join(''):`<div class="empty">No ${esc(M.stat.toLowerCase())} players have the pattern today.</div>`;
-  $('view').innerHTML=controls+list; wire();
+  // daily record: every pick on the Method list, graded from final box scores
+  const dayRows=(data.days||[]).slice().sort((a,b)=>a.date<b.date?1:-1).map(d=>{
+    const cells=['Points','Goals','Assists'].map(lab=>{ const lst=(d.picks[lab]||[]), rr=(results[d.date]||{})[lab]||{}; let h=0,m=0; lst.forEach(p=>{ const x=rr[String(p.pid)]; if(x==='hit')h++; else if(x==='miss')m++; }); return {h,m,open:lst.length-h-m}; });
+    return {date:d.date,cells};
+  }).filter(r=>r.cells.some(c=>c.h+c.m+c.open>0));
+  const fc=c=>(c.h+c.m?`${c.h}/${c.h+c.m}`:'—')+(c.open?` <span class="muted">(${c.open} open)</span>`:'');
+  const tot=['Points','Goals','Assists'].map((_,i)=>dayRows.reduce((a,r)=>({h:a.h+r.cells[i].h,m:a.m+r.cells[i].m,open:a.open+r.cells[i].open}),{h:0,m:0,open:0}));
+  const recBody=dayRows.map(r=>`<tr><td>${esc(fmtShort(r.date))}</td>${r.cells.map(c=>`<td>${fc(c)}</td>`).join('')}</tr>`).join('');
+  const recTotal=`<tr><td><b>Total</b></td>${tot.map(c=>`<td><b>${c.h+c.m?Math.round(c.h/(c.h+c.m)*100)+'%':'—'}</b> <span class="muted">${c.h}/${c.h+c.m}</span></td>`).join('')}</tr>`;
+  const record=`<div class="section-label">DAILY RECORD</div><div class="card" style="overflow-x:auto;"><table class="gl"><thead><tr><th>Day</th><th>Points</th><th>Goals</th><th>Assists</th></tr></thead><tbody>${recBody}${recTotal}</tbody></table><div class="muted small" style="margin-top:8px;">Every player on the Method list counts. Graded from final box scores.</div></div>`;
+  $('view').innerHTML=controls+list+record; wire();
 }
 
 /* ============ LADDER CHALLENGE: separate 7-day rollover, from picks/ladder.json ============ */

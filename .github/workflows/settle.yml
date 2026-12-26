@@ -31,9 +31,12 @@ jobs:
       - name: Settle pending legs from final box scores
         run: python tools/settle_picks.py
 
+      - name: Grade the Method picks from final box scores
+        run: python tools/method_settle.py
+
       - name: Commit if anything was settled
         run: |
-          git add picks/picks.json
+          git add picks/picks.json picks/method_results.json 2>/dev/null || git add picks/picks.json
           if git diff --cached --quiet; then
             echo "Nothing settled; nothing to commit."
             exit 0
