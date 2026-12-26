@@ -2827,6 +2827,21 @@
        "result": "pending"
       }
      ]
+    },
+    {
+     "id": 174,
+     "type": "Points & Assists",
+     "book": "",
+     "status": "pending",
+     "legs": [
+      {
+       "player": "Kevin Fiala",
+       "team": "LAK",
+       "market": "1+ pt",
+       "price": "+105",
+       "result": "pending"
+      }
+     ]
     }
    ]
   }
