@@ -5,7 +5,7 @@ Needs SUPABASE_URL and SUPABASE_KEY. Does not overwrite today's picks unless lin
 """
 import json, os, sys
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 import ice_engine_daily_pull as engine  # noqa
 import slate_report as sr  # noqa
@@ -16,6 +16,20 @@ MARKET = {"goals": "player_goal_scorer_anytime", "assists": "player_assists", "p
 LABEL = {"points": "Points", "goals": "Goals", "assists": "Assists"}
 MIN_PRICE = -130     # user rule: every line is -130 or better (best price across books)
 OUT = "picks/method_picks.json"
+LAYOFF_DAYS = 14      # a gap this long between games = injury layoff
+MIN_BACK = 5          # games needed since a layoff before the pattern means anything again
+
+
+def layoff(prior, today):
+    """(days since last game, games played since the most recent layoff or None). prior is newest first."""
+    ds = [date.fromisoformat(str(x["game_date"])[:10]) for x in prior[:15]]
+    off = (today - ds[0]).days
+    since = None
+    for i in range(len(ds) - 1):
+        if (ds[i] - ds[i + 1]).days >= LAYOFF_DAYS:
+            since = i + 1
+            break
+    return off, since
 
 
 def main():
@@ -58,6 +72,11 @@ def main():
                 continue
             pr = best.get((l["player_id"], MARKET[stat]))
             if not pr or pr["price"] < MIN_PRICE:
+                continue
+            off, back = layoff(prior, day)
+            if off >= LAYOFF_DAYS or (back is not None and back < MIN_BACK):
+                if stat == "goals":
+                    print(f"  skip {l['player_name']}: last played {off} days ago, {back if back is not None else '-'} games since a layoff")
                 continue
             g, home = gm[l["team"]]
             ev = R.evaluate(prior, stat, "H" if home else "R", cs)
