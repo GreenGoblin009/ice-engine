@@ -1,0 +1,81 @@
+"""
+Ice Engine - Stamkos rules (shared by the daily Method picks and the backtest).
+The user's read: a player whose longest dry spell never runs past his own rhythm, at tonight's venue and overall,
+over the last 50 games AND this season, coming off a miss, with decent recent shot volume.
+All inputs are games BEFORE the one being picked. `prior` is newest first.
+"""
+import math
+
+MIN_RATE = {"goals": 0.28, "assists": 0.35, "points": 0.55}   # a 'perfect' view also needs a real scoring rate
+
+
+def view(vals, min_rate):
+    n = len(vals)
+    hit = [i for i, x in enumerate(vals) if x]
+    if n < 15 or len(hit) < 4:
+        return None
+    gaps = [hit[i + 1] - hit[i] - 1 for i in range(len(hit) - 1)]
+    longest = max(gaps + [hit[0], n - 1 - hit[-1]])      # games missed in a row
+    avg = n / len(hit)
+    cap = math.ceil(1.5 * avg)                            # Stamkos at home: avg gap 2.0 -> cap 3
+    hs = set(hit)
+    cand = [i for i in hit if i >= 1]
+    b2b = sum(1 for i in cand if (i - 1) in hs) / max(1, len(cand))
+    rate = len(hit) / n
+    return dict(n=n, h=len(hit), rate=rate, cur=hit[0], longest=longest, avg=avg, cap=cap, b2b=b2b,
+                ok=(longest <= cap and rate >= min_rate))
+
+
+def _mean(a):
+    return sum(a) / len(a) if a else 0.0
+
+
+def evaluate(prior, stat, venue, season):
+    """venue: 'H' or 'R' for the game being picked. Returns the read for that player and stat."""
+    mr = MIN_RATE[stat]
+
+    def vals(rows):
+        return [1 if x[stat] > 0 else 0 for x in rows if x.get(stat) is not None]
+
+    l50 = prior[:50]
+    sn = [x for x in prior if x.get("season") == season]
+    ven = lambda rows: [x for x in rows if x.get("home_road") == venue]
+    views = {"L50 all": view(vals(l50), mr), "L50 venue": view(vals(ven(l50)), mr),
+             "Season all": view(vals(sn), mr), "Season venue": view(vals(ven(sn)), mr)}
+    att = [x["shot_attempts"] for x in prior if x.get("shot_attempts") is not None]
+    sog = [x["sog"] for x in prior if x.get("sog") is not None]
+    a2, a4, a10, s4, s10 = _mean(att[:2]), _mean(att[:4]), _mean(att[:10]), _mean(sog[:4]), _mean(sog[:10])
+    shots_ok = a4 >= 0.9 * a10 and a4 >= 3.0
+    v = views["L50 all"]
+    okc = sum(1 for x in views.values() if x and x["ok"])
+    avail = sum(1 for x in views.values() if x)
+    cur = v["cur"] if v else None
+    atcap = bool(v) and cur >= 1 and cur >= (views["L50 venue"] or v)["cap"] - 1
+    return dict(views=views, okc=okc, avail=avail, cur=cur, b2b=(v["b2b"] if v else None), shots_ok=shots_ok,
+                sog_ok=s4 >= 2.0, a2=a2, a4=a4, a10=a10, s4=s4, s10=s10, atcap=atcap)
+
+
+def base_ok(ev):
+    """Perfect-look gate: venue view perfect, and perfect in all but at most one available view."""
+    vw = ev["views"]
+    if not (vw["L50 all"] and vw["L50 venue"]):
+        return False
+    return vw["L50 venue"]["ok"] and ev["okc"] >= max(2, ev["avail"] - 1)
+
+
+def rest_ok(ev, stat):
+    """Last-game rule. Goals: must have missed last game. Assists/points: skip a player who just hit
+    and rarely repeats (back-to-back under 45%)."""
+    if ev["cur"] is None:
+        return False
+    if stat == "goals":
+        return ev["cur"] >= 1
+    return not (ev["cur"] == 0 and ev["b2b"] < 0.45)
+
+
+def is_pick(ev, stat):
+    return base_ok(ev) and rest_ok(ev, stat)
+
+
+def score(ev):
+    return ev["okc"] * 2 + (1 if ev["shots_ok"] else 0) + (1 if ev["sog_ok"] else 0) + (1 if ev["atcap"] else 0)
