@@ -14,6 +14,7 @@ import stamkos_rules as R  # noqa
 COLS = "player_id,game_id,season,game_date,home_road,goals,assists,points,sog,shot_attempts"
 MARKET = {"goals": "player_goal_scorer_anytime", "assists": "player_assists", "points": "player_points"}
 LABEL = {"points": "Points", "goals": "Goals", "assists": "Assists"}
+MIN_PRICE = -130     # user rule: every line is -130 or better (best price across books)
 OUT = "picks/method_picks.json"
 
 
@@ -56,6 +57,8 @@ def main():
             if len(prior) < 30:
                 continue
             pr = best.get((l["player_id"], MARKET[stat]))
+            if not pr or pr["price"] < MIN_PRICE:
+                continue
             g, home = gm[l["team"]]
             ev = R.evaluate(prior, stat, "H" if home else "R", cs)
             if not R.is_pick(ev, stat):

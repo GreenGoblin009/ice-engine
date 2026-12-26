@@ -1356,7 +1356,7 @@ async function renderMethod(){
   if(S.view!=='method') return;
   const noun=METHOD_NOUN[M.stat];
   const bookShort=b=>({DraftKings:'DK',FanDuel:'FD',BetMGM:'MGM','BetOnline.ag':'BetOnline',Bovada:'Bovada'}[b]||b);
-  const picks=(day.picks[M.stat]||[]).filter(p=>gs.some(g=>g.away===p.team||g.home===p.team));
+  const picks=(day.picks[M.stat]||[]).filter(p=>p.price!=null&&p.price>=-130&&gs.some(g=>g.away===p.team||g.home===p.team));
   const list=picks.length?picks.map(p=>{
     const gm=gs.find(g=>g.away===p.team||g.home===p.team);
     const og=S.lineups.find(x=>x.team===p.opp&&x.slot==='goalie'&&x.slot_number===1), osv=og&&og.player_id?S.goalieSV.get(og.player_id):null;
