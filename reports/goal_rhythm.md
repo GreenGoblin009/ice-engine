@@ -23,7 +23,7 @@ since = games since last goal; avg gap = games per goal; within3 = share of goal
 - Brandon Hagel TBL vs FLA (A): 19/50 goals (38% vs 34% break-even) | goal every 2.6 g | since last 3 | gaps<=3 78% | longest drought 5 | away 11/23 | L5 2/5 L10 3/10 | line 2 PP2 | att 5.3 sog 2.9 | +190 FanDuel
 - Logan Stankoven CAR vs PIT (H): 16/50 goals (32% vs 29% break-even) | goal every 3.1 g | since last 3 | gaps<=3 73% | longest drought 13 | home 8/23 | L5 2/5 L10 2/10 | line 2 PP2 | att 4.6 sog 3.2 | +250 DraftKings
 - Bryan Rust PIT vs CAR (A): 16/50 goals (32% vs 29% break-even) | goal every 3.1 g | since last 3 | gaps<=3 80% | longest drought 10 | away 11/27 | L5 1/5 L10 1/10 | line 1 PP1 | att 4.5 sog 2.6 | +250 FanDuel
-- Zach Benson BUF vs NJD (H): 16/50 goals (32% vs 29% break-even) | goal every 3.1 g | since last 0 | gaps<=3 73% | longest drought 12 | home 5/23 | L5 4/5 L10 6/10 | line 1 PP1 | att 4.2 sog 2.5 | +245 DraftKings
+- Adam Gaudette SJS vs VGK (H): 10/50 goals (20% vs 17% break-even) | goal every 5.0 g | since last 7 | gaps<=3 67% | longest drought 12 | home 5/22 | L5 0/5 L10 1/10 | line 3 PP2 | att 2.1 sog 1.0 | +500 FanDuel
 
 ## Due: games since goal >= avg gap, consistent rhythm
 - Connor Brown NJD vs BUF (A): 19/50 goals (38% vs 28% break-even) | goal every 2.6 g | since last 3 | gaps<=3 83% | longest drought 6 | away 11/23 | L5 1/5 L10 4/10 | line 3 PP1 | att 3.5 sog 2.3 | +260 FanDuel
@@ -38,6 +38,8 @@ since = games since last goal; avg gap = games per goal; within3 = share of goal
 - Casey Mittelstadt BOS vs NYI (H): 13/50 goals (26% vs 24% break-even) | goal every 3.8 g | since last 6 | gaps<=3 67% | longest drought 9 | home 9/27 | L5 0/5 L10 3/10 | line 3 PP1 | att 2.5 sog 1.2 | +320 FanDuel
 - Viktor Arvidsson DET vs NSH (A): 13/50 goals (26% vs 31% break-even) | goal every 3.8 g | since last 4 | gaps<=3 67% | longest drought 11 | away 3/23 | L5 1/5 L10 1/10 | line 2 PP1 | att 4.3 sog 1.9 | +220 DraftKings
 - Ross Colton NSH vs DET (H): 10/50 goals (20% vs 18% break-even) | goal every 5.0 g | since last 6 | gaps<=3 67% | longest drought 17 | home 5/25 | L5 0/5 L10 2/10 | line 4 PP- | att 3.6 sog 2.0 | +460 FanDuel
+- Alexander Wennberg SJS vs VGK (H): 10/50 goals (20% vs 20% break-even) | goal every 5.0 g | since last 6 | gaps<=3 67% | longest drought 20 | home 6/25 | L5 0/5 L10 2/10 | line 2 PP1 | att 2.9 sog 1.7 | +400 FanDuel
+- Adam Gaudette SJS vs VGK (H): 10/50 goals (20% vs 17% break-even) | goal every 5.0 g | since last 7 | gaps<=3 67% | longest drought 12 | home 5/22 | L5 0/5 L10 1/10 | line 3 PP2 | att 2.1 sog 1.0 | +500 FanDuel
 - Mark Jankowski CAR vs PIT (H): 15/50 goals (30% vs 22% break-even) | goal every 3.3 g | since last 9 | gaps<=3 64% | longest drought 9 | home 7/25 | L5 0/5 L10 1/10 | line 4 PP2 | att 1.6 sog 0.9 | +350 DraftKings
 - Emmitt Finnie DET vs NSH (A): 12/50 goals (24% vs 28% break-even) | goal every 4.2 g | since last 4 | gaps<=3 64% | longest drought 8 | away 3/22 | L5 1/5 L10 1/10 | line 1 PP2 | att 3.0 sog 1.4 | +260 FanDuel
 - Maxim Shabanov MIN vs WPG (H): 12/50 goals (24% vs 23% break-even) | goal every 4.2 g | since last 4 | gaps<=3 64% | longest drought 8 | home 6/21 | L5 1/5 L10 3/10 | line 2 PP1 | att 3.5 sog 1.7 | +340 FanDuel
@@ -46,9 +48,11 @@ since = games since last goal; avg gap = games per goal; within3 = share of goal
 - Cole Hutson WSH vs CBJ (H): 14/48 goals (29% vs 28% break-even) | goal every 3.4 g | since last 3 | gaps<=3 62% | longest drought 8 | home 5/24 | L5 1/5 L10 5/10 | line 3 PP1 | att 5.8 sog 2.8 | +260 DraftKings
 - Morgan Frost CGY vs VAN (H): 11/50 goals (22% vs 28% break-even) | goal every 4.5 g | since last 5 | gaps<=3 60% | longest drought 12 | home 6/23 | L5 0/5 L10 1/10 | line 2 PP1 | att 2.7 sog 1.7 | +260 FanDuel
 - Jesper Bratt NJD vs BUF (A): 11/50 goals (22% vs 22% break-even) | goal every 4.5 g | since last 14 | gaps<=3 60% | longest drought 14 | away 7/22 | L5 0/5 L10 0/10 | line 1 PP- | att 2.5 sog 0.7 | +360 DraftKings
+- William Karlsson VGK vs SJS (A): 11/50 goals (22% vs 28% break-even) | goal every 4.5 g | since last 6 | gaps<=3 60% | longest drought 12 | away 5/23 | L5 0/5 L10 2/10 | line 2 PP2 | att 4.4 sog 2.2 | +260 FanDuel
 - Josh Anderson MTL vs TOR (H): 8/50 goals (16% vs 17% break-even) | goal every 6.2 g | since last 11 | gaps<=3 57% | longest drought 11 | home 5/29 | L5 0/5 L10 0/10 | line 3 PP- | att 2.7 sog 1.8 | +500 DraftKings
 - Dawson Mercer WPG vs MIN (A): 8/50 goals (16% vs 18% break-even) | goal every 6.2 g | since last 10 | gaps<=3 57% | longest drought 18 | away 2/23 | L5 0/5 L10 0/10 | line 2 PP2 | att 2.6 sog 1.1 | +450 DraftKings
 - Liam Ohgren VAN vs CGY (A): 10/50 goals (20% vs 26% break-even) | goal every 5.0 g | since last 7 | gaps<=3 56% | longest drought 13 | away 6/29 | L5 0/5 L10 2/10 | line 1 PP1 | att 3.9 sog 1.6 | +280 FanDuel
 - Brad Marchand FLA vs TBL (H): 14/50 goals (28% vs 20% break-even) | goal every 3.6 g | since last 8 | gaps<=3 54% | longest drought 8 | home 9/27 | L5 0/5 L10 1/10 | line 3 PP2 | att 3.2 sog 1.6 | +400 DraftKings
 - Fraser Minten BOS vs NYI (H): 11/50 goals (22% vs 23% break-even) | goal every 4.5 g | since last 7 | gaps<=3 50% | longest drought 7 | home 7/27 | L5 0/5 L10 2/10 | line 3 PP2 | att 1.5 sog 1.1 | +330 DraftKings
+- Mason Marchment SJS vs VGK (H): 11/50 goals (22% vs 20% break-even) | goal every 4.5 g | since last 6 | gaps<=3 50% | longest drought 7 | home 6/23 | L5 0/5 L10 2/10 | line 3 PP2 | att 3.4 sog 1.4 | +390 FanDuel
 
