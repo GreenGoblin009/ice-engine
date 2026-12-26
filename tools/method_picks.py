@@ -1,0 +1,95 @@
+"""
+Ice Engine - Method picks (daily). Applies the Stamkos rules (tools/stamkos_rules.py) to every skater on today's slate,
+for goals, assists and points, and writes the picks to picks/method_picks.json for the Method tab.
+Needs SUPABASE_URL and SUPABASE_KEY. Does not overwrite today's picks unless lineups and prices are in.
+"""
+import json, os, sys
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+import ice_engine_daily_pull as engine  # noqa
+import slate_report as sr  # noqa
+import stamkos_rules as R  # noqa
+
+COLS = "player_id,game_id,season,game_date,home_road,goals,assists,points,sog,shot_attempts"
+MARKET = {"goals": "player_goal_scorer_anytime", "assists": "player_assists", "points": "player_points"}
+LABEL = {"points": "Points", "goals": "Goals", "assists": "Assists"}
+BAND = {"goals": (195, 520), "assists": (-130, 350), "points": (-170, 160)}   # price bands (american odds)
+TOP = 8
+EXCLUDE_TEAMS = {"NYI"}      # user does not bet the Islanders
+OUT = "picks/method_picks.json"
+
+
+def main():
+    day = engine.nhl_today(); ds = day.isoformat(); cs = int(engine.season_for(day))
+    games = sr.select(f"games?season=eq.{cs}&game_date=eq.{ds}&game_type=eq.2&select=id,away,home&order=id.asc")
+    lineups = sr.select(f"daily_lineups?lineup_date=eq.{ds}&select=*&order=team.asc,list_order.asc")
+    odds = sr.select(f"player_odds?game_date=eq.{ds}&side=eq.Over&select=player_id,market,line,book,price&order=player_name.asc,market.asc,book.asc")
+    best = {}
+    for o in odds:
+        if o["player_id"] and float(o["line"]) == 0.5:
+            k = (o["player_id"], o["market"])
+            if k not in best or o["price"] > best[k]["price"]:
+                best[k] = o
+    gm = {}
+    for g in games:
+        gm[g["away"]] = (g, False); gm[g["home"]] = (g, True)
+    sk, seen = [], set()
+    for l in lineups:
+        if l["team"] in gm and l["team"] not in EXCLUDE_TEAMS and l["status"] == "projected" and l["slot"] in ("line", "pair") and l["player_id"] and l["player_id"] not in seen:
+            seen.add(l["player_id"]); sk.append(l)
+    if len(sk) < 30 or not best:
+        print(f"Not enough data yet (skaters {len(sk)}, prices {len(best)}); leaving picks as they are.")
+        return
+    ids = [s["player_id"] for s in sk]
+    fetch = lambda c: sr.select(f"player_game_logs?player_id=in.({','.join(map(str, c))})&game_type=eq.2&select={COLS}&order=game_date.desc,game_id.desc,player_id.asc")
+    logs = {i: [] for i in ids}
+    with ThreadPoolExecutor(4) as ex:
+        for rows in ex.map(fetch, [ids[i:i + 12] for i in range(0, len(ids), 12)]):
+            sg = set()
+            for r in rows:
+                k = (r["player_id"], r["game_id"])
+                if k not in sg:
+                    sg.add(k); logs[r["player_id"]].append(r)
+    picks = {}
+    for stat, label in LABEL.items():
+        found = []
+        lo, hi = BAND[stat]
+        for l in sk:
+            prior = logs[l["player_id"]]
+            if len(prior) < 30:
+                continue
+            pr = best.get((l["player_id"], MARKET[stat]))
+            if not pr or not (lo <= pr["price"] <= hi):
+                continue
+            g, home = gm[l["team"]]
+            ev = R.evaluate(prior, stat, "H" if home else "R", cs)
+            if not R.is_pick(ev, stat):
+                continue
+            vw = ev["views"]
+            v50, va, sv = vw["L50 venue"], vw["L50 all"], (vw["Season venue"] or vw["Season all"])
+            found.append((R.score(ev), va["rate"], dict(
+                pid=l["player_id"], name=l["player_name"], team=l["team"], opp=(g["home"] if not home else g["away"]), home=home,
+                slot=l["slot"], snum=l["slot_number"], pp=l["pp_unit"], price=pr["price"], book=pr["book"],
+                vh=v50["h"], vn=v50["n"], vlong=v50["longest"], ah=va["h"], an=va["n"], along=va["longest"],
+                sh=sv["h"], sn=sv["n"], slong=sv["longest"], cur=ev["cur"], b2b=round(ev["b2b"], 2),
+                okc=ev["okc"], avail=ev["avail"], a4=round(ev["a4"], 1), a10=round(ev["a10"], 1), s4=round(ev["s4"], 1), s10=round(ev["s10"], 1),
+                shots=ev["shots_ok"])))
+        found.sort(key=lambda t: (-t[0], -t[1]))
+        picks[label] = [f[2] for f in found[:TOP]]
+        print(label, len(found), "picks;", ", ".join(f"{p['name']} {p['price']:+d}" for p in picks[label][:5]))
+    data = {"days": []}
+    if os.path.exists(OUT):
+        try:
+            data = json.load(open(OUT))
+        except Exception:
+            pass
+    days = [d for d in data.get("days", []) if d.get("date") != ds]
+    days.append({"date": ds, "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "picks": picks})
+    data["days"] = sorted(days, key=lambda d: d["date"])[-60:]
+    os.makedirs("picks", exist_ok=True)
+    json.dump(data, open(OUT, "w"), indent=1)
+
+
+if __name__ == "__main__":
+    main()
