@@ -50,6 +50,7 @@ def main():
         for nm, rows in (("L50", l50), ("Season", ssn)):
             views[f"{nm} all"] = sc([1 if x["goals"] > 0 else 0 for x in rows])
             views[f"{nm} {'home' if home else 'away'}"] = sc([1 if x["goals"] > 0 else 0 for x in rows if x["home_road"] == hr])
+        if not views["L50 all"]: continue
         okc = sum(1 for v in views.values() if v and v["ok"])
         avail = sum(1 for v in views.values() if v)
         att = [x["shot_attempts"] for x in lg if x["shot_attempts"] is not None]; sog = [x["sog"] for x in lg if x["sog"] is not None]
