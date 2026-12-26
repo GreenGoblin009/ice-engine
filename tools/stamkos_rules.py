@@ -64,10 +64,13 @@ def base_ok(ev):
     return vw["L50 venue"]["ok"] and ev["okc"] >= max(2, ev["avail"] - 1)
 
 
-def l20_ok(ev):
+L20_MIN = {"goals": 0.40, "assists": 0.55, "points": 0.65}   # last-20 route needs clearly hot form
+
+
+def l20_ok(ev, stat):
     """Recent-form gate: last 20 games (all games) is itself a perfect look - decent rate, no drought past his rhythm."""
     v = ev.get("l20")
-    return bool(v) and v["ok"]
+    return bool(v) and v["ok"] and v["rate"] >= L20_MIN[stat]
 
 
 def rest_ok(ev, stat):
@@ -81,7 +84,7 @@ def rest_ok(ev, stat):
 
 
 def is_pick(ev, stat):
-    return (base_ok(ev) or l20_ok(ev)) and rest_ok(ev, stat)
+    return (base_ok(ev) or l20_ok(ev, stat)) and rest_ok(ev, stat)
 
 
 def score(ev):
