@@ -1361,18 +1361,20 @@ async function renderMethod(){
   const list=picks.length?picks.map(p=>{
     const gm=gs.find(g=>g.away===p.team||g.home===p.team);
     const og=S.lineups.find(x=>x.team===p.opp&&x.slot==='goalie'&&x.slot_number===1), osv=og&&og.player_id?S.goalieSV.get(og.player_id):null;
-    const be=impliedProb(p.price), ven=p.home?'Home':'Away';
+    const be=impliedProb(p.price), where=p.home?'at home':'on the road';
     const since=p.cur===0?`<b class="a">Hit last game</b>`:`${p.cur} ${p.cur===1?'game':'games'} since last ${noun}`;
-    const t=[];
+    const t=[since];
+    if(og) t.push(`vs ${esc(og.player_name)}${osv!=null?' '+osv.toFixed(3).replace(/^0/,''):''}`);
     if(p.pp) t.push(`<b class="${p.pp===1?'bl':''}">PP${p.pp}</b>`);
     t.push(`${p.slot==='pair'?'Pair':'Line'} ${p.snum||'-'}`);
-    if(og) t.push(`vs ${esc(og.player_name)}${osv!=null?' '+osv.toFixed(3).replace(/^0/,''):''}`);
+    const shots=M.stat==='Goals'?`<div class="fline">Shot attempts ${p.a4} a game last 4 (${p.a10} last 10)</div>`:'';
     return `<div class="prow" data-pid="${p.pid}" data-stat="${M.stat}" data-line="0.5" data-split="Home+Away" data-win="Season" data-odds="${p.price}">
       <div><div class="pname">${esc(p.name)}</div>
-        <div class="pmeta"><b style="color:var(--text)">${esc(matchup(gm))}</b> · <b style="color:var(--text)">${fmtOdds(p.price)}</b> ${esc(bookShort(p.book))} · break-even ${Math.round(be*100)}%</div>
-        <div class="fline">${ven} ${p.vh}/${p.vn}, longest miss ${p.vlong} · last 50 ${p.ah}/${p.an}, longest miss ${p.along} · season ${p.sh}/${p.sn}, longest ${p.slong}</div>
-        <div class="fline">${since} · attempts ${p.a4} last 4 vs ${p.a10} last 10 · shots ${p.s4} vs ${p.s10} · ${t.join(' · ')}</div></div>
-      <div style="text-align:right;min-width:74px;"><div class="pbig" style="color:var(--green)">${p.vh}/${p.vn}</div><div class="psub">${ven.toUpperCase()} LAST 50</div></div></div>`;
+        <div class="pmeta"><b style="color:var(--text)">${esc(matchup(gm))}</b> · <b style="color:var(--text)">${fmtOdds(p.price)}</b> ${esc(bookShort(p.book))}</div>
+        <div class="fline" style="color:var(--text)"><b>${M.stat} ${where}: ${p.vh} of ${p.vn}</b>, never more than ${p.vlong} ${p.vlong===1?'game':'games'} in a row without ${/^[aeiou]/.test(noun)?'an':'a'} ${noun}</div>
+        <div class="fline">All games, last 50: ${p.ah}/${p.an} · This season: ${p.sh}/${p.sn}</div>${shots}
+        <div class="fline">${t.join(' · ')}</div></div>
+      <div style="text-align:right;min-width:74px;"><div class="pbig" style="color:var(--green)">${p.vh}/${p.vn}</div><div class="psub">${p.home?'AT HOME':'ON THE ROAD'}</div></div></div>`;
   }).join(''):`<div class="empty">No ${esc(M.stat.toLowerCase())} picks today. Nothing passed, and the list is not padded.</div>`;
   $('view').innerHTML=controls+note+list; wire();
 }
