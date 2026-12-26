@@ -73,6 +73,12 @@ def l20_ok(ev, stat):
     return bool(v) and v["ok"] and v["rate"] >= L20_MIN[stat]
 
 
+def recent_ok(ev):
+    """No fresh drought: the last 20 games can't hold a miss run longer than his own rhythm allows."""
+    v = ev.get("l20")
+    return v is None or v["longest"] <= v["cap"]
+
+
 def rest_ok(ev, stat):
     """Last-game rule. Goals: must have missed last game. Assists/points: skip a player who just hit
     and rarely repeats (back-to-back under 45%)."""
@@ -84,7 +90,7 @@ def rest_ok(ev, stat):
 
 
 def is_pick(ev, stat):
-    return (base_ok(ev) or l20_ok(ev, stat)) and rest_ok(ev, stat)
+    return ((base_ok(ev) and recent_ok(ev)) or l20_ok(ev, stat)) and rest_ok(ev, stat)
 
 
 def score(ev):
