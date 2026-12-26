@@ -22,7 +22,8 @@ from zoneinfo import ZoneInfo
 ET = ZoneInfo("America/New_York")
 MAX_AGE = 3.0
 MIN_EDGE = 4.0
-MAX_PA, MAX_G = 6, 0   # goals paused Nov 23 (user): 7-17 record, no goal picks posted
+MAX_PA, MAX_G = 6, 2   # goals were paused Nov 23 (7-17); back on Dec 26 under Ice Engine 2.0 (formula AND Method list only)
+ENGINE = "2.0"     # Dec 26: a pick must pass the formula AND be on today's Method list (picks/method_picks.json)
 MIN_PA = 2          # always post at least this many points/assists picks when anything qualifies
 FLOOR_EDGE = 2.0
 
@@ -132,8 +133,19 @@ def main():
                 if l["result"] in ("hit", "miss"):
                     hist.setdefault((l["player"], mk_of(l["market"])), []).append(l["result"])
     benched = {k for k, v in hist.items() if v[-2:] == ["miss", "miss"]}
+    mset = set()
+    try:
+        md = json.load(open("picks/method_picks.json"))
+        mday = next((d for d in md["days"] if d["date"] == today), None)
+        for label, mk in (("Points", "P"), ("Assists", "A"), ("Goals", "G")):
+            for p_ in (mday["picks"].get(label, []) if mday else []):
+                mset.add((p_["name"], mk))
+    except Exception as e:
+        print(f"No Method list ({e}); 2.0 needs it, so nothing is posted."); return
+    if not mset:
+        print("Method list for today is empty or missing; nothing is posted."); return
     def eligible(c):
-        return (c["team"] in ok_teams and c["name"] not in recent and (c["name"], c["mk"]) not in benched
+        return ((c["name"], c["mk"]) in mset and c["team"] in ok_teams and c["name"] not in recent and (c["name"], c["mk"]) not in benched
                 and opp.get(c["team"]) != "CAR" and c["l10"] >= 3)
     used, picks = set(used_teams), []
     pa = [c for c in cands if eligible(c) and c["mk"] in "PA" and c["l3"] < 3 and c["edge"] >= MIN_EDGE
@@ -166,7 +178,7 @@ def main():
     for c in picks:
         nid += 1
         mkt = {"P": "1+ pt", "A": "1+ ast", "G": "Anytime goal"}[c["mk"]]
-        slips.append({"id": nid, "type": "Goals" if c["mk"] == "G" else "Points & Assists", "book": "", "status": "pending",
+        slips.append({"id": nid, "engine": ENGINE, "type": "Goals" if c["mk"] == "G" else "Points & Assists", "book": "", "status": "pending",
                       "legs": [{"player": c["name"], "team": c["team"], "market": mkt, "price": fmt(c["price"]), "result": "pending"}]})
         print(f'{c["name"]} {c["team"]} {mkt} {fmt(c["price"])} edge {c["edge"]:+.1f}')
     if day_today:

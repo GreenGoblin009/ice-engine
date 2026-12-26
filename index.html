@@ -240,7 +240,6 @@ table.gl td{padding:5px 8px 5px 0; border-top:1px solid var(--line);}
     <button id="bTeams" class="active">Teams</button>
     <button id="bLineups">Lineups</button>
     <!-- Top Plays tab parked: code kept (renderTop), button removed for now -->
-    <button id="bHot">Value</button>
     <button id="bForm" style="display:none;">Form</button>
     <button id="bLeaders">Leaders</button>
     <button id="bPicks">Ice Cold Picks</button>
@@ -650,7 +649,7 @@ function setUpdated(){
 /* ============ VIEWS ============ */
 function setView(v){
   S.view=v;
-  ['Teams','Lineups','Hot','Form','Leaders','Picks','Method'].forEach(n=>$('b'+n).classList.toggle('active',(n.toLowerCase()===v)));
+  ['Teams','Lineups','Form','Leaders','Picks','Method'].forEach(n=>$('b'+n).classList.toggle('active',(n.toLowerCase()===v)));
   $('teamPickWrap').style.display = v==='lineups' ? 'block':'none';
   render();
 }
@@ -1609,7 +1608,6 @@ $('overlay').addEventListener('click',e=>{ if(e.target.id==='overlay') closePlay
 $('bTeams').onclick=()=>setView('teams');
 $('bLineups').onclick=()=>setView('lineups');
 $('bLeaders').onclick=()=>setView('leaders');
-$('bHot').onclick=()=>setView('hot');
 const FORM_PUBLIC=true;    // Form tab is public (user approved Oct 27); set false to hide it again except at #form
 if(FORM_PUBLIC||location.hash==='#form') $('bForm').style.display='';
 $('bForm').onclick=()=>setView('form');
