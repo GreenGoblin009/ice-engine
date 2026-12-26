@@ -64,7 +64,7 @@ def base_ok(ev):
     return vw["L50 venue"]["ok"] and ev["okc"] >= max(2, ev["avail"] - 1)
 
 
-L20_MIN = {"goals": 0.40, "assists": 0.55, "points": 0.65}   # last-20 route needs clearly hot form
+L20_MIN = {"goals": 0.50, "assists": 0.60, "points": 0.70}   # last-20 route needs clearly hot form
 
 
 def l20_ok(ev, stat):
