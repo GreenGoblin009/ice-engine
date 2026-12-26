@@ -88,12 +88,19 @@ def main():
             l20 = ev["l20"]
             via20 = not R.base_ok(ev)                      # qualified on the last-20 look only
             z = lambda v, k: (v[k] if v else None)
+            # every view the pattern shows up in: key, hits, games, longest miss run, rate (tonight's venue = Home/Away)
+            tv = []
+            for key, v in (("L50V", vw["L50 venue"]), ("L50A", vw["L50 all"]), ("SV", vw["Season venue"]), ("SA", vw["Season all"]),
+                           ("L20", l20 if R.l20_ok(ev, stat) else None)):
+                if v and (v["ok"] or key == "L20"):
+                    tv.append(dict(k=key, h=v["h"], n=v["n"], long=v["longest"], rate=round(v["rate"], 3)))
+            pv = max(tv, key=lambda t: (t["rate"], t["k"] == "L50V"))["k"] if tv else None   # the strongest look = where the screen opens
             found.append((ev["okc"], (v50 or l20)["rate"], dict(
                 pid=l["player_id"], name=l["player_name"], team=l["team"], opp=(g["home"] if not home else g["away"]), home=home,
                 slot=l["slot"], snum=l["slot_number"], pp=l["pp_unit"], price=(pr["price"] if pr else None), book=(pr["book"] if pr else None),
                 vh=z(v50, "h"), vn=z(v50, "n"), vlong=z(v50, "longest"), ah=z(va, "h"), an=z(va, "n"), along=z(va, "longest"),
                 sh=z(sv, "h"), sn=z(sv, "n"), slong=z(sv, "longest"),
-                th=z(l20, "h"), tn=z(l20, "n"), tlong=z(l20, "longest"), via20=via20, cur=ev["cur"], b2b=round(ev["b2b"], 2),
+                tv=tv, pv=pv, th=z(l20, "h"), tn=z(l20, "n"), tlong=z(l20, "longest"), via20=via20, cur=ev["cur"], b2b=round(ev["b2b"], 2),
                 okc=ev["okc"], avail=ev["avail"], a4=round(ev["a4"], 1), a10=round(ev["a10"], 1), s4=round(ev["s4"], 1), s10=round(ev["s10"], 1),
                 shots=ev["shots_ok"], glog=glog, nsea=nsea, ret=ret, off=off, back=back, last=str(prior[0]["game_date"])[:10])))
         found.sort(key=lambda t: (-t[0], -t[1]))

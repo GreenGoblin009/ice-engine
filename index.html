@@ -1384,15 +1384,23 @@ async function renderMethod(){
     t.push(`${p.slot==='pair'?'Pair':'Line'} ${p.snum||'-'}`);
     const lastTxt=p.last?new Date(p.last+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'}):'';
     const inj=p.ret?`<div class="fline" style="margin:2px 0 4px;"><b style="color:var(--red)">✚ RETURNING FROM INJURY</b> · ${p.off>=14?`last played ${lastTxt} (${p.off} days ago)`:`${p.back} ${p.back===1?'game':'games'} since coming back`}</div>`:'';
+    const TL={L50V:[p.home?'Home':'Away','Last 50'],L50A:['All games','Last 50'],SV:[p.home?'Home':'Away','Season'],SA:['All games','Season'],L20:['All games','Last 20']};
+    const tv=(p.tv||[]).slice(); const pri=tv.find(t=>t.k===p.pv)||tv[0];
+    const dsc=t=>({L50V:(p.home?'at home':'on the road')+', last 50',L50A:'in all games, last 50',SV:(p.home?'at home':'on the road')+' this season',SA:'in all games this season',L20:'in all games, last 20'}[t.k]);
+    const miss=n=>`${n} ${n===1?'game':'games'}`;
+    const tvLines=pri?`<div class="fline" style="color:var(--text)"><b>${M.stat} ${dsc(pri)}: ${pri.h} of ${pri.n}</b>, never more than ${miss(pri.long)} in a row without ${/^[aeiou]/.test(noun)?'an':'a'} ${noun}</div>`
+      +(tv.length>1?`<div class="fline">Also: ${tv.filter(t=>t!==pri).map(t=>TL[t.k][0]+' '+TL[t.k][1].toLowerCase()+' '+t.h+'/'+t.n).join(' · ')}</div>`:''):
+      (p.via20?`<div class="fline" style="color:var(--text)"><b>${M.stat} last 20 games: ${p.th} of ${p.tn}</b>, never more than ${miss(p.tlong)} in a row without ${/^[aeiou]/.test(noun)?'an':'a'} ${noun}</div>`
+      :`<div class="fline" style="color:var(--text)"><b>${M.stat} ${where}: ${p.vh} of ${p.vn}</b>, never more than ${miss(p.vlong)} in a row without ${/^[aeiou]/.test(noun)?'an':'a'} ${noun}</div><div class="fline">All games, last 50: ${p.ah}/${p.an} · This season: ${p.sh}/${p.sn}</div>`);
+    const sp=pri?(TL[pri.k][0]==='All games'?'Home+Away':TL[pri.k][0]): (p.via20?'Home+Away':(p.home?'Home':'Away'));
+    const wn=pri?TL[pri.k][1]:(p.via20?'Last 20':'Last 50');
     const shots=M.stat==='Goals'?`<div class="fline">Shot attempts ${p.a4} a game last 4 (${p.a10} last 10)</div>`:'';
-    return `<div class="prow" data-pid="${p.pid}" data-stat="${M.stat}" data-line="0.5" data-split="${p.via20?'Home+Away':(p.home?'Home':'Away')}" data-win="${p.via20?'Last 20':'Last 50'}"${p.price!=null?` data-odds="${p.price}"`:''}>
+    return `<div class="prow" data-pid="${p.pid}" data-stat="${M.stat}" data-line="0.5" data-split="${sp}" data-win="${wn}"${p.price!=null?` data-odds="${p.price}"`:''}>
       <div><div class="pname">${esc(p.name)}</div>${inj}
         <div class="pmeta"><b style="color:var(--text)">${esc(matchup(gm))}</b> · ${p.price!=null?`<b style="color:var(--text)">${fmtOdds(p.price)}</b> ${esc(bookShort(p.book))}`:'no price yet'}</div>
-        ${p.via20?`<div class="fline" style="color:var(--text)"><b>${M.stat} last 20 games: ${p.th} of ${p.tn}</b>, never more than ${p.tlong} ${p.tlong===1?'game':'games'} in a row without ${/^[aeiou]/.test(noun)?'an':'a'} ${noun}</div>
-        <div class="fline">${p.ah!=null?`All games, last 50: ${p.ah}/${p.an} · `:''}${p.sh!=null?`This season: ${p.sh}/${p.sn}`:''}</div>`:`<div class="fline" style="color:var(--text)"><b>${M.stat} ${where}: ${p.vh} of ${p.vn}</b>, never more than ${p.vlong} ${p.vlong===1?'game':'games'} in a row without ${/^[aeiou]/.test(noun)?'an':'a'} ${noun}</div>
-        <div class="fline">All games, last 50: ${p.ah}/${p.an} · This season: ${p.sh}/${p.sn}${p.th!=null?` · Last 20: ${p.th}/${p.tn}`:''}</div>`}${shots}
+        ${tvLines}${shots}
         <div class="fline">${t.join(' · ')}</div></div>
-      <div style="text-align:right;min-width:74px;"><div class="pbig" style="color:var(--green)">${p.via20?p.th+'/'+p.tn:p.vh+'/'+p.vn}</div><div class="psub">${p.via20?'LAST 20':p.home?'AT HOME':'ON THE ROAD'}</div>${rs?`<div style="margin-top:6px;font-weight:700;color:var(--${rs==='hit'?'green':'red'})">${rs==='hit'?'✓ HIT':'✗ MISS'}</div>`:''}</div></div>`;
+      <div style="text-align:right;min-width:74px;"><div class="pbig" style="color:var(--green)">${pri?pri.h+'/'+pri.n:(p.via20?p.th+'/'+p.tn:p.vh+'/'+p.vn)}</div><div class="psub">${(pri?TL[pri.k][0]:(p.via20?'All games':p.home?'Home':'Away')).toUpperCase()}</div><div class="psub">${(pri?TL[pri.k][1]:(p.via20?'Last 20':'Last 50')).toUpperCase()}</div>${rs?`<div style="margin-top:6px;font-weight:700;color:var(--${rs==='hit'?'green':'red'})">${rs==='hit'?'✓ HIT':'✗ MISS'}</div>`:''}</div></div>`;
   }).join(''):`<div class="empty">No ${esc(M.stat.toLowerCase())} players have the pattern today.</div>`;
   // daily record: every pick on the Method list, graded from final box scores
   const dayRows=(data.days||[]).slice().sort((a,b)=>a.date<b.date?1:-1).map(d=>{
