@@ -74,10 +74,7 @@ def main():
             if not pr or pr["price"] < MIN_PRICE:
                 continue
             off, back = layoff(prior, day)
-            if off >= LAYOFF_DAYS or (back is not None and back < MIN_BACK):
-                if stat == "goals":
-                    print(f"  skip {l['player_name']}: last played {off} days ago, {back if back is not None else '-'} games since a layoff")
-                continue
+            ret = off >= LAYOFF_DAYS or (back is not None and back < MIN_BACK)   # returning from injury: shown with a tick, kept out of auto picks
             g, home = gm[l["team"]]
             ev = R.evaluate(prior, stat, "H" if home else "R", cs)
             if not R.is_pick(ev, stat):
@@ -90,7 +87,7 @@ def main():
                 vh=v50["h"], vn=v50["n"], vlong=v50["longest"], ah=va["h"], an=va["n"], along=va["longest"],
                 sh=sv["h"], sn=sv["n"], slong=sv["longest"], cur=ev["cur"], b2b=round(ev["b2b"], 2),
                 okc=ev["okc"], avail=ev["avail"], a4=round(ev["a4"], 1), a10=round(ev["a10"], 1), s4=round(ev["s4"], 1), s10=round(ev["s10"], 1),
-                shots=ev["shots_ok"])))
+                shots=ev["shots_ok"], ret=ret, off=off, back=back, last=str(prior[0]["game_date"])[:10])))
         found.sort(key=lambda t: (-t[0], -t[1]))
         picks[label] = [f[2] for f in found]
         print(label, len(found), "picks;", ", ".join(p["name"] for p in picks[label][:5]))

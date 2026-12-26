@@ -1365,9 +1365,11 @@ async function renderMethod(){
     if(og) t.push(`vs ${esc(og.player_name)}${osv!=null?' '+osv.toFixed(3).replace(/^0/,''):''}`);
     if(p.pp) t.push(`<b class="${p.pp===1?'bl':''}">PP${p.pp}</b>`);
     t.push(`${p.slot==='pair'?'Pair':'Line'} ${p.snum||'-'}`);
+    const lastTxt=p.last?new Date(p.last+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'}):'';
+    const inj=p.ret?`<div class="fline" style="margin:2px 0 4px;"><b style="color:var(--red)">✚ RETURNING FROM INJURY</b> · ${p.off>=14?`last played ${lastTxt} (${p.off} days ago)`:`${p.back} ${p.back===1?'game':'games'} since coming back`}</div>`:'';
     const shots=M.stat==='Goals'?`<div class="fline">Shot attempts ${p.a4} a game last 4 (${p.a10} last 10)</div>`:'';
     return `<div class="prow" data-pid="${p.pid}" data-stat="${M.stat}" data-line="0.5" data-split="Home+Away" data-win="Season"${p.price!=null?` data-odds="${p.price}"`:''}>
-      <div><div class="pname">${esc(p.name)}</div>
+      <div><div class="pname">${esc(p.name)}</div>${inj}
         <div class="pmeta"><b style="color:var(--text)">${esc(matchup(gm))}</b> · ${p.price!=null?`<b style="color:var(--text)">${fmtOdds(p.price)}</b> ${esc(bookShort(p.book))}`:'no price yet'}</div>
         <div class="fline" style="color:var(--text)"><b>${M.stat} ${where}: ${p.vh} of ${p.vn}</b>, never more than ${p.vlong} ${p.vlong===1?'game':'games'} in a row without ${/^[aeiou]/.test(noun)?'an':'a'} ${noun}</div>
         <div class="fline">All games, last 50: ${p.ah}/${p.an} · This season: ${p.sh}/${p.sn}</div>${shots}

@@ -140,7 +140,8 @@ def main():
         mday = next((d for d in md["days"] if d["date"] == today), None)
         for label, mk in (("Points", "P"), ("Assists", "A"), ("Goals", "G")):
             for p_ in (mday["picks"].get(label, []) if mday else []):
-                mset.add((p_["name"], mk))
+                if not p_.get("ret"):          # a player back from an injury layoff is never auto-picked
+                    mset.add((p_["name"], mk))
     except Exception as e:
         print(f"No Method list ({e}); 2.0 needs it, so nothing is posted."); return
     if not mset:
