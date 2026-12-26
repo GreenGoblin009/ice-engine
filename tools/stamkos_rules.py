@@ -51,7 +51,8 @@ def evaluate(prior, stat, venue, season):
     avail = sum(1 for x in views.values() if x)
     cur = v["cur"] if v else None
     atcap = bool(v) and cur >= 1 and cur >= (views["L50 venue"] or v)["cap"] - 1
-    return dict(views=views, okc=okc, avail=avail, cur=cur, b2b=(v["b2b"] if v else None), shots_ok=shots_ok,
+    l20 = view(vals(prior[:20]), mr)
+    return dict(l20=l20, views=views, okc=okc, avail=avail, cur=cur, b2b=(v["b2b"] if v else None), shots_ok=shots_ok,
                 sog_ok=s4 >= 2.0, a2=a2, a4=a4, a10=a10, s4=s4, s10=s10, atcap=atcap)
 
 
@@ -61,6 +62,12 @@ def base_ok(ev):
     if not (vw["L50 all"] and vw["L50 venue"]):
         return False
     return vw["L50 venue"]["ok"] and ev["okc"] >= max(2, ev["avail"] - 1)
+
+
+def l20_ok(ev):
+    """Recent-form gate: last 20 games (all games) is itself a perfect look - decent rate, no drought past his rhythm."""
+    v = ev.get("l20")
+    return bool(v) and v["ok"]
 
 
 def rest_ok(ev, stat):
@@ -74,7 +81,7 @@ def rest_ok(ev, stat):
 
 
 def is_pick(ev, stat):
-    return base_ok(ev) and rest_ok(ev, stat)
+    return (base_ok(ev) or l20_ok(ev)) and rest_ok(ev, stat)
 
 
 def score(ev):

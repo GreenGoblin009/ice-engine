@@ -1355,10 +1355,11 @@ S.method=S.method||{stat:'Goals'};
 const METHOD_NOUN={Goals:'goal',Assists:'assist',Points:'point'};
 const fmtShort=ds=>new Date(ds+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'});
 function trendScreen(p,M,noun,results){
-  const tab=M.tab||(p.home?'H':'R'), win=M.win||'L50';
+  const tab=M.tab||(p.via20?'A':p.home?'H':'R'), win=M.win||(p.via20?'L20':'L50');
   let g=(p.glog||'').match(/[HR][01]/g)||[];
   g=g.map(x=>({h:x[0]==='H',x:x[1]==='1'}));
   if(win==='S') g=g.slice(0,p.nsea!=null?p.nsea:g.length);
+  if(win==='L20') g=g.slice(0,20);
   const sub=tab==='A'?g:g.filter(x=>x.h===(tab==='H'));          // newest first
   const n=sub.length, h=sub.filter(x=>x.x).length;
   let long=0,run=0; sub.slice().reverse().forEach(x=>{ if(x.x) run=0; else{run++; long=Math.max(long,run);} });
@@ -1375,13 +1376,13 @@ function trendScreen(p,M,noun,results){
       <div class="fline">Most games in a row without ${/^[aeiou]/.test(noun)?'an':'a'} ${noun}: <b style="color:var(--text)">${long}</b></div>
       <div class="fline">${since===0?'<b class="a">Hit last game</b>':since<0?'No '+noun+' in this stretch':since+(since===1?' game':' games')+' since last '+noun}</div>
       <div style="margin-top:12px;line-height:0;">${strip}</div>
-      <div class="muted small" style="margin-top:6px;">Oldest to newest, green = ${noun}. ${win==='L50'?'Last 50 games':'This season'}.</div></div>`
+      <div class="muted small" style="margin-top:6px;">Oldest to newest, green = ${noun}. ${win==='L20'?'Last 20 games':win==='L50'?'Last 50 games':'This season'}.</div></div>`
     :`<div class="empty">Game-by-game detail fills in with the next refresh of today's picks.</div>`;
   return `<button id="mBack" style="margin-bottom:10px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);">‹ Back to ${esc(M.stat)}</button>
     <div class="card"><div class="pname" style="font-size:20px;">${esc(p.name)}</div>${inj}
     <div class="pmeta">${esc(p.team)} vs ${esc(p.opp)} · ${p.price!=null?'<b style="color:var(--text)">'+fmtOdds(p.price)+'</b>':''} ${rs?(rs==='hit'?'· <b style="color:var(--green)">✓ HIT</b>':'· <b style="color:var(--red)">✗ MISS</b>'):''}</div></div>
     <div style="display:flex;gap:6px;margin-top:10px;">${tb('H','HOME')}${tb('R','AWAY')}${tb('A','ALL')}</div>
-    <div style="display:flex;gap:6px;margin-top:6px;">${wb('L50','Last 50')}${wb('S','This season')}</div>${body}`;
+    <div style="display:flex;gap:6px;margin-top:6px;">${wb('L20','Last 20')}${wb('L50','Last 50')}${wb('S','This season')}</div>${body}`;
 }
 async function renderMethod(){
   const M=S.method;
@@ -1426,10 +1427,11 @@ async function renderMethod(){
     return `<div class="prow mrow" data-mpid="${p.pid}">
       <div><div class="pname">${esc(p.name)}</div>${inj}
         <div class="pmeta"><b style="color:var(--text)">${esc(matchup(gm))}</b> · ${p.price!=null?`<b style="color:var(--text)">${fmtOdds(p.price)}</b> ${esc(bookShort(p.book))}`:'no price yet'}</div>
-        <div class="fline" style="color:var(--text)"><b>${M.stat} ${where}: ${p.vh} of ${p.vn}</b>, never more than ${p.vlong} ${p.vlong===1?'game':'games'} in a row without ${/^[aeiou]/.test(noun)?'an':'a'} ${noun}</div>
-        <div class="fline">All games, last 50: ${p.ah}/${p.an} · This season: ${p.sh}/${p.sn}</div>${shots}
+        ${p.via20?`<div class="fline" style="color:var(--text)"><b>${M.stat} last 20 games: ${p.th} of ${p.tn}</b>, never more than ${p.tlong} ${p.tlong===1?'game':'games'} in a row without ${/^[aeiou]/.test(noun)?'an':'a'} ${noun}</div>
+        <div class="fline">${p.ah!=null?`All games, last 50: ${p.ah}/${p.an} · `:''}${p.sh!=null?`This season: ${p.sh}/${p.sn}`:''}</div>`:`<div class="fline" style="color:var(--text)"><b>${M.stat} ${where}: ${p.vh} of ${p.vn}</b>, never more than ${p.vlong} ${p.vlong===1?'game':'games'} in a row without ${/^[aeiou]/.test(noun)?'an':'a'} ${noun}</div>
+        <div class="fline">All games, last 50: ${p.ah}/${p.an} · This season: ${p.sh}/${p.sn}${p.th!=null?` · Last 20: ${p.th}/${p.tn}`:''}</div>`}${shots}
         <div class="fline">${t.join(' · ')}</div><div class="fline" style="color:var(--blue,#5aa9ff)">Tap for the Home / Away / All trend ›</div></div>
-      <div style="text-align:right;min-width:74px;"><div class="pbig" style="color:var(--green)">${p.vh}/${p.vn}</div><div class="psub">${p.home?'AT HOME':'ON THE ROAD'}</div>${rs?`<div style="margin-top:6px;font-weight:700;color:var(--${rs==='hit'?'green':'red'})">${rs==='hit'?'✓ HIT':'✗ MISS'}</div>`:''}</div></div>`;
+      <div style="text-align:right;min-width:74px;"><div class="pbig" style="color:var(--green)">${p.via20?p.th+'/'+p.tn:p.vh+'/'+p.vn}</div><div class="psub">${p.via20?'LAST 20':p.home?'AT HOME':'ON THE ROAD'}</div>${rs?`<div style="margin-top:6px;font-weight:700;color:var(--${rs==='hit'?'green':'red'})">${rs==='hit'?'✓ HIT':'✗ MISS'}</div>`:''}</div></div>`;
   }).join(''):`<div class="empty">No ${esc(M.stat.toLowerCase())} players have the pattern today.</div>`;
   // daily record: every pick on the Method list, graded from final box scores
   const dayRows=(data.days||[]).slice().sort((a,b)=>a.date<b.date?1:-1).map(d=>{
@@ -1669,7 +1671,7 @@ document.addEventListener('click',e=>{
   const tl=e.target.closest('.tlink'); if(tl){ openTeam(tl.dataset.tm, tl.dataset.opp); return; }
   const gc=e.target.closest('.game-card'); if(gc){ gc.classList.toggle('open'); return; }
   const j=e.target.closest('.jersey-card'); if(j&&j.dataset.pid){ openPlayer(+j.dataset.pid); return; }
-  const mr=e.target.closest('.mrow'); if(mr){ S.method.open=mr.dataset.mpid; S.method.tab=null; S.method.win='L50'; renderMethod(); window.scrollTo(0,0); return; }
+  const mr=e.target.closest('.mrow'); if(mr){ S.method.open=mr.dataset.mpid; S.method.tab=null; S.method.win=null; renderMethod(); window.scrollTo(0,0); return; }
   const pr=e.target.closest('.prow'); if(pr){ openPlayer(+pr.dataset.pid, pr.dataset.stat, pr.dataset.line!=null?+pr.dataset.line:null, pr.dataset.odds, pr.dataset.split, pr.dataset.vs, pr.dataset.win); return; }
 });
 $('overlay').addEventListener('click',e=>{ if(e.target.id==='overlay') closePlayer(); });

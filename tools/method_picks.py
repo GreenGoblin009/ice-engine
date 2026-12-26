@@ -85,11 +85,15 @@ def main():
             glog = "".join(("H" if x.get("home_road") == "H" else "R") + ("1" if x[st] > 0 else "0") for x in l50)   # newest first
             nsea = sum(1 for x in l50 if x.get("season") == cs)
             v50, va, sv = vw["L50 venue"], vw["L50 all"], (vw["Season venue"] or vw["Season all"])
-            found.append((ev["okc"], v50["rate"], dict(
+            l20 = ev["l20"]
+            via20 = not R.base_ok(ev)                      # qualified on the last-20 look only
+            z = lambda v, k: (v[k] if v else None)
+            found.append((ev["okc"], (v50 or l20)["rate"], dict(
                 pid=l["player_id"], name=l["player_name"], team=l["team"], opp=(g["home"] if not home else g["away"]), home=home,
                 slot=l["slot"], snum=l["slot_number"], pp=l["pp_unit"], price=(pr["price"] if pr else None), book=(pr["book"] if pr else None),
-                vh=v50["h"], vn=v50["n"], vlong=v50["longest"], ah=va["h"], an=va["n"], along=va["longest"],
-                sh=sv["h"], sn=sv["n"], slong=sv["longest"], cur=ev["cur"], b2b=round(ev["b2b"], 2),
+                vh=z(v50, "h"), vn=z(v50, "n"), vlong=z(v50, "longest"), ah=z(va, "h"), an=z(va, "n"), along=z(va, "longest"),
+                sh=z(sv, "h"), sn=z(sv, "n"), slong=z(sv, "longest"),
+                th=z(l20, "h"), tn=z(l20, "n"), tlong=z(l20, "longest"), via20=via20, cur=ev["cur"], b2b=round(ev["b2b"], 2),
                 okc=ev["okc"], avail=ev["avail"], a4=round(ev["a4"], 1), a10=round(ev["a10"], 1), s4=round(ev["s4"], 1), s10=round(ev["s10"], 1),
                 shots=ev["shots_ok"], glog=glog, nsea=nsea, ret=ret, off=off, back=back, last=str(prior[0]["game_date"])[:10])))
         found.sort(key=lambda t: (-t[0], -t[1]))
