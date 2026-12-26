@@ -1335,97 +1335,46 @@ async function renderPicks(){
 }
 
 
-/* ============ METHOD: the user's five-check pick method, tested on two seasons (reports/method_backtest.md) ============ */
-// Checks: 1 pattern ALL (last 10 at/over the bar, last 20 backing it); 2 pattern at tonight's venue (home or away, last 10 there);
-// 3 shot attempts last 10 (F 4.5+, D 4.0+); 4 line position, proxied by ice time (F 15.5+ min, D 21+ min); 5 ice time holding (last 5 >= last 20).
-// Goals count checks 3-5 only: in the backtest the two pattern checks did nothing for goals (hot goal patterns fade).
-S.method=S.method||{stat:'Points',min:4,price:'any'};
-const METHOD_BAR={Points:5,Assists:4,Goals:3};
-const METHOD_NOTE={Points:'Backtest, two seasons: all five checks hit 60.4% vs 57.1% expected (4+ of 5: 58.1% vs 55.0%). Players passing none hit 3 points under.',
-  Assists:'Backtest, two seasons: all five checks hit 46.1% vs 43.2% expected. Attempts, line and ice time alone: +4.1 points.',
-  Goals:'Backtest, two seasons: attempts, line and ice time hit 27.2% vs 25.0% expected, fair price about +270. Pattern checks are shown but not counted: they did nothing for goals.'};
+/* ============ METHOD: daily picks from the Stamkos read (tools/method_picks.py -> picks/method_picks.json) ============ */
+// A pick has a steady scoring rhythm: its longest run of missed games never runs past what its own scoring rate allows
+// (cap = 1.5x its average gap), checked over the last 50 games and this season, overall and at tonight's venue.
+// Goals: must have missed last game. Assists/points: skips a player who just hit and rarely repeats.
+S.method=S.method||{stat:'Goals'};
+const METHOD_NOUN={Goals:'goal',Assists:'assist',Points:'point'};
 async function renderMethod(){
-  const M=S.method, gs=dayGames(), goals=M.stat==='Goals', top=goals?3:5;
-  if(M.min>top) M.min=top;
-  const minOpts=goals?[[3,'All three'],[2,'2 or more'],[0,'Any']]:[[5,'All five'],[4,'4 or more'],[3,'3 or more'],[0,'Any']];
-  const controls=`<div class="lgrid">
-    <div><label>Stat</label><select id="mStat">${['Points','Assists','Goals'].map(x=>`<option ${x===M.stat?'selected':''}>${x}</option>`).join('')}</select></div>
-    <div><label>Checks passed</label><select id="mMin">${minOpts.map(([v,t])=>`<option value="${v}" ${v===M.min?'selected':''}>${t}</option>`).join('')}</select></div>
-    <div style="grid-column:1/3;"><label>Price</label><select id="mPrice">${[['any','Any price'],['safe','−130 or better'],['plus','+100 or longer'],['plus260','+260 or longer']].map(([v,t])=>`<option value="${v}" ${v===M.price?'selected':''}>${t}</option>`).join('')}</select></div></div>`;
-  const wire=()=>{ $('mStat').onchange=e=>{M.stat=e.target.value;renderMethod();}; $('mMin').onchange=e=>{M.min=+e.target.value;renderMethod();}; $('mPrice').onchange=e=>{M.price=e.target.value;renderMethod();}; };
-  if(!gs.length){ $('view').innerHTML=controls+`<div class="empty">${dayGamesAll().length?'Every game is hidden. Tap a game above, or Show all.':'No games on this day.'}</div>`; wire(); return; }
-  const {sk,prevTeams}=await formSkaters(gs);
+  const M=S.method;
+  const controls=`<div class="lgrid"><div style="grid-column:1/3;"><label>Stat</label><select id="mStat">${['Points','Goals','Assists'].map(x=>`<option ${x===M.stat?'selected':''}>${x}</option>`).join('')}</select></div></div>`;
+  const wire=()=>{ const el=$('mStat'); if(el) el.onchange=e=>{M.stat=e.target.value;renderMethod();}; };
+  $('view').innerHTML=controls+'<div class="empty">Loading Method picks…</div>'; wire();
+  let data=null;
+  try{ const r=await fetch('picks/method_picks.json',{cache:'no-store'}); if(r.ok) data=await r.json(); }catch(e){}
   if(S.view!=='method') return;
-  if(!sk.length){ $('view').innerHTML=controls+'<div class="empty">The Method list fills in once lineups are posted.</div>'; wire(); return; }
-  const need=sk.map(x=>x.player_id).filter(id=>!S.logCache.has(id));
-  if(need.length){ $('view').innerHTML=controls+`<div class="empty">Loading real game logs for ${need.length} players (first time only)…</div>`; wire(); await loadLogs(need); if(S.view!=='method') return; }
-  const mk={Goals:'player_goal_scorer_anytime',Points:'player_points',Assists:'player_assists'}[M.stat];
-  const best=new Map(); (S.odds||[]).forEach(o=>{ if(o.market===mk&&+o.line===0.5&&o.player_id){ const b=best.get(o.player_id); if(!b||o.price>b.price) best.set(o.player_id,{price:o.price,book:o.book}); } });
+  const day=data&&(data.days||[]).find(d=>d.date===S.day);
+  if(!day){ $('view').innerHTML=controls+`<div class="empty">No Method picks for ${esc(S.day)} yet. They post once lineups and prices are in (late morning and again mid-afternoon ET).</div>`; wire(); return; }
+  const gs=dayGames();
+  if(gs.length){ try{ await formSkaters(gs); }catch(e){} }
+  if(S.view!=='method') return;
+  const noun=METHOD_NOUN[M.stat];
   const bookShort=b=>({DraftKings:'DK',FanDuel:'FD',BetMGM:'MGM','BetOnline.ag':'BetOnline',Bovada:'Bovada'}[b]||b);
-  const bar=METHOD_BAR[M.stat], avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null;
-  // model chance: same role-pool shrink as the Form tab (his season-long rate mixed with the rate of players in his ice-time role)
-  const pool={}, tot={o:0,n:0}, info=new Map();
-  sk.forEach(l=>{ const logs=S.logCache.get(l.player_id)||[]; const h=hitStats(logs,M.stat,0.5); const pos=(S.players.get(l.player_id)||{}).pos||'F'; const bk=roleBucket(pos,avgToiMin(logs)); info.set(l.player_id,{h,bk}); tot.o+=h.over; tot.n+=h.n; if(bk){ const q=pool[bk]||(pool[bk]={o:0,n:0,c:0}); q.o+=h.over; q.n+=h.n; q.c++; } });
-  const allRate=tot.n?tot.o/tot.n:0.3, poolRate=bk=>(bk&&pool[bk]&&pool[bk].c>=8)?pool[bk].o/pool[bk].n:allRate;
-  let rows=sk.map(l=>{
-    const logs=S.logCache.get(l.player_id)||[];
-    const gm=dayGames().find(g=>g.away===l.team||g.home===l.team); if(!gm) return null;
-    const home=gm.home===l.team, opp=home?gm.away:gm.home;
-    const pos=(S.players.get(l.player_id)||{}).pos||'F', isD=pos==='D';
-    const gFull=logs.filter(x=>statVal(x,M.stat)!=null);
-    if(gFull.length<20) return null;
-    const seq=gFull.slice(0,20).map(x=>statVal(x,M.stat)>0.5?1:0);   // newest first
-    const l10=seq.slice(0,10).reduce((a,b)=>a+b,0), l20=seq.reduce((a,b)=>a+b,0);
-    const vAll=gFull.filter(x=>x.home_road===(home?'H':'R')), vseq=vAll.slice(0,10).map(x=>statVal(x,M.stat)>0.5?1:0), vh=vseq.reduce((a,b)=>a+b,0);
-    const at=logs.slice(0,10).filter(x=>x.shot_attempts!=null), atpg=avg(at.map(x=>x.shot_attempts));
-    const toi=logs.filter(x=>x.toi).map(x=>toiMinutes(x.toi));
-    const t10=avg(toi.slice(0,10)), t5=avg(toi.slice(0,5)), t20=avg(toi.slice(0,20));
-    const c=[ l10>=bar&&l20>=2*bar-1, vseq.length>=6&&vh/vseq.length>=bar/10, at.length>=8&&atpg>=(isD?4.0:4.5), t10!=null&&t10>=(isD?21:15.5), t5!=null&&t20!=null&&t5>=t20 ];
-    const n=goals?(c[2]+c[3]+c[4]):c.filter(Boolean).length;
-    let now=0; for(const v of seq){ if(v) break; now++; }
-    let hitRun=0; for(const v of seq){ if(!v) break; hitRun++; }
-    let longest=0, run=0; seq.forEach(v=>{ run=v?0:run+1; longest=Math.max(longest,run); });
-    const pa=patPeriod(seq), pv=vseq.length>=12?patPeriod(vseq):null;
-    const pc=best.get(l.player_id);
-    const inf=info.get(l.player_id), mc=modelChance(l.player_id,M.stat,0.5,opp)??(inf&&inf.h.n?(inf.h.over+SHRINK_K*poolRate(inf.bk))/(inf.h.n+SHRINK_K):null);
-    const og=S.lineups.find(x=>x.team===opp&&x.slot==='goalie'&&x.slot_number===1), osv=og&&og.player_id?S.goalieSV.get(og.player_id):null;
-    return {l,gm,home,opp,isD,seq,l10,l20,vseq,vh,atpg,at:at.length,t10,t5,t20,c,n,now,hitRun,longest,pa,pv,pc,mc,og,osv};
-  }).filter(Boolean);
-  rows=rows.filter(r=>r.n>=M.min);
-  if(M.price==='safe') rows=rows.filter(r=>r.pc&&r.pc.price>=-130);
-  else if(M.price==='plus') rows=rows.filter(r=>r.pc&&r.pc.price>=100);
-  else if(M.price==='plus260') rows=rows.filter(r=>r.pc&&r.pc.price>=260);
-  rows.sort((a,b)=>(b.n-a.n)||((b.mc||0)-(a.mc||0)));
-  const total=rows.length; rows=rows.slice(0,150);
-  const chip=(ok,txt,counted=true)=>`<span class="${ok?'ok':'no'}"${counted?'':' style="opacity:.45"'}>${ok?'✓':'✗'} ${txt}</span>`;
-  const list=rows.length?rows.map(r=>{
-    const chips=[
-      chip(r.c[0],`Pattern ${r.l10}/10 · ${r.l20}/20`,!goals),
-      chip(r.c[1],`${r.home?'Home':'Away'} ${r.vh}/${r.vseq.length}`,!goals),
-      chip(r.c[2],`Attempts ${r.atpg!=null?r.atpg.toFixed(1):'-'}`),
-      chip(r.c[3],`${r.l.slot==='pair'?'Pair':'Line'} ${r.l.slot_number||'-'} · ${r.t10!=null?r.t10.toFixed(1):'-'} min`),
-      chip(r.c[4],`TOI ${r.t5!=null?r.t5.toFixed(1):'-'} vs ${r.t20!=null?r.t20.toFixed(1):'-'}`)].join('');
+  const picks=(day.picks[M.stat]||[]).filter(p=>gs.some(g=>g.away===p.team||g.home===p.team));
+  const note=`<details class="more" style="margin:0 0 10px;"><summary>Picks update as lineups and prices change. Tap for how they are chosen.</summary><div class="muted small" style="margin-top:6px;">A pick has a steady scoring rhythm: the longest run of games it has missed in a row never runs past what its own scoring rate allows. That is checked over the last 50 games and this season, overall and at tonight's venue (home or away). Goals must have missed their last game. Assists and points skip a player who just hit and rarely repeats. Shot attempts are only used to rank. Updated ${esc((day.updated||'').slice(11,16))} UTC.</div></details>`;
+  const list=picks.length?picks.map(p=>{
+    const gm=gs.find(g=>g.away===p.team||g.home===p.team);
+    const og=S.lineups.find(x=>x.team===p.opp&&x.slot==='goalie'&&x.slot_number===1), osv=og&&og.player_id?S.goalieSV.get(og.player_id):null;
+    const be=impliedProb(p.price), ven=p.home?'Home':'Away';
+    const since=p.cur===0?`<b class="a">Hit last game</b>`:`${p.cur} ${p.cur===1?'game':'games'} since last ${noun}`;
     const t=[];
-    if(r.hitRun>=3) t.push(`<b class="a">${r.hitRun} HITS IN A ROW</b>`); else if(r.now>=3) t.push(`<b class="a">${r.now} MISSES IN A ROW</b>`);
-    t.push(`longest miss run ${r.longest} in last 20`);
-    if(r.pa) t.push(`<b class="bl">${r.pa.p}-GAME CYCLE ${Math.round(r.pa.fit*100)}%${r.pa.next?' says HIT':' says MISS'}</b>`);
-    if(r.pv) t.push(`<b class="${r.pv.next?'g':'a'}">${r.home?'HOME':'AWAY'} CYCLE ${r.pv.next?'AGREES':'DISAGREES'}</b>`);
-    if(r.l.pp_unit) t.push(`<b class="${r.l.pp_unit===1?'bl':''}">PP${r.l.pp_unit}</b>`);
-    if(r.og) t.push(`vs ${esc(r.og.player_name)}${r.osv!=null?' '+r.osv.toFixed(3).replace(/^0/,''):''}`);
-    const pc=r.pc, be=pc?impliedProb(pc.price):null;
-    const col=r.n===top?'var(--green)':r.n>=top-1?'var(--amber)':'var(--red)';
-    const bars=r.seq.slice().reverse().map(v=>`<i class="${v?'y':''}"></i>`).join('');
-    return `<div class="prow" data-pid="${r.l.player_id}" data-stat="${M.stat}" data-line="0.5" data-split="Home+Away" data-win="Season"${pc?` data-odds="${pc.price}"`:''}>
-      <div><div class="pname">${esc(r.l.player_name)}</div>
-        <div class="pmeta"><b style="color:var(--text)">${esc(matchup(r.gm))}</b> · ${pc?`<b style="color:var(--text)">${fmtOdds(pc.price)}</b> ${esc(bookShort(pc.book))} · break-even ${Math.round(be*100)}%`:'no line yet'}</div>
-        <div class="fbar">${bars}</div>
-        <div class="mchips">${chips}</div>
-        <div class="fline">${t.join(' · ')}</div></div>
-      <div style="text-align:right;min-width:74px;"><div class="pbig" style="color:${col}">${r.n}/${top}</div><div class="psub">CHECKS</div>${r.mc!=null?`<div class="muted small" style="margin-top:4px;">model ${Math.round(r.mc*100)}%</div>`:''}</div></div>`;
-  }).join(''):'<div class="empty">No players pass that many checks yet. Lower the number of checks or widen the price.</div>';
-  const banner=prevTeams.length?`<div class="muted small" style="margin:0 0 10px;">Lineups not posted yet for ${esc(prevTeams.join(', '))}. Showing each of those teams' most recent lineup, so a scratch or line change is possible.</div>`:'';
-  const note=`<details class="more" style="margin:0 0 10px;"><summary>${esc(METHOD_NOTE[M.stat])} Tap for details.</summary><div class="muted small" style="margin-top:6px;">Five checks per player: (1) Pattern: last 10 at or over the bar (${bar} of 10 for ${M.stat.toLowerCase()}) with the last 20 backing it; (2) the same bar in his last 10 games at tonight's venue, home or away; (3) shot attempts per game over the last 10 (forwards 4.5+, defensemen 4.0+); (4) line position, measured by ice time over the last 10 (forwards 15.5+ min, defensemen 21+ min); (5) ice time holding: last 5 games not below his last 20. Line position is an ice-time stand-in for the backtest; the actual line and power-play unit are shown on each card. These are hit rates, not profit: the backtest had no prices. Cycles are shown for reading patterns and are not counted. Showing ${rows.length} of ${total}.</div></details>`;
-  $('view').innerHTML=controls+banner+note+list; wire();
+    if(p.pp) t.push(`<b class="${p.pp===1?'bl':''}">PP${p.pp}</b>`);
+    t.push(`${p.slot==='pair'?'Pair':'Line'} ${p.snum||'-'}`);
+    if(og) t.push(`vs ${esc(og.player_name)}${osv!=null?' '+osv.toFixed(3).replace(/^0/,''):''}`);
+    return `<div class="prow" data-pid="${p.pid}" data-stat="${M.stat}" data-line="0.5" data-split="Home+Away" data-win="Season" data-odds="${p.price}">
+      <div><div class="pname">${esc(p.name)}</div>
+        <div class="pmeta"><b style="color:var(--text)">${esc(matchup(gm))}</b> · <b style="color:var(--text)">${fmtOdds(p.price)}</b> ${esc(bookShort(p.book))} · break-even ${Math.round(be*100)}%</div>
+        <div class="fline">${ven} ${p.vh}/${p.vn}, longest miss ${p.vlong} · last 50 ${p.ah}/${p.an}, longest miss ${p.along} · season ${p.sh}/${p.sn}, longest ${p.slong}</div>
+        <div class="fline">${since} · attempts ${p.a4} last 4 vs ${p.a10} last 10 · shots ${p.s4} vs ${p.s10} · ${t.join(' · ')}</div></div>
+      <div style="text-align:right;min-width:74px;"><div class="pbig" style="color:var(--green)">${p.vh}/${p.vn}</div><div class="psub">${ven.toUpperCase()} LAST 50</div></div></div>`;
+  }).join(''):`<div class="empty">No ${esc(M.stat.toLowerCase())} picks today. Nothing passed, and the list is not padded.</div>`;
+  $('view').innerHTML=controls+note+list; wire();
 }
 
 /* ============ LADDER CHALLENGE: separate 7-day rollover, from picks/ladder.json ============ */

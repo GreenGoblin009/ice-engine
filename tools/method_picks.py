@@ -14,7 +14,7 @@ import stamkos_rules as R  # noqa
 COLS = "player_id,game_id,season,game_date,home_road,goals,assists,points,sog,shot_attempts"
 MARKET = {"goals": "player_goal_scorer_anytime", "assists": "player_assists", "points": "player_points"}
 LABEL = {"points": "Points", "goals": "Goals", "assists": "Assists"}
-BAND = {"goals": (195, 520), "assists": (-130, 350), "points": (-170, 160)}   # price bands (american odds)
+BAND = {"goals": (190, 520), "assists": (-130, 350), "points": (-170, 160)}   # price bands (american odds)
 TOP = 8
 EXCLUDE_TEAMS = {"NYI"}      # user does not bet the Islanders
 OUT = "picks/method_picks.json"

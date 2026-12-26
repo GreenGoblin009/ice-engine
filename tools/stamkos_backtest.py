@@ -55,6 +55,9 @@ def run(prev, cur):
                     if R.rest_ok(ev, col) and ev["shots_ok"]:
                         add(col, "D. C + shot attempts decent (L4 vs L10)", season, hit, base)
                         days[col].add(row["game_date"])
+                    if R.rest_ok(ev, col) and ev["atcap"]:
+                        add(col, "F. C + at his cap (misses now >= cap-1, 'due')", season, hit, base)
+                        if ev["shots_ok"]: add(col, "G. F + shot attempts decent", season, hit, base)
                     if ev["okc"] == ev["avail"] and ev["avail"] >= 3 and R.rest_ok(ev, col):
                         add(col, "E. C + perfect in every view", season, hit, base)
                 if not b:
