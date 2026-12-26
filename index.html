@@ -1301,7 +1301,16 @@ async function renderPicks(){
     data=await r.json();
   }catch(e){ if(S.view==='picks') $('view').innerHTML=`<div class="err">Couldn't load picks (${esc(e.message)}).</div>`; return; }
   if(S.view!=='picks') return;
-  const days=(data.days||[]).slice().sort((a,b)=>a.date<b.date?-1:1);
+  const allDays=(data.days||[]).slice().sort((a,b)=>a.date<b.date?-1:1);
+  // Two separate records. Ice Engine 1.0 (Oct 31 to Dec 26, 2026) is paused; Ice Engine 2.0 records points, goals and assists from Dec 26 on.
+  const eng=S.picksEng||'2.0';
+  const engOf=(s,d)=>s.engine||(d.date>='2026-12-27'?'2.0':'1.0');
+  const days=allDays.map(d=>({...d,slips:(d.slips||[]).filter(s=>engOf(s,d)===eng)})).filter(d=>d.slips.length);
+  const fmtD=ds=>new Date(ds+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'});
+  const tog=`<div class="view-toggle" style="margin:0 0 10px;"><button id="eng2" class="${eng==='2.0'?'active':''}">Ice Engine 2.0 · LIVE</button><button id="eng1" class="${eng==='1.0'?'active':''}">1.0 · PAUSED</button></div>`;
+  const engBanner=eng==='2.0'
+    ?`<div class="muted small" style="margin:0 0 10px;"><b style="color:var(--text)">ICE ENGINE 2.0</b> · recording since Dec 26, 2026 · Points, Goals and Assists. A pick has to pass the formula and be on the Method list.</div>`
+    :`<div class="muted small" style="margin:0 0 10px;"><b style="color:var(--text)">ICE ENGINE 1.0</b> · ${days.length?fmtD(days[0].date)+' to '+fmtD(days[days.length-1].date)+', 2026':'no picks'} · <b style="color:var(--amber)">RECORDING PAUSED</b>. This is the final 1.0 record; picks still pending will settle.</div>`;
   const real=days.flatMap(d=>(d.slips||[]).filter(s=>!s.placeholder));
   const st=s=>SLIP_STATUS.includes(s)?s:'pending';
   const card=s=>{
@@ -1316,12 +1325,12 @@ async function renderPicks(){
   const label=d=>new Date(d.date+'T12:00:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
   const fold=(d,title,isOpen)=>`<details class="dayfold"${isOpen?' open':''}><summary>${title}</summary>${(d.slips||[]).map(card).join('')||'<div class="empty">No picks for this day.</div>'}</details>`;
   const disc='<details class="more" style="margin:0 0 10px;"><summary><b>Tail at your own discretion.</b> Tap for details.</summary><div class="muted small" style="margin-top:6px;">These are projections from a small sample, not advice. Straight bets only. Points, goals and assists are tracked separately. Everything here is unofficial.</div></details>';
-  const wait=(cur&&cur.date!==today)?'<div class="empty">Tonight\'s picks post after lineups are confirmed (usually 2 to 3 PM ET).</div>':'';
-  const tonight=disc+wait+(cur?fold(cur,cur.date===today?'TONIGHT':esc(label(cur).toUpperCase()),true):'<div class="empty">No picks yet.</div>');
+  const wait=(eng==='2.0'&&cur&&cur.date!==today)?'<div class="empty">Tonight\'s picks post after lineups are confirmed (usually 2 to 3 PM ET).</div>':'';
+  const tonight=disc+wait+(cur?fold(cur,(eng==='2.0'&&cur.date===today)?'TONIGHT':esc(label(cur).toUpperCase()),true):'<div class="empty">No picks yet.</div>');
   const past=days.filter(d=>d!==cur).reverse();
   const earlier=past.map(d=>fold(d,esc(label(d).toUpperCase()),false)).join('');
   // track record: hits and misses by slip type; pending counted as open, void left out
-  const by=new Map();
+  const by=new Map(); if(eng==='2.0') ['Points','Goals','Assists'].forEach(t=>by.set(t,{n:0,hit:0,miss:0,pend:0}));
   real.forEach(s=>{
     const m=((s.legs&&s.legs[0]&&s.legs[0].market)||'').toLowerCase();
     const t=m.includes('goal')?'Goals':m.includes('ast')?'Assists':m.includes('pt')?'Points':(s.type||'Other'); if(!by.has(t)) by.set(t,{n:0,hit:0,miss:0,pend:0});
@@ -1333,7 +1342,8 @@ async function renderPicks(){
     return `<tr><td>${esc(t)}</td><td>${r.hit}</td><td>${r.miss}</td><td>${settled?Math.round(r.hit/settled*100)+'%':'—'}</td></tr>`;
   }).join('');
   const record=`<div class="section-label">TRACK RECORD</div>${rows?`<div class="card" style="overflow-x:auto;"><table class="gl"><thead><tr><th>Market</th><th>Hits</th><th>Misses</th><th>Hit rate</th></tr></thead><tbody>${rows}</tbody></table><div class="muted small" style="margin-top:8px;">Points, goals and assists are tracked separately. Games still in progress are not counted until they finish. Small sample.</div></div>`:'<div class="empty">No picks entered yet.</div>'}`;
-  $('view').innerHTML=tonight+earlier+record;
+  $('view').innerHTML=tog+engBanner+tonight+earlier+record;
+  $('eng2').onclick=()=>{S.picksEng='2.0';renderPicks();}; $('eng1').onclick=()=>{S.picksEng='1.0';renderPicks();};
 }
 
 
