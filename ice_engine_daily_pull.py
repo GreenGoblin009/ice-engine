@@ -51,6 +51,7 @@ import re
 import socket
 import sys
 import time
+import gzip
 import urllib.request
 import urllib.error
 from datetime import date, datetime, timedelta, timezone
@@ -477,7 +478,8 @@ def supabase_request(method, path, rows=None, prefer=None):
     Exits non-zero on failure — a job that can't save its results should
     fail loudly."""
     url = f"{SUPABASE_URL}/rest/v1/{path}"
-    headers = {"apikey": SUPABASE_KEY, "User-Agent": "IceEngine/1.0"}
+    # Ask for gzip: Supabase bills egress by bytes sent, and JSON rows compress several times over.
+    headers = {"apikey": SUPABASE_KEY, "User-Agent": "IceEngine/1.0", "Accept-Encoding": "gzip"}
     # Legacy service_role keys are JWTs and go in Authorization too. The new
     # sb_secret_/sb_publishable_ keys are not JWTs: they belong in apikey only.
     if not SUPABASE_KEY.startswith("sb_"):
@@ -492,7 +494,10 @@ def supabase_request(method, path, rows=None, prefer=None):
     req = urllib.request.Request(url, data=body, method=method, headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=60) as resp:
-            text = resp.read().decode("utf-8")
+            raw = resp.read()
+            if resp.headers.get("Content-Encoding", "").lower() == "gzip":
+                raw = gzip.decompress(raw)
+            text = raw.decode("utf-8")
             return json.loads(text) if text else None
     except urllib.error.HTTPError as e:
         # Print Supabase's own response body: it names the actual cause
