@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2026-12-26",
-   "updated": "2026-12-26T21:31:46+00:00",
+   "updated": "2026-12-26T21:34:55+00:00",
    "picks": {
     "Points": [
      {
@@ -248,6 +248,36 @@
     ],
     "Goals": [
      {
+      "pid": 8479542,
+      "name": "Brandon Hagel",
+      "team": "TBL",
+      "opp": "FLA",
+      "home": false,
+      "slot": "line",
+      "snum": 2,
+      "pp": 2,
+      "price": 190,
+      "book": "FanDuel",
+      "vh": 11,
+      "vn": 23,
+      "vlong": 4,
+      "ah": 19,
+      "an": 50,
+      "along": 4,
+      "sh": 8,
+      "sn": 22,
+      "slong": 4,
+      "cur": 3,
+      "b2b": 0.26,
+      "okc": 3,
+      "avail": 3,
+      "a4": 6.2,
+      "a10": 5.3,
+      "s4": 3.5,
+      "s10": 2.9,
+      "shots": true
+     },
+     {
       "pid": 8478493,
       "name": "Joel Eriksson Ek",
       "team": "MIN",
@@ -306,6 +336,36 @@
       "s4": 2.5,
       "s10": 2.3,
       "shots": true
+     },
+     {
+      "pid": 8480018,
+      "name": "Nick Suzuki",
+      "team": "MTL",
+      "opp": "TOR",
+      "home": true,
+      "slot": "line",
+      "snum": 1,
+      "pp": 1,
+      "price": 190,
+      "book": "FanDuel",
+      "vh": 12,
+      "vn": 27,
+      "vlong": 4,
+      "ah": 21,
+      "an": 50,
+      "along": 5,
+      "sh": 8,
+      "sn": 17,
+      "slong": 3,
+      "cur": 1,
+      "b2b": 0.38,
+      "okc": 3,
+      "avail": 4,
+      "a4": 3.0,
+      "a10": 4.0,
+      "s4": 1.2,
+      "s10": 1.9,
+      "shots": false
      }
     ],
     "Assists": [
