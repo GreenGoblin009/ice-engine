@@ -26,6 +26,7 @@ MAX_PA, MAX_G = 6, 2   # goals were paused Nov 23 (7-17); back on Dec 26 under I
 ENGINE = "2.0"     # Dec 26: a pick must pass the formula AND be on today's Method list (picks/method_picks.json)
 MIN_PA = 2          # always post at least this many points/assists picks when anything qualifies
 FLOOR_EDGE = 2.0
+METHOD_EDGE = 0.0   # 2.0: Method-listed players only need the formula not to disagree (edge 0 or better)
 
 
 def parse_slate(text, year):
@@ -148,9 +149,9 @@ def main():
         return ((c["name"], c["mk"]) in mset and c["team"] in ok_teams and c["name"] not in recent and (c["name"], c["mk"]) not in benched
                 and opp.get(c["team"]) != "CAR" and c["l10"] >= 3)
     used, picks = set(used_teams), []
-    pa = [c for c in cands if eligible(c) and c["mk"] in "PA" and c["l3"] < 3 and c["edge"] >= MIN_EDGE
+    pa = [c for c in cands if eligible(c) and c["mk"] in "PA" and c["l3"] < 3 and c["edge"] >= METHOD_EDGE
           and not (c["mk"] == "P" and c["price"] < -130)
-          and c["chance"] >= (52 if c["mk"] == "P" else 48) and c["mins"] >= 16 and c["pp"] != "no PP"]
+          and c["chance"] >= 40 and c["mins"] >= 14]
     pa.sort(key=lambda c: -c["edge"])
     for c in pa:
         if have_pa + len([p for p in picks if p["mk"] in "PA"]) >= MAX_PA: break
@@ -168,7 +169,7 @@ def main():
             if have_pa + len([p for p in picks if p["mk"] in "PA"]) >= MIN_PA: break
             if c["team"] in used: continue   # one pick per team (the list above was built before any spare was added)
             used.add(c["team"]); picks.append(c)
-    gl = [c for c in cands if eligible(c) and c["mk"] == "G" and c["chance"] >= 30 and c["edge"] >= 2]   # one goal pick a day (user, Nov 4); may share a team with a point/assist pick
+    gl = [c for c in cands if eligible(c) and c["mk"] == "G" and c["chance"] >= 25 and c["edge"] >= METHOD_EDGE]   # one goal pick a day (user, Nov 4); may share a team with a point/assist pick
     gl.sort(key=lambda c: -c["edge"])
     picks += gl[:max(0, MAX_G - have_g)]
     if not picks:
