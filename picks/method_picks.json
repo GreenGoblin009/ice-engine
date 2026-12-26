@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2026-12-26",
-   "updated": "2026-12-26T23:25:35+00:00",
+   "updated": "2026-12-26T23:27:06+00:00",
    "picks": {
     "Points": [
      {
@@ -724,70 +724,6 @@
       "off": 5,
       "back": null,
       "last": "2026-12-21"
-     },
-     {
-      "pid": 8478493,
-      "name": "Joel Eriksson Ek",
-      "team": "MIN",
-      "opp": "WPG",
-      "home": true,
-      "slot": "line",
-      "snum": 1,
-      "pp": 1,
-      "price": 200,
-      "book": "BetMGM",
-      "vh": 7,
-      "vn": 22,
-      "vlong": 4,
-      "ah": 14,
-      "an": 50,
-      "along": 6,
-      "sh": 6,
-      "sn": 17,
-      "slong": 2,
-      "tv": [
-       {
-        "k": "L50V",
-        "h": 7,
-        "n": 22,
-        "long": 4,
-        "rate": 0.318
-       },
-       {
-        "k": "L50A",
-        "h": 14,
-        "n": 50,
-        "long": 6,
-        "rate": 0.28
-       },
-       {
-        "k": "SV",
-        "h": 6,
-        "n": 17,
-        "long": 2,
-        "rate": 0.353
-       }
-      ],
-      "pv": "SV",
-      "th": 6,
-      "tn": 20,
-      "tlong": 6,
-      "via20": false,
-      "cur": 2,
-      "b2b": 0.14,
-      "okc": 3,
-      "avail": 4,
-      "a4": 5.0,
-      "a10": 5.3,
-      "s4": 2.8,
-      "s10": 2.6,
-      "shots": true,
-      "glog": "H0H0H1H0H1R0H0H0R0R0R0H1H0R1R0R1H1R0R0R0H0H0R1R0H1R1R0R1R0R1H0H0R0H1R0R0R0H0R0R0H1R0R0H0R0R1R0H0H0H0",
-      "nsea": 39,
-      "ret": false,
-      "off": 4,
-      "back": null,
-      "last": "2026-12-22"
      },
      {
       "pid": 8477015,
