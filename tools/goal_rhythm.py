@@ -59,7 +59,8 @@ def main():
         at=[x["shot_attempts"] for x in lg if x["shot_attempts"] is not None]
         sog5=sum(sg[:5])/max(1,len(sg[:5])); sogp=sum(sg[5:20])/max(1,len(sg[5:20]))
         att5=sum(at[:5])/max(1,len(at[:5])); attp=sum(at[5:20])/max(1,len(at[5:20]))
-        res.append(dict(sog5=sog5,sogp=sogp,att5=att5,attp=attp,last3=[x["goals"] for x in lg[:3]],name=l["player_name"], team=l["team"], opp=opp, ha="H" if home else "A", n=n, tot=len(lg), rate=n/len(lg), avg=avg,
+        hs=set(hit); cand=[i for i in hit if i>=1]; rep=sum(1 for i in cand if (i-1) in hs)/max(1,len(cand))
+        res.append(dict(rep=rep,sog5=sog5,sogp=sogp,att5=att5,attp=attp,last3=[x["goals"] for x in lg[:3]],name=l["player_name"], team=l["team"], opp=opp, ha="H" if home else "A", n=n, tot=len(lg), rate=n/len(lg), avg=avg,
                         since=since, within3=within3, longest=longest, vr=vr, vn=len(v), price=price, book=pr["book"], be=be,
                         line=l["slot_number"], pp=l["pp_unit"], sog=sum(shots)/max(1,len(shots)), att=sum(att)/max(1,len(att)),
                         l5=sum(1 for x in lg[:5] if x["goals"] > 0), l10=sum(1 for x in lg[:10] if x["goals"] > 0)))
@@ -68,7 +69,7 @@ def main():
     mine.sort(key=lambda r:-(r["since"]/r["avg"]+0.3*(r["sog5"]-r["sogp"])))
     out.append("## YOUR CRITERIA: last game no goal, longest drought <=7, +200 to +500, shots L5 >= earlier")
     for r in mine:
-        out.append(f"- {r['name']} {r['team']} vs {r['opp']} ({r['ha']}): since {r['since']} (goal every {r['avg']:.1f}) | {r['n']}/{r['tot']} | drought max {r['longest']} gaps<=3 {r['within3']*100:.0f}% | {'home' if r['ha']=='H' else 'away'} {r['vr']}/{r['vn']} | sog L5 {r['sog5']:.1f} vs {r['sogp']:.1f} | att L5 {r['att5']:.1f} vs {r['attp']:.1f} | L3 goals {r['last3']} | line {r['line']} PP{r['pp'] or '-'} | +{r['price']} {r['book']}")
+        out.append(f"- {r['name']} {r['team']} vs {r['opp']} ({r['ha']}): since {r['since']} (goal every {r['avg']:.1f}) | {r['n']}/{r['tot']} | drought max {r['longest']} gaps<=3 {r['within3']*100:.0f}% | {'home' if r['ha']=='H' else 'away'} {r['vr']}/{r['vn']} | sog L5 {r['sog5']:.1f} vs {r['sogp']:.1f} | att L5 {r['att5']:.1f} vs {r['attp']:.1f} | back-to-back {r['rep']*100:.0f}% | L3 goals {r['last3']} | line {r['line']} PP{r['pp'] or '-'} | +{r['price']} {r['book']}")
     out.append("")
     for key, title in (("rate", "Highest goal rate in last 50 (priced +200 to +500)"), ("due", "Due: games since goal >= avg gap, consistent rhythm")):
         rows = res
@@ -79,7 +80,7 @@ def main():
             rows = sorted(rows, key=lambda r: -(r["rate"] - r["be"]))[:22]
         out.append(f"## {title}")
         for r in rows:
-            out.append(f"- {r['name']} {r['team']} vs {r['opp']} ({r['ha']}): {r['n']}/{r['tot']} goals ({r['rate']*100:.0f}% vs {r['be']*100:.0f}% break-even) | goal every {r['avg']:.1f} g | "
+            out.append(f"- {r['name']} {r['team']} vs {r['opp']} ({r['ha']}) [b2b {r['rep']*100:.0f}%]: {r['n']}/{r['tot']} goals ({r['rate']*100:.0f}% vs {r['be']*100:.0f}% break-even) | goal every {r['avg']:.1f} g | "
                        f"since last {r['since']} | gaps<=3 {r['within3']*100:.0f}% | longest drought {r['longest']} | {'home' if r['ha']=='H' else 'away'} {r['vr']}/{r['vn']} | "
                        f"L5 {r['l5']}/5 L10 {r['l10']}/10 | line {r['line']} PP{r['pp'] or '-'} | att {r['att']:.1f} sog {r['sog']:.1f} | +{r['price']} {r['book']}")
         out.append("")
