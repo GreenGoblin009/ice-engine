@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ice Engine 2.0 🧊⚙️</title>
+<title>Ice Engine 2.0</title>
 <meta name="description" content="NHL team goal projections, player props and prices, updated daily from real game data.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ice Engine 🧊⚙️">
@@ -27,9 +27,12 @@
 html{background:#0A0E14; color-scheme:dark;}
 body{margin:0; min-height:100vh; background:var(--bg); color:var(--text); font-family:'Inter',-apple-system,sans-serif; line-height:1.4; -webkit-font-smoothing:antialiased; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);}
 .wrap{max-width:640px; margin:0 auto; padding:22px 16px 60px;}
-h1{font-family:'Rajdhani',sans-serif; font-weight:700; font-size:32px; margin:0; white-space:nowrap; flex-shrink:0;}
-@media(max-width:480px){h1{font-size:23px; flex-shrink:1; white-space:normal;} .updated{font-size:10.5px; min-width:0;}}
-.top{display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:12px;}
+h1{font-family:'Rajdhani',sans-serif; font-weight:700; font-size:34px; line-height:1; letter-spacing:.07em; margin:0; white-space:nowrap; display:flex; align-items:center; gap:9px; background:linear-gradient(180deg,#FFFFFF 15%,#8FC1F2 100%); -webkit-background-clip:text; background-clip:text; color:transparent; -webkit-text-fill-color:transparent;}
+.brand{min-width:0; flex-shrink:0;}
+.v2{font-size:15px; letter-spacing:.1em; padding:3px 7px 2px; border-radius:6px; border:1px solid var(--amber); background:rgba(212,160,23,.13); box-shadow:0 0 14px rgba(212,160,23,.28); -webkit-text-fill-color:var(--amber); color:var(--amber); line-height:1.2;}
+.tag{font-size:9.5px; letter-spacing:.24em; color:var(--muted); margin-top:5px; font-weight:600;}
+@media(max-width:480px){h1{font-size:25px; gap:7px;} .v2{font-size:12px; padding:2px 6px 1px;} .tag{font-size:8.5px; letter-spacing:.2em;} .updated{font-size:10.5px; min-width:0;}}
+.top{display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:14px; padding-bottom:12px; border-bottom:1px solid transparent; border-image:linear-gradient(90deg,var(--blue),var(--amber) 55%,transparent) 1;}
 .updated{color:var(--muted); font-size:11.5px; text-align:right;}
 .reload{background:none; border:1px solid var(--line); color:var(--muted); border-radius:6px; padding:3px 8px; font-size:11.5px; cursor:pointer; margin-top:3px;}
 label{display:block; font-size:12px; color:var(--muted); margin:0 0 5px; font-weight:500;}
@@ -41,7 +44,7 @@ input[type=date]{min-width:0; -webkit-appearance:none; appearance:none; min-heig
 .row3{display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px; margin-bottom:10px;}
 .view-toggle{display:flex; gap:6px; margin:12px 0;}
 .view-toggle button{white-space:nowrap; padding-left:2px !important; padding-right:2px !important; font-size:13px !important; flex:1; background:var(--card2); border:1px solid var(--line); color:var(--muted); padding:9px; border-radius:7px; font-family:'Rajdhani',sans-serif; font-weight:600; font-size:15px; cursor:pointer;}
-.view-toggle button.active{background:var(--amber); color:#0A0E14; border-color:var(--amber);}
+.view-toggle button.active{background:var(--amber); color:#0A0E14; border-color:var(--amber); box-shadow:0 0 14px rgba(212,160,23,.28);}
 .card{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; margin-bottom:10px;}
 .muted{color:var(--muted);} .small{font-size:12px;}
 .empty{color:var(--muted); font-size:13.5px; text-align:center; padding:28px 10px;}
@@ -228,7 +231,7 @@ table.gl td{padding:5px 8px 5px 0; border-top:1px solid var(--line);}
 <body>
 <div class="wrap">
   <div class="top">
-    <h1><span style="white-space:nowrap">Ice Engine 2.0Ice Engine&nbsp;🧊⚙️</span></h1>nbsp;🧊⚙️</span></h1>
+    <div class="brand"><h1>ICE ENGINE<span class="v2">2.0</span></h1><div class="tag">PATTERN-READ NHL ENGINE</div></div>
     <div class="updated"><div id="updated">Loading…</div><button class="reload" id="reload">Refresh</button></div>
   </div>
 
