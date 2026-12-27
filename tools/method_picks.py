@@ -86,7 +86,7 @@ def main():
             nsea = sum(1 for x in l50 if x.get("season") == cs)
             v50, va, sv = vw["L50 venue"], vw["L50 all"], (vw["Season venue"] or vw["Season all"])
             l20 = ev["l20"]
-            via20 = not R.base_ok(ev)                      # qualified on the last-20 look only
+            via20 = not R.base_ok(ev) and not (ev.get("cyc") and ev["cyc"]["ok"])                      # qualified on the last-20 look only
             z = lambda v, k: (v[k] if v else None)
             # every view the pattern shows up in: key, hits, games, longest miss run, rate (tonight's venue = Home/Away)
             tv = []
@@ -94,6 +94,9 @@ def main():
                            ("L20", l20 if R.l20_ok(ev, stat) else None)):
                 if v and (v["ok"] or key == "L20"):
                     tv.append(dict(k=key, h=v["h"], n=v["n"], long=v["longest"], rate=round(v["rate"], 3)))
+            cy = ev.get("cyc")
+            if cy and cy["ok"] and not R.base_ok(ev):
+                tv.append(dict(k="CY", h=cy["h"], n=cy["n"], long=cy["longest"], rate=round(cy["rate"], 3), gap=cy["gap"]))
             pv = max(tv, key=lambda t: (t["rate"], t["n"]))["k"] if tv else None   # best-looking view (highest hit rate)   # the strongest look = where the screen opens
             found.append((ev["okc"], (v50 or l20)["rate"], dict(
                 pid=l["player_id"], name=l["player_name"], team=l["team"], opp=(g["home"] if not home else g["away"]), home=home,

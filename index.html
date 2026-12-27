@@ -1384,9 +1384,9 @@ async function renderMethod(){
     t.push(`${p.slot==='pair'?'Pair':'Line'} ${p.snum||'-'}`);
     const lastTxt=p.last?new Date(p.last+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'}):'';
     const inj=p.ret?`<div class="fline" style="margin:2px 0 4px;"><b style="color:var(--red)">✚ RETURNING FROM INJURY</b> · ${p.off>=14?`last played ${lastTxt} (${p.off} days ago)`:`${p.back} ${p.back===1?'game':'games'} since coming back`}</div>`:'';
-    const TL={L50V:[p.home?'Home':'Away','Last 50'],L50A:['All games','Last 50'],SV:[p.home?'Home':'Away','Season'],SA:['All games','Season'],L20:['All games','Last 20']};
+    const TL={L50V:[p.home?'Home':'Away','Last 50'],L50A:['All games','Last 50'],SV:[p.home?'Home':'Away','Season'],SA:['All games','Season'],L20:['All games','Last 20'],CY:['All games','Last 50']};
     const tv=(p.tv||[]).slice(); const pri=tv.find(t=>t.k===p.pv)||tv[0];
-    const dsc=t=>({L50V:(p.home?'at home':'on the road')+', last 50',L50A:'in all games, last 50',SV:(p.home?'at home':'on the road')+' this season',SA:'in all games this season',L20:'in all games, last 20'}[t.k]);
+    const dsc=t=>({L50V:(p.home?'at home':'on the road')+', last 50',L50A:'in all games, last 50',SV:(p.home?'at home':'on the road')+' this season',SA:'in all games this season',L20:'in all games, last 20',CY:'in all games, last 50 (steady cycle, about every '+t.gap+' games)'}[t.k]);
     const miss=n=>`${n} ${n===1?'game':'games'}`;
     const tvLines=pri?`<div class="fline" style="color:var(--text)"><b>${M.stat} ${dsc(pri)}: ${pri.h} of ${pri.n}</b>, never more than ${miss(pri.long)} in a row without ${/^[aeiou]/.test(noun)?'an':'a'} ${noun}</div>`
       +(tv.length>1?`<div class="fline">Also: ${tv.filter(t=>t!==pri).map(t=>TL[t.k][0]+' '+TL[t.k][1].toLowerCase()+' '+t.h+'/'+t.n).join(' · ')}</div>`:''):

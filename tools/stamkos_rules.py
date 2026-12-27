@@ -52,6 +52,19 @@ def evaluate(prior, stat, venue, season):
     cur = v["cur"] if v else None
     atcap = bool(v) and cur >= 1 and cur >= (views["L50 venue"] or v)["cap"] - 1
     l20 = view(vals(prior[:20]), mr)
+    # cycle: a lower scorer whose goals still come at steady gaps (Marchment, about every 4 games)
+    cyc = None
+    s50 = vals(l50)
+    ch = [i for i, x in enumerate(s50) if x]
+    if stat == "goals" and len(s50) >= 40 and len(ch) >= 8:
+        cg = [ch[i + 1] - ch[i] - 1 for i in range(len(ch) - 1)]
+        cm = _mean(cg)
+        cv = (_mean([(g - cm) ** 2 for g in cg]) ** 0.5) / cm if cm > 0 else 9
+        crate = len(ch) / len(s50)
+        ccap = math.ceil(1.5 * len(s50) / len(ch))
+        clong = max(cg + [ch[0], len(s50) - 1 - ch[-1]])
+        cyc = dict(h=len(ch), n=len(s50), rate=crate, longest=clong, cap=ccap, gap=round(cm + 1, 1), cv=round(cv, 2),
+                   ok=(CYCLE_MIN_RATE <= crate < MIN_RATE["goals"] and cv <= CYCLE_MAX_CV and clong <= ccap))
     v10 = vals(prior[:10])
     streak = 0
     for x in vals(prior[:20]):
@@ -62,7 +75,7 @@ def evaluate(prior, stat, venue, season):
     for x in v10:
         r = r + 1 if x else 0
         run10 = max(run10, r)
-    return dict(streak=streak, run10=run10, l20=l20, views=views, okc=okc, avail=avail, cur=cur, b2b=(v["b2b"] if v else None), shots_ok=shots_ok,
+    return dict(cyc=cyc, streak=streak, run10=run10, l20=l20, views=views, okc=okc, avail=avail, cur=cur, b2b=(v["b2b"] if v else None), shots_ok=shots_ok,
                 sog_ok=s4 >= 2.0, a2=a2, a4=a4, a10=a10, s4=s4, s10=s10, atcap=atcap)
 
 
@@ -74,6 +87,7 @@ def base_ok(ev):
     return vw["L50 venue"]["ok"] and ev["okc"] >= max(2, ev["avail"] - 1)
 
 
+CYCLE_MIN_RATE, CYCLE_MAX_CV = 0.20, 0.60   # steady-gap goal scorers below the normal 28% floor
 STREAK_MAX, RUN10_MAX = 3, 5   # hits in a row: current streak 3+, or a run of 5+ inside the last 10
 L20_MIN = {"goals": 0.50, "assists": 0.60, "points": 0.70}   # last-20 route needs clearly hot form
 
@@ -90,6 +104,11 @@ def recent_ok(ev):
     return v is None or v["longest"] <= v["cap"]
 
 
+def cycle_ok(ev):
+    c = ev.get("cyc")
+    return bool(c) and c["ok"]
+
+
 def rest_ok(ev, stat):
     """Last-game rule. Goals: must have missed last game. Assists/points: skip a player who just hit
     and rarely repeats (back-to-back under 45%)."""
@@ -103,7 +122,7 @@ def rest_ok(ev, stat):
 
 
 def is_pick(ev, stat):
-    return ((base_ok(ev) and recent_ok(ev)) or l20_ok(ev, stat)) and rest_ok(ev, stat)
+    return ((base_ok(ev) and recent_ok(ev)) or l20_ok(ev, stat) or cycle_ok(ev)) and rest_ok(ev, stat)
 
 
 def score(ev):
