@@ -2817,14 +2817,14 @@
           "id": 173,
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "hit",
           "legs": [
             {
               "player": "William Nylander",
               "team": "TOR",
               "market": "1+ ast",
               "price": "+205",
-              "result": "pending"
+              "result": "hit"
             }
           ]
         },
@@ -2832,14 +2832,14 @@
           "id": 174,
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "hit",
           "legs": [
             {
               "player": "Kevin Fiala",
               "team": "LAK",
               "market": "1+ pt",
               "price": "+105",
-              "result": "pending"
+              "result": "hit"
             }
           ]
         },
@@ -2864,14 +2864,14 @@
           "engine": "2.0",
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "miss",
           "legs": [
             {
               "player": "Jack Hughes",
               "team": "NJD",
               "market": "1+ ast",
               "price": "-120",
-              "result": "pending"
+              "result": "miss"
             }
           ]
         },
@@ -2880,14 +2880,14 @@
           "engine": "2.0",
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "hit",
           "legs": [
             {
               "player": "Kyle Connor",
               "team": "WPG",
               "market": "1+ ast",
               "price": "+135",
-              "result": "pending"
+              "result": "hit"
             }
           ]
         },
@@ -2896,14 +2896,14 @@
           "engine": "2.0",
           "type": "Goals",
           "book": "",
-          "status": "pending",
+          "status": "miss",
           "legs": [
             {
               "player": "Mark Scheifele",
               "team": "WPG",
               "market": "Anytime goal",
               "price": "+230",
-              "result": "pending"
+              "result": "miss"
             }
           ]
         }
