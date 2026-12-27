@@ -87,7 +87,7 @@ def base_ok(ev):
     return vw["L50 venue"]["ok"] and ev["okc"] >= max(2, ev["avail"] - 1)
 
 
-CYCLE_MIN_RATE, CYCLE_MAX_CV = 0.20, 0.60   # steady-gap goal scorers below the normal 28% floor
+CYCLE_MIN_RATE, CYCLE_MAX_CV = 0.20, 0.70   # steady-gap goal scorers below the normal 28% floor
 STREAK_MAX, RUN10_MAX = 3, 5   # hits in a row: current streak 3+, or a run of 5+ inside the last 10
 L20_MIN = {"goals": 0.50, "assists": 0.60, "points": 0.70}   # last-20 route needs clearly hot form
 
