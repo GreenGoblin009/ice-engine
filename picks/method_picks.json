@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2026-12-26",
-   "updated": "2026-12-27T00:51:12+00:00",
+   "updated": "2026-12-27T00:55:10+00:00",
    "picks": {
     "Points": [
      {
@@ -703,6 +703,57 @@
       "off": 5,
       "back": null,
       "last": "2026-12-21"
+     },
+     {
+      "pid": 8478975,
+      "name": "Mason Marchment",
+      "team": "SJS",
+      "opp": "VGK",
+      "home": true,
+      "slot": "line",
+      "snum": 3,
+      "pp": 2,
+      "price": 390,
+      "book": "FanDuel",
+      "vh": 6,
+      "vn": 23,
+      "vlong": 5,
+      "ah": 11,
+      "an": 50,
+      "along": 6,
+      "sh": 4,
+      "sn": 17,
+      "slong": 5,
+      "tv": [
+       {
+        "k": "CY",
+        "h": 11,
+        "n": 50,
+        "long": 6,
+        "rate": 0.22,
+        "gap": 4.2
+       }
+      ],
+      "pv": "CY",
+      "th": 4,
+      "tn": 20,
+      "tlong": 6,
+      "via20": false,
+      "cur": 6,
+      "b2b": 0.09,
+      "okc": 0,
+      "avail": 4,
+      "a4": 2.2,
+      "a10": 3.4,
+      "s4": 0.5,
+      "s10": 1.4,
+      "shots": false,
+      "glog": "R0R0R0H0H0R0R1R1R0R0H0R0H0H0H1H0R0H1H0R0R0R0H0H0H1H0R0R0R0R1R0R1H0H0R0R0H0H1H0H1R0R0R0H0H0H1H0R0R1R0",
+      "nsea": 38,
+      "ret": false,
+      "off": 4,
+      "back": null,
+      "last": "2026-12-22"
      },
      {
       "pid": 8482679,
