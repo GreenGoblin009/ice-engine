@@ -2917,14 +2917,14 @@
           "engine": "2.0",
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "miss",
           "legs": [
             {
               "player": "Jackson LaCombe",
               "team": "ANA",
               "market": "1+ pt",
               "price": "-118",
-              "result": "pending"
+              "result": "miss"
             }
           ]
         },
@@ -2933,14 +2933,14 @@
           "engine": "2.0",
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "hit",
           "legs": [
             {
               "player": "Brock Nelson",
               "team": "COL",
               "market": "1+ pt",
               "price": "-125",
-              "result": "pending"
+              "result": "hit"
             }
           ]
         },
@@ -2965,14 +2965,14 @@
           "engine": "2.0",
           "type": "Goals",
           "book": "",
-          "status": "pending",
+          "status": "miss",
           "legs": [
             {
               "player": "Shane Pinto",
               "team": "OTT",
               "market": "Anytime goal",
               "price": "+230",
-              "result": "pending"
+              "result": "miss"
             }
           ]
         },
@@ -2981,14 +2981,14 @@
           "engine": "2.0",
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "hit",
           "legs": [
             {
               "player": "Pavel Zacha",
               "team": "BOS",
               "market": "1+ ast",
               "price": "+150",
-              "result": "pending"
+              "result": "hit"
             }
           ]
         },
@@ -2997,14 +2997,14 @@
           "engine": "2.0",
           "type": "Goals",
           "book": "",
-          "status": "pending",
+          "status": "miss",
           "legs": [
             {
               "player": "Artturi Lehkonen",
               "team": "COL",
               "market": "Anytime goal",
               "price": "+210",
-              "result": "pending"
+              "result": "miss"
             }
           ]
         }
