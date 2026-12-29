@@ -2816,7 +2816,7 @@
   },
   {
    "date": "2026-12-28",
-   "updated": "2026-12-29T00:48:00+00:00",
+   "updated": "2026-12-29T03:11:20+00:00",
    "picks": {
     "Points": [
      {
@@ -3986,8 +3986,8 @@
       "slot": "line",
       "snum": 1,
       "pp": 1,
-      "price": -104,
-      "book": "FanDuel",
+      "price": 105,
+      "book": "BetMGM",
       "vh": 9,
       "vn": 25,
       "vlong": 4,
