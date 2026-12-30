@@ -3034,14 +3034,14 @@
           "engine": "2.0",
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "miss",
           "legs": [
             {
               "player": "Robert Thomas",
               "team": "STL",
               "market": "1+ ast",
               "price": "+102",
-              "result": "pending"
+              "result": "miss"
             }
           ]
         },
@@ -3050,14 +3050,14 @@
           "engine": "2.0",
           "type": "Points & Assists",
           "book": "",
-          "status": "pending",
+          "status": "hit",
           "legs": [
             {
               "player": "Dylan Guenther",
               "team": "UTA",
               "market": "1+ pt",
               "price": "-130",
-              "result": "pending"
+              "result": "hit"
             }
           ]
         },
@@ -3082,14 +3082,14 @@
           "engine": "2.0",
           "type": "Goals",
           "book": "",
-          "status": "pending",
+          "status": "miss",
           "legs": [
             {
               "player": "Nick Suzuki",
               "team": "MTL",
               "market": "Anytime goal",
               "price": "+205",
-              "result": "pending"
+              "result": "miss"
             }
           ]
         }
