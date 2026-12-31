@@ -3113,6 +3113,22 @@
        "result": "pending"
       }
      ]
+    },
+    {
+     "id": 191,
+     "engine": "2.0",
+     "type": "Points & Assists",
+     "book": "",
+     "status": "pending",
+     "legs": [
+      {
+       "player": "Kaapo Kakko",
+       "team": "SEA",
+       "market": "1+ pt",
+       "price": "+103",
+       "result": "pending"
+      }
+     ]
     }
    ]
   }
