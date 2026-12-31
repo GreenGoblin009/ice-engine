@@ -5710,7 +5710,7 @@
   },
   {
    "date": "2026-12-30",
-   "updated": "2026-12-31T01:16:53+00:00",
+   "updated": "2026-12-31T02:50:59+00:00",
    "picks": {
     "Points": [
      {
@@ -5722,8 +5722,8 @@
       "slot": "line",
       "snum": 1,
       "pp": 1,
-      "price": 103,
-      "book": "BetOnline.ag",
+      "price": -110,
+      "book": "DraftKings",
       "vh": 15,
       "vn": 25,
       "vlong": 2,
@@ -6067,8 +6067,8 @@
       "slot": "pair",
       "snum": 1,
       "pp": 1,
-      "price": 145,
-      "book": "BetMGM",
+      "price": 134,
+      "book": "FanDuel",
       "vh": 11,
       "vn": 22,
       "vlong": 3,
