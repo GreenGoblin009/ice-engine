@@ -3150,6 +3150,22 @@
        "result": "pending"
       }
      ]
+    },
+    {
+     "id": 193,
+     "engine": "2.0",
+     "type": "Points & Assists",
+     "book": "",
+     "status": "pending",
+     "legs": [
+      {
+       "player": "J.T. Miller",
+       "team": "NYR",
+       "market": "1+ ast",
+       "price": "+140",
+       "result": "pending"
+      }
+     ]
     }
    ]
   }
