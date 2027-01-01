@@ -1,6 +1,6 @@
 ICE ENGINE SLATE REPORT  2027-01-01
 Lineups pulled: Jan 1, 4:04 PM ET
-Prices pulled:  Jan 1, 11:45 AM ET
+Prices pulled:  Jan 1, 4:08 PM ET
 Goalies pulled: Jan 1, 4:04 PM ET
 Times are US Eastern. Read-only: built from the same models as the board.
 
@@ -49,11 +49,11 @@ TEAM FORM, last 10 regular-season games (per game: GF / GA | shots for / against
 - PIT: 3.2 / 4.0 | 24.0 / 28.0 | PP 12.9% (4/31) | PK 83.3%
 
 TOP 15 GOALS BY ROLE-ADJUSTED CHANCE
-1. Kirill Kaprizov MIN 46%; best +110 DK; edge -1.4; DK +110; FD -105; L10 3/10; L3 0/3; 1.8 shots; 21.5 min; PP2
+1. Kirill Kaprizov MIN 46%; best +115 DK; edge -0.3; DK +115; FD +100; L10 3/10; L3 0/3; 1.8 shots; 21.5 min; PP2
 2. Cutter Gauthier ANA 45%; best +105 FD; edge -3.4; DK -105; FD +105; L10 6/10; L3 2/3; 4.1 shots; 19.8 min; PP1
 3. Macklin Celebrini SJS 41%; best +145 FD; edge -0.1; DK +135; FD +145; L10 2/10; L3 1/3; 3.1 shots; 21.5 min; PP1
 4. Sam Reinhart FLA 41%; best +165 DK; edge +2.8; DK +165; FD +145; L10 6/10; L3 2/3; 3.3 shots; 20.5 min; PP1
-5. Matt Boldy MIN 40%; best +135 DK; edge -2.2; DK +135; FD +125; L10 3/10; L3 2/3; 3.3 shots; 21.1 min; PP1
+5. Matt Boldy MIN 40%; best +135 DK; edge -2.2; DK +135; FD +130; L10 3/10; L3 2/3; 3.3 shots; 21.1 min; PP1
 6. Steven Stamkos NSH 40%; best +140 FD; edge -1.4; DK +120; FD +140; L10 3/10; L3 1/3; 2.8 shots; 18.1 min; PP1
 7. Filip Forsberg NSH 38%; best +145 DK; edge -2.8; DK +145; FD +145; L10 3/10; L3 2/3; 3.8 shots; 20.4 min; PP1
 8. Ivar Stenberg SJS 35%; best +210 DK; edge +2.7; DK +210; FD +190; L10 6/10; L3 0/3; 2.6 shots; 18.0 min; PP1
@@ -61,21 +61,21 @@ TOP 15 GOALS BY ROLE-ADJUSTED CHANCE
 10. Morgan Geekie BOS 33%; best +200 FD; edge -0.2; DK +195; FD +200; L10 2/10; L3 0/3; 2.5 shots; 16.7 min; PP1
 11. Leo Carlsson ANA 33%; best +240 DK; edge +3.5; DK +240; FD +240; L10 4/10; L3 2/3; 2.5 shots; 19.7 min; PP1
 12. Jack Hughes NJD 32%; best +170 DK; edge -4.7; DK +170; FD +135; L10 3/10; L3 0/3; 2.6 shots; 20.8 min; PP1
-13. Bryan Rust PIT 32%; best +230 FD; edge +1.9; DK +210; FD +230; L10 1/10; L3 0/3; 2.2 shots; 18.2 min; PP1
-14. Sidney Crosby PIT 32%; best +245 DK; edge +2.5; DK +245; FD +240; L10 4/10; L3 2/3; 2.1 shots; 19.4 min; PP1
+13. Bryan Rust PIT 32%; best +230 FD; edge +1.9; DK +215; FD +230; L10 1/10; L3 0/3; 2.2 shots; 18.2 min; PP1
+14. Sidney Crosby PIT 32%; best +265 DK; edge +4.1; DK +265; FD +235; L10 4/10; L3 2/3; 2.1 shots; 19.4 min; PP1
 15. Will Smith SJS 31%; best +210 FD; edge -0.8; DK +190; FD +210; L10 8/10; L3 3/3; 2.6 shots; 17.8 min; PP1
 
 TOP 15 POINTS BY ROLE-ADJUSTED CHANCE
-1. Quinn Hughes MIN 69%; best -260 FD; edge -3.0; DK -; FD -260; L10 8/10; L3 3/3; 3.4 shots; 28.5 min; PP1
+1. Quinn Hughes MIN 69%; best -240 FD; edge -1.3; DK -; FD -240; L10 8/10; L3 3/3; 3.4 shots; 28.5 min; PP1
 2. Aleksander Barkov FLA 68%; best -175 DK; edge +4.2; DK -175; FD -194; L10 10/10; L3 3/3; 2.7 shots; 19.5 min; PP1
-3. Evgeni Malkin PIT 66%; best -165 DK; edge +4.0; DK -165; FD -; L10 7/10; L3 2/3; 1.9 shots; 17.9 min; PP1
+3. Evgeni Malkin PIT 66%; best -125 DK; edge +10.7; DK -125; FD -; L10 7/10; L3 2/3; 1.9 shots; 17.9 min; PP1
 4. Matthew Tkachuk FLA 65%; best -200 DK; edge -1.3; DK -200; FD -215; L10 6/10; L3 2/3; 2.8 shots; 17.6 min; PP2
 5. Filip Forsberg NSH 64%; best -220 FD; edge -4.4; DK -230; FD -220; L10 7/10; L3 2/3; 3.8 shots; 20.4 min; PP1
 6. Cutter Gauthier ANA 63%; best -245 FD; edge -7.5; DK -; FD -245; L10 6/10; L3 2/3; 4.1 shots; 19.8 min; PP1
 7. Sam Reinhart FLA 62%; best -165 DK; edge +0.0; DK -165; FD -186; L10 8/10; L3 3/3; 3.3 shots; 20.5 min; PP1
 8. Leo Carlsson ANA 62%; best -192 FD; edge -3.7; DK -195; FD -192; L10 7/10; L3 2/3; 2.5 shots; 19.7 min; PP1
 9. Jackson LaCombe ANA 62%; best -140 DK; edge +3.6; DK -140; FD -142; L10 6/10; L3 1/3; 0.6 shots; 24.7 min; PP1
-10. Sidney Crosby PIT 62%; best -130 DK; edge +5.3; DK -130; FD -; L10 5/10; L3 2/3; 2.1 shots; 19.4 min; PP1
+10. Sidney Crosby PIT 62%; best -125 DK; edge +6.3; DK -125; FD -; L10 5/10; L3 2/3; 2.1 shots; 19.4 min; PP1
 11. Ivar Stenberg SJS 62%; best -150 DK; edge +1.5; DK -150; FD -180; L10 9/10; L3 2/3; 2.6 shots; 18.0 min; PP1
 12. Brady Tkachuk FLA 61%; best -160 DK; edge -0.1; DK -160; FD -166; L10 7/10; L3 2/3; 3.4 shots; 16.7 min; PP1
 13. Ryan O'Reilly NSH 61%; best -142 FD; edge +2.4; DK -155; FD -142; L10 5/10; L3 1/3; 2.2 shots; 20.1 min; PP1
@@ -83,39 +83,39 @@ TOP 15 POINTS BY ROLE-ADJUSTED CHANCE
 15. Brad Marchand FLA 60%; best +130 FD; edge +17.0; DK +125; FD +130; L10 5/10; L3 2/3; 1.8 shots; 13.8 min; PP2
 
 TOP 15 ASSISTS BY ROLE-ADJUSTED CHANCE
-1. Quinn Hughes MIN 64%; best -166 FD; edge +2.1; DK -175; FD -166; L10 6/10; L3 1/3; 3.4 shots; 28.5 min; PP1
+1. Quinn Hughes MIN 64%; best -162 FD; edge +2.7; DK -175; FD -162; L10 6/10; L3 1/3; 3.4 shots; 28.5 min; PP1
 2. David Pastrnak BOS 60%; best -140 DK; edge +1.3; DK -140; FD -140; L10 5/10; L3 1/3; 2.2 shots; 19.7 min; PP2
 3. Macklin Celebrini SJS 58%; best -160 DK; edge -3.5; DK -160; FD -178; L10 10/10; L3 3/3; 3.1 shots; 21.5 min; PP1
 4. Jack Hughes NJD 55%; best -130 DK; edge -1.0; DK -130; FD -136; L10 4/10; L3 1/3; 2.6 shots; 20.8 min; PP1
 5. Jackson LaCombe ANA 55%; best -115 FD; edge +2.0; DK -120; FD -115; L10 5/10; L3 0/3; 0.6 shots; 24.7 min; PP1
-6. Evgeni Malkin PIT 51%; best +115 DK; edge +4.9; DK +115; FD -; L10 6/10; L3 2/3; 1.9 shots; 17.9 min; PP1
+6. Evgeni Malkin PIT 51%; best +150 DK; edge +11.4; DK +150; FD -; L10 6/10; L3 2/3; 1.9 shots; 17.9 min; PP1
 7. Charlie McAvoy BOS 51%; best +102 FD; edge +1.6; DK -105; FD +102; L10 5/10; L3 1/3; 1.5 shots; 24.3 min; PP1
 8. Aleksander Barkov FLA 51%; best +100 DK; edge +0.5; DK +100; FD -104; L10 8/10; L3 2/3; 2.7 shots; 19.5 min; PP1
 9. Matthew Tkachuk FLA 49%; best -113 FD; edge -3.8; DK -115; FD -113; L10 5/10; L3 1/3; 2.8 shots; 17.6 min; PP2
 10. Patrick Kane CHI 49%; best +110 DK; edge +1.5; DK +110; FD -; L10 7/10; L3 2/3; 2.7 shots; 18.0 min; PP1
-11. Erik Karlsson PIT 49%; best +110 DK; edge +1.0; DK +110; FD -; L10 4/10; L3 0/3; 1.7 shots; 22.6 min; PP1
+11. Erik Karlsson PIT 49%; best +125 DK; edge +4.2; DK +125; FD -; L10 4/10; L3 0/3; 1.7 shots; 22.6 min; PP1
 12. Roman Josi NSH 47%; best +100 DK; edge -2.8; DK +100; FD +100; L10 3/10; L3 0/3; 3.7 shots; 25.2 min; PP1
 13. Ryan O'Reilly NSH 47%; best +134 FD; edge +3.9; DK +125; FD +134; L10 4/10; L3 1/3; 2.2 shots; 20.1 min; PP1
-14. Matt Boldy MIN 47%; best -120 DK; edge -8.0; DK -120; FD -130; L10 6/10; L3 1/3; 3.3 shots; 21.1 min; PP1
-15. Kirill Kaprizov MIN 46%; best -130 DK; edge -10.4; DK -130; FD -140; L10 4/10; L3 3/3; 1.8 shots; 21.5 min; PP2
+14. Matt Boldy MIN 47%; best -122 FD; edge -8.4; DK -125; FD -122; L10 6/10; L3 1/3; 3.3 shots; 21.1 min; PP1
+15. Kirill Kaprizov MIN 46%; best -125 DK; edge -9.4; DK -125; FD -130; L10 4/10; L3 3/3; 1.8 shots; 21.5 min; PP2
 
 TOP 15 BY EDGE (all three markets)
 1. Brad Marchand FLA Points 60%; best +130 FD; edge +17.0; DK +125; FD +130; L10 5/10; L3 2/3; 1.8 shots; 13.8 min; PP2
 2. Brad Marchand FLA Goals 33%; best +370 FD; edge +12.0; DK +300; FD +370; L10 1/10; L3 1/3; 1.8 shots; 13.8 min; PP2
 3. Anthony Mantha NJD Goals 30%; best +460 FD; edge +11.7; DK +400; FD +460; L10 1/10; L3 0/3; 0.7 shots; 13.2 min; PP2
-4. Brad Marchand FLA Assists 38%; best +270 DK; edge +10.6; DK +270; FD +250; L10 4/10; L3 1/3; 1.8 shots; 13.8 min; PP2
-5. James Hagens BOS Points 49%; best +150 DK; edge +8.6; DK +150; FD -; L10 4/10; L3 2/3; 1.4 shots; 13.3 min; PP2
-6. Stian Solberg ANA Assists 39%; best +225 DK; edge +7.8; DK +225; FD -; L10 4/10; L3 1/3; 2.2 shots; 19.6 min; PP2
-7. Bryan Rust PIT Assists 39%; best +220 DK; edge +7.7; DK +220; FD -; L10 3/10; L3 1/3; 2.2 shots; 18.2 min; PP1
-8. Rutger McGroarty PIT Goals 22%; best +550 DK; edge +7.0; DK +550; FD +500; L10 3/10; L3 1/3; 1.2 shots; 13.1 min; PP2
-9. Bryan Rust PIT Points 59%; best -110 DK; edge +6.8; DK -110; FD -; L10 4/10; L3 1/3; 2.2 shots; 18.2 min; PP1
-10. Matthew Poitras BOS Goals 22%; best +550 DK; edge +6.2; DK +550; FD +410; L10 2/10; L3 1/3; 1.0 shots; 11.3 min; PP2
-11. Anton Lundell FLA Goals 25%; best +420 FD; edge +5.9; DK +380; FD +420; L10 2/10; L3 1/3; 2.8 shots; 16.8 min; PP2
-12. Anton Lundell FLA Points 46%; best +150 DK; edge +5.7; DK +150; FD -; L10 3/10; L3 1/3; 2.8 shots; 16.8 min; PP2
-13. Sidney Crosby PIT Points 62%; best -130 DK; edge +5.3; DK -130; FD -; L10 5/10; L3 2/3; 2.1 shots; 19.4 min; PP1
-14. Cody Glass NJD Goals 19%; best +650 FD; edge +5.2; DK +600; FD +650; L10 1/10; L3 0/3; 0.8 shots; 11.8 min; no PP
-15. Porter Martone PHI Assists 32%; best +275 DK; edge +5.1; DK +275; FD -; L10 3/10; L3 1/3; 1.6 shots; 14.2 min; no PP
-110 of 344 priced legs show a positive edge at the best book.
+4. Evgeni Malkin PIT Assists 51%; best +150 DK; edge +11.4; DK +150; FD -; L10 6/10; L3 2/3; 1.9 shots; 17.9 min; PP1
+5. Evgeni Malkin PIT Points 66%; best -125 DK; edge +10.7; DK -125; FD -; L10 7/10; L3 2/3; 1.9 shots; 17.9 min; PP1
+6. Brad Marchand FLA Assists 38%; best +270 DK; edge +10.6; DK +270; FD +250; L10 4/10; L3 1/3; 1.8 shots; 13.8 min; PP2
+7. Bryan Rust PIT Assists 39%; best +250 DK; edge +10.4; DK +250; FD -; L10 3/10; L3 1/3; 2.2 shots; 18.2 min; PP1
+8. Bryan Rust PIT Points 59%; best +100 DK; edge +9.2; DK +100; FD -; L10 4/10; L3 1/3; 2.2 shots; 18.2 min; PP1
+9. James Hagens BOS Points 49%; best +150 DK; edge +8.6; DK +150; FD -; L10 4/10; L3 2/3; 1.4 shots; 13.3 min; PP2
+10. Stian Solberg ANA Assists 39%; best +225 DK; edge +7.8; DK +225; FD -; L10 4/10; L3 1/3; 2.2 shots; 19.6 min; PP2
+11. Sidney Crosby PIT Points 62%; best -125 DK; edge +6.3; DK -125; FD -; L10 5/10; L3 2/3; 2.1 shots; 19.4 min; PP1
+12. Matthew Poitras BOS Goals 22%; best +550 DK; edge +6.2; DK +550; FD +410; L10 2/10; L3 1/3; 1.0 shots; 11.3 min; PP2
+13. Anton Lundell FLA Goals 25%; best +420 FD; edge +5.9; DK +380; FD +420; L10 2/10; L3 1/3; 2.8 shots; 16.8 min; PP2
+14. Anton Lundell FLA Points 46%; best +150 DK; edge +5.7; DK +150; FD -; L10 3/10; L3 1/3; 2.8 shots; 16.8 min; PP2
+15. Cody Glass NJD Goals 19%; best +650 FD; edge +5.2; DK +600; FD +650; L10 1/10; L3 0/3; 0.8 shots; 11.8 min; no PP
+111 of 344 priced legs show a positive edge at the best book.
 
 ALL PRICED SKATERS (shots/game last 10, minutes, PP unit | G | P | A: chance, best price, edge, last 10)
 FLA
@@ -262,44 +262,44 @@ SJS
 - Michael Kesselring (1.1, 19.0, no PP): G 1% +1400 DK -6.0, L10 0/10, L3 0/3 | P 17% no price, L10 4/10, L3 1/3 | A 16% no price, L10 4/10, L3 1/3
 - Barclay Goodrow (0.7, 11.2, no PP): G 5% +1200 DK -3.1, L10 1/10, L3 0/3 | P 11% no price, L10 1/10, L3 0/3 | A 8% no price, L10 0/10, L3 0/3
 MIN
-- Kirill Kaprizov (1.8, 21.5, PP2): G 46% +110 DK -1.4, L10 3/10, L3 0/3 | P 74% no price, L10 7/10, L3 3/3 | A 46% -130 DK -10.4, L10 4/10, L3 3/3
-- Quinn Hughes (3.4, 28.5, PP1): G 15% +330 DK -8.0, L10 2/10, L3 2/3 | P 69% -260 FD -3.0, L10 8/10, L3 3/3 | A 64% -166 FD +2.1, L10 6/10, L3 1/3
-- Matt Boldy (3.3, 21.1, PP1): G 40% +135 DK -2.2, L10 3/10, L3 2/3 | P 65% no price, L10 7/10, L3 2/3 | A 47% -120 DK -8.0, L10 6/10, L3 1/3
-- Joel Eriksson Ek (2.5, 19.0, PP1): G 27% +200 DK -5.9, L10 2/10, L3 0/3 | P 53% -190 DK -12.6, L10 4/10, L3 1/3 | A 36% +105 DK -12.3, L10 2/10, L3 1/3
-- Brock Faber (3.4, 26.2, PP2): G 16% +625 FD +2.7, L10 0/10, L3 0/3 | P 45% +115 DK -1.6, L10 2/10, L3 1/3 | A 34% +175 DK -2.0, L10 2/10, L3 1/3
-- Blake Coleman (1.4, 16.6, PP2): G 27% +275 FD +0.3, L10 2/10, L3 0/3 | P 44% +110 DK -3.8, L10 5/10, L3 0/3 | A 22% +290 DK -4.0, L10 3/10, L3 0/3
-- Maxim Shabanov (1.9, 15.3, PP1): G 19% +280 DK -7.6, L10 3/10, L3 1/3 | P 41% +100 DK -9.2, L10 5/10, L3 1/3 | A 25% +195 DK -9.3, L10 2/10, L3 0/3
-- Ryan Hartman (3.3, 14.6, PP1): G 21% +350 FD -1.3, L10 2/10, L3 0/3 | P 40% +115 DK -6.1, L10 5/10, L3 1/3 | A 25% +230 DK -5.8, L10 4/10, L3 1/3
-- Bobby Brink (1.8, 13.8, PP2): G 20% +440 FD +1.3, L10 4/10, L3 0/3 | P 37% no price, L10 6/10, L3 0/3 | A 24% no price, L10 3/10, L3 0/3
-- Danila Yurov (2.1, 16.0, no PP): G 18% +380 FD -2.7, L10 0/10, L3 0/3 | P 34% +145 DK -7.2, L10 3/10, L3 1/3 | A 18% +330 DK -5.5, L10 3/10, L3 1/3
-- Jonas Brodin (0.8, 21.9, no PP): G 6% +1600 DK -0.4, L10 0/10, L3 0/3 | P 29% no price, L10 2/10, L3 0/3 | A 25% no price, L10 2/10, L3 0/3
-- Olli Maatta (0.4, 18.0, no PP): G 4% +2000 DK -0.3, L10 0/10, L3 0/3 | P 27% no price, L10 1/10, L3 0/3 | A 24% no price, L10 1/10, L3 0/3
-- Jared Spurgeon (1.0, 19.0, PP2): G 7% +1300 DK -0.1, L10 0/10, L3 0/3 | P 27% no price, L10 1/10, L3 0/3 | A 22% no price, L10 1/10, L3 0/3
-- Michael McCarron (2.2, 14.4, no PP): G 13% +550 FD -2.5, L10 2/10, L3 0/3 | P 25% no price, L10 2/10, L3 0/3 | A 13% no price, L10 0/10, L3 0/3
-- Nick Foligno (0.7, 10.4, no PP): G 8% +900 FD -2.0, L10 0/10, L3 0/3 | P 22% no price, L10 1/10, L3 0/3 | A 15% no price, L10 1/10, L3 0/3
+- Kirill Kaprizov (1.8, 21.5, PP2): G 46% +115 DK -0.3, L10 3/10, L3 0/3 | P 74% no price, L10 7/10, L3 3/3 | A 46% -125 DK -9.4, L10 4/10, L3 3/3
+- Quinn Hughes (3.4, 28.5, PP1): G 15% +340 DK -7.5, L10 2/10, L3 2/3 | P 69% -240 FD -1.3, L10 8/10, L3 3/3 | A 64% -162 FD +2.7, L10 6/10, L3 1/3
+- Matt Boldy (3.3, 21.1, PP1): G 40% +135 DK -2.2, L10 3/10, L3 2/3 | P 65% no price, L10 7/10, L3 2/3 | A 47% -122 FD -8.4, L10 6/10, L3 1/3
+- Joel Eriksson Ek (2.5, 19.0, PP1): G 27% +205 DK -5.4, L10 2/10, L3 0/3 | P 53% -175 DK -10.8, L10 4/10, L3 1/3 | A 36% +110 DK -11.1, L10 2/10, L3 1/3
+- Brock Faber (3.4, 26.2, PP2): G 16% +625 FD +2.7, L10 0/10, L3 0/3 | P 45% +120 DK -0.5, L10 2/10, L3 1/3 | A 34% +180 DK -1.4, L10 2/10, L3 1/3
+- Blake Coleman (1.4, 16.6, PP2): G 27% +290 FD +1.3, L10 2/10, L3 0/3 | P 44% +115 DK -2.7, L10 5/10, L3 0/3 | A 22% +295 DK -3.7, L10 3/10, L3 0/3
+- Maxim Shabanov (1.9, 15.3, PP1): G 19% +290 DK -6.9, L10 3/10, L3 1/3 | P 41% +105 DK -8.0, L10 5/10, L3 1/3 | A 25% +195 DK -9.3, L10 2/10, L3 0/3
+- Ryan Hartman (3.3, 14.6, PP1): G 21% +370 FD -0.3, L10 2/10, L3 0/3 | P 40% +125 DK -4.0, L10 5/10, L3 1/3 | A 25% +240 DK -4.9, L10 4/10, L3 1/3
+- Bobby Brink (1.8, 13.8, PP2): G 20% +400 DK -0.2, L10 4/10, L3 0/3 | P 37% no price, L10 6/10, L3 0/3 | A 24% no price, L10 3/10, L3 0/3
+- Danila Yurov (2.1, 16.0, no PP): G 18% +360 FD -3.6, L10 0/10, L3 0/3 | P 34% +140 DK -8.1, L10 3/10, L3 1/3 | A 18% +320 DK -6.1, L10 3/10, L3 1/3
+- Jonas Brodin (0.8, 21.9, no PP): G 6% +1700 DK -0.0, L10 0/10, L3 0/3 | P 29% no price, L10 2/10, L3 0/3 | A 25% no price, L10 2/10, L3 0/3
+- Olli Maatta (0.4, 18.0, no PP): G 4% +2200 DK +0.1, L10 0/10, L3 0/3 | P 27% no price, L10 1/10, L3 0/3 | A 24% no price, L10 1/10, L3 0/3
+- Jared Spurgeon (1.0, 19.0, PP2): G 7% +1400 DK +0.4, L10 0/10, L3 0/3 | P 27% no price, L10 1/10, L3 0/3 | A 22% no price, L10 1/10, L3 0/3
+- Michael McCarron (2.2, 14.4, no PP): G 13% +550 DK -2.5, L10 2/10, L3 0/3 | P 25% no price, L10 2/10, L3 0/3 | A 13% no price, L10 0/10, L3 0/3
+- Nick Foligno (0.7, 10.4, no PP): G 8% +850 FD -2.5, L10 0/10, L3 0/3 | P 22% no price, L10 1/10, L3 0/3 | A 15% no price, L10 1/10, L3 0/3
 - Matt Kiersted (1.1, 14.4, no PP): G 3% +1800 DK -1.9, L10 1/10, L3 0/3 | P 21% no price, L10 4/10, L3 2/3 | A 18% no price, L10 3/10, L3 2/3
-- Marcus Foligno (1.2, 10.9, no PP): G 11% +750 FD -0.9, L10 2/10, L3 2/3 | P 20% no price, L10 3/10, L3 2/3 | A 9% no price, L10 1/10, L3 0/3
+- Marcus Foligno (1.2, 10.9, no PP): G 11% +700 FD -1.6, L10 2/10, L3 2/3 | P 20% no price, L10 3/10, L3 2/3 | A 9% no price, L10 1/10, L3 0/3
 PIT
-- Evgeni Malkin (1.9, 17.9, PP1): G 29% +260 FD +0.9, L10 2/10, L3 0/3 | P 66% -165 DK +4.0, L10 7/10, L3 2/3 | A 51% +115 DK +4.9, L10 6/10, L3 2/3
-- Sidney Crosby (2.1, 19.4, PP1): G 32% +245 DK +2.5, L10 4/10, L3 2/3 | P 62% -130 DK +5.3, L10 5/10, L3 2/3 | A 44% +145 DK +3.4, L10 1/10, L3 0/3
-- Bryan Rust (2.2, 18.2, PP1): G 32% +230 FD +1.9, L10 1/10, L3 0/3 | P 59% -110 DK +6.8, L10 4/10, L3 1/3 | A 39% +220 DK +7.7, L10 3/10, L3 1/3
-- Erik Karlsson (1.7, 22.6, PP1): G 15% +500 FD -1.4, L10 2/10, L3 0/3 | P 54% -130 DK -2.6, L10 4/10, L3 0/3 | A 49% +110 DK +1.0, L10 4/10, L3 0/3
-- Tommy Novak (2.3, 16.3, PP1): G 23% +275 FD -3.7, L10 3/10, L3 1/3 | P 43% -115 DK -10.6, L10 4/10, L3 1/3 | A 27% +180 DK -8.5, L10 2/10, L3 0/3
-- Rutger McGroarty (1.2, 13.1, PP2): G 22% +550 DK +7.0, L10 3/10, L3 1/3 | P 42% no price, L10 6/10, L3 3/3 | A 27% no price, L10 4/10, L3 2/3
-- Ben Kindel (1.9, 18.4, PP2): G 20% +360 FD -2.2, L10 1/10, L3 0/3 | P 39% +140 DK -3.0, L10 2/10, L3 0/3 | A 27% +285 DK +0.8, L10 2/10, L3 0/3
-- Kris Letang (1.5, 19.9, PP2): G 5% +1300 DK -1.9, L10 0/10, L3 0/3 | P 38% no price, L10 3/10, L3 1/3 | A 33% no price, L10 3/10, L3 1/3
+- Evgeni Malkin (1.9, 17.9, PP1): G 29% +270 DK +1.6, L10 2/10, L3 0/3 | P 66% -125 DK +10.7, L10 7/10, L3 2/3 | A 51% +150 DK +11.4, L10 6/10, L3 2/3
+- Sidney Crosby (2.1, 19.4, PP1): G 32% +265 DK +4.1, L10 4/10, L3 2/3 | P 62% -125 DK +6.3, L10 5/10, L3 2/3 | A 44% +155 DK +5.0, L10 1/10, L3 0/3
+- Bryan Rust (2.2, 18.2, PP1): G 32% +230 FD +1.9, L10 1/10, L3 0/3 | P 59% +100 DK +9.2, L10 4/10, L3 1/3 | A 39% +250 DK +10.4, L10 3/10, L3 1/3
+- Erik Karlsson (1.7, 22.6, PP1): G 15% +525 FD -0.7, L10 2/10, L3 0/3 | P 54% -110 DK +1.5, L10 4/10, L3 0/3 | A 49% +125 DK +4.2, L10 4/10, L3 0/3
+- Tommy Novak (2.3, 16.3, PP1): G 23% +310 DK -1.4, L10 3/10, L3 1/3 | P 43% +115 DK -3.6, L10 4/10, L3 1/3 | A 27% +215 DK -4.5, L10 2/10, L3 0/3
+- Rutger McGroarty (1.2, 13.1, PP2): G 22% +480 FD +5.2, L10 3/10, L3 1/3 | P 42% no price, L10 6/10, L3 3/3 | A 27% no price, L10 4/10, L3 2/3
+- Ben Kindel (1.9, 18.4, PP2): G 20% +300 FD -5.5, L10 1/10, L3 0/3 | P 39% +115 DK -7.8, L10 2/10, L3 0/3 | A 27% +245 DK -2.3, L10 2/10, L3 0/3
+- Kris Letang (1.5, 19.9, PP2): G 5% +1300 FD -1.9, L10 0/10, L3 0/3 | P 38% no price, L10 3/10, L3 1/3 | A 33% no price, L10 3/10, L3 1/3
 - Nick Robertson (1.2, 13.2, no PP): G 19% +500 DK +2.7, L10 0/10, L3 0/3 | P 35% no price, L10 5/10, L3 1/3 | A 18% no price, L10 5/10, L3 1/3
-- Connor Dewar (0.3, 13.5, no PP): G 13% +800 FD +1.9, L10 0/10, L3 0/3 | P 30% no price, L10 3/10, L3 1/3 | A 18% no price, L10 3/10, L3 1/3
-- Ville Koivunen (1.1, 13.7, PP2): G 9% +850 DK -1.6, L10 1/10, L3 1/3 | P 30% no price, L10 6/10, L3 3/3 | A 24% no price, L10 6/10, L3 3/3
-- Samuel Girard (0.6, 20.3, no PP): G 8% +1600 FD +2.3, L10 1/10, L3 0/3 | P 29% no price, L10 3/10, L3 2/3 | A 22% no price, L10 2/10, L3 2/3
-- Kaedan Korczak (1.3, 18.6, no PP): G 3% +2500 DK -1.1, L10 0/10, L3 0/3 | P 24% no price, L10 1/10, L3 1/3 | A 21% no price, L10 1/10, L3 1/3
-- Elmer Soderblom (1.5, 12.1, no PP): G 14% +650 FD +0.6, L10 3/10, L3 2/3 | P 23% no price, L10 5/10, L3 2/3 | A 12% no price, L10 2/10, L3 0/3
+- Connor Dewar (0.3, 13.5, no PP): G 13% +850 FD +2.5, L10 0/10, L3 0/3 | P 30% no price, L10 3/10, L3 1/3 | A 18% no price, L10 3/10, L3 1/3
+- Ville Koivunen (1.1, 13.7, PP2): G 9% +750 DK -2.8, L10 1/10, L3 1/3 | P 30% no price, L10 6/10, L3 3/3 | A 24% no price, L10 6/10, L3 3/3
+- Samuel Girard (0.6, 20.3, no PP): G 8% +1500 FD +2.0, L10 1/10, L3 0/3 | P 29% no price, L10 3/10, L3 2/3 | A 22% no price, L10 2/10, L3 2/3
+- Kaedan Korczak (1.3, 18.6, no PP): G 3% +2200 DK -1.6, L10 0/10, L3 0/3 | P 24% no price, L10 1/10, L3 1/3 | A 21% no price, L10 1/10, L3 1/3
+- Elmer Soderblom (1.5, 12.1, no PP): G 14% +700 FD +1.4, L10 3/10, L3 2/3 | P 23% no price, L10 5/10, L3 2/3 | A 12% no price, L10 2/10, L3 0/3
 - Hendrix Lapierre (0.9, 12.7, PP2): G 10% +650 FD -3.3, L10 2/10, L3 0/3 | P 23% no price, L10 2/10, L3 0/3 | A 16% no price, L10 0/10, L3 0/3
 - Trevor van Riemsdyk (0.8, 18.3, no PP): G 4% +2800 DK +0.1, L10 0/10, L3 0/3 | P 18% no price, L10 1/10, L3 0/3 | A 14% no price, L10 1/10, L3 0/3
-- Spencer Stastney (0.6, 18.1, no PP): G 4% +2100 FD -0.3, L10 2/10, L3 1/3 | P 17% no price, L10 3/10, L3 1/3 | A 13% no price, L10 1/10, L3 0/3
+- Spencer Stastney (0.6, 18.1, no PP): G 4% +2000 FD -0.5, L10 2/10, L3 1/3 | P 17% no price, L10 3/10, L3 1/3 | A 13% no price, L10 1/10, L3 0/3
 
 ROLE SHIFTS (big moves only: last 5 games vs earlier this season, or moved up 2+ lines / onto a PP unit tonight; most flags first). Report only: not in the model chance yet.
-- Ryan Hartman MIN: TOI 16.4 (was 13.8); shots 4.0 (was 1.4) | P 40% +115 edge -6.1
+- Ryan Hartman MIN: TOI 16.4 (was 13.8); shots 4.0 (was 1.4) | P 40% +125 edge -4.0
 - Nikita Nesterenko ANA: TOI 12.3 (was 10.8); shots 1.0 (was 1.0); tonight line 1, usually line 4 | P 22% no price
 - Beckett Sennecke ANA: TOI 21.0 (was 20.1); shots 4.4 (was 2.5) | P 58% -166 edge -4.3
 - Matthew Poitras BOS: TOI 13.7 (was 10.6); shots 1.0 (was 1.3) | P 32% +180 edge -3.3
@@ -322,7 +322,7 @@ ROLE SHIFTS (big moves only: last 5 games vs earlier this season, or moved up 2+
 - (6 smaller shifts not shown)
 
 SHOT SURGE, GOAL LOTTO LOOK (shots per game last 5 vs earlier this season, newest game first in brackets; biggest jump first)
-- Ryan Hartman MIN: shots 4.0/g last 5 (was 1.4) [1, 1, 2, 9, 7]; 1 G in those games; min 16.4 (was 13.8) | G 21% +350 FD edge -1.3
+- Ryan Hartman MIN: shots 4.0/g last 5 (was 1.4) [1, 1, 2, 9, 7]; 1 G in those games; min 16.4 (was 13.8) | G 21% +370 FD edge -0.3
 - Aleksander Barkov FLA: shots 3.4/g last 5 (was 1.3) [0, 7, 3, 3, 4]; 2 G in those games; min 20.3 (was 19.2) | G 29% +250 DK edge +0.7
 - Beckett Sennecke ANA: shots 4.4/g last 5 (was 2.5) [4, 2, 4, 5, 7]; 0 G in those games; min 21.0 (was 20.1) | G 29% +195 FD edge -5.1
 - Ryan Donato CHI: shots 2.6/g last 5 (was 1.1) [5, 1, 2, 4, 1]; 2 G in those games; min 14.3 (was 13.2) | G 15% +390 DK edge -5.3
@@ -333,7 +333,7 @@ SHOT SURGE, GOAL LOTTO LOOK (shots per game last 5 vs earlier this season, newes
 - Patrick Kane CHI: shots 3.2/g last 5 (was 1.9) [3, 1, 3, 7, 2]; 1 G in those games; min 18.4 (was 17.9) | G 19% +260 FD edge -8.6
 - Roman Josi NSH: shots 4.2/g last 5 (was 2.9) [3, 6, 5, 4, 3]; 1 G in those games; min 26.9 (was 25.0) | G 17% +380 DK edge -3.8
 - Matthew Tkachuk FLA: shots 3.4/g last 5 (was 2.3) [2, 3, 4, 5, 3]; 3 G in those games; min 19.6 (was 17.8) | G 27% +230 DK edge -3.3
-- Ville Koivunen PIT: shots 2.0/g last 5 (was 0.9) [1, 2, 0, 3, 4]; 1 G in those games; min 15.2 (was 13.6) | G 9% +850 DK edge -1.6
+- Ville Koivunen PIT: shots 2.0/g last 5 (was 0.9) [1, 2, 0, 3, 4]; 1 G in those games; min 15.2 (was 13.6) | G 9% +750 DK edge -2.8
 - Sam Bennett FLA: shots 3.4/g last 5 (was 2.3) [4, 3, 2, 6, 2]; 0 G in those games; min 17.6 (was 17.2) | G 27% +290 FD edge +1.6
 - Gustav Forsling FLA: shots 2.6/g last 5 (was 1.5) [3, 4, 3, 3, 0]; 1 G in those games; min 21.4 (was 21.7) | G 6% +1200 DK edge -2.2
 - Jayden Struble NSH: shots 1.6/g last 5 (was 0.6) [2, 1, 0, 1, 4]; 1 G in those games; min 18.9 (was 16.6) | G 8% +1400 DK edge +1.2
