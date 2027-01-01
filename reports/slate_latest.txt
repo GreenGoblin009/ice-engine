@@ -1,7 +1,7 @@
 ICE ENGINE SLATE REPORT  2027-01-01
-Lineups pulled: Jan 1, 11:44 AM ET
+Lineups pulled: Jan 1, 4:04 PM ET
 Prices pulled:  Jan 1, 11:45 AM ET
-Goalies pulled: Jan 1, 11:44 AM ET
+Goalies pulled: Jan 1, 4:04 PM ET
 Times are US Eastern. Read-only: built from the same models as the board.
 
 GAMES (start, projected goals, model game total; book game totals are not pulled)
@@ -14,7 +14,7 @@ GAMES (start, projected goals, model game total; book game totals are not pulled
 GOALIES (shrunk two-season save %, raw save % and games)
 - FLA: Jacob Markstrom expected 0.893 (0.890 raw, 69 GP)  | also listed: Akira Schmid 0.895 (0.892 raw, 49 GP)
 - NSH: Juuse Saros expected 0.899 (0.899 raw, 89 GP)  | also listed: Justus Annunen 0.900 (0.898 raw, 40 GP)
-- BOS: Michael DiPietro expected 0.914 (0.923 raw, 16 GP)  | also listed: Jeremy Swayman 0.900 (0.899 raw, 82 GP)
+- BOS: Jeremy Swayman expected 0.900 (0.899 raw, 82 GP)  | also listed: Michael DiPietro 0.914 (0.923 raw, 16 GP)
 - CHI: Drew Commesso expected 0.906 (0.908 raw, 8 GP)  | also listed: Spencer Knight 0.897 (0.896 raw, 83 GP)
 - NJD: Connor Hellebuyck expected 0.898 (0.897 raw, 80 GP)  | also listed: Jake Allen 0.897 (0.895 raw, 52 GP)
 - ANA: Laurent Brossoit CONFIRMED 0.893 (0.870 raw, 8 GP)
@@ -351,7 +351,7 @@ Priced players missing from the projected lineups:
 Unconfirmed goalies:
 - FLA: Jacob Markstrom (expected, not confirmed)
 - NSH: Juuse Saros (expected, not confirmed)
-- BOS: Michael DiPietro (expected, not confirmed)
+- BOS: Jeremy Swayman (expected, not confirmed)
 - CHI: Drew Commesso (expected, not confirmed)
 - NJD: Connor Hellebuyck (expected, not confirmed)
 - PHI: Joseph Woll (expected, not confirmed)
